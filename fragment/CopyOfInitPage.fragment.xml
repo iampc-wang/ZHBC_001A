@@ -1,0 +1,84 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:html="http://www.w3.org/1999/xhtml">
+	<Page showHeader="false">
+		<content>
+			<html:div style='background: #f2f3f5;padding:10px;box-sizing: border-box;'>
+				<html:div style='background: #fff;padding:20px;box-sizing: border-box;'>
+					<html:div style='height:160px;background: url(/photo/banner@2x.png);background-size: auto 100% ;'></html:div>
+					<html:div style='height:90px;overflow:hidden;width:100%;margin-top:24px;background: url(/photo/bg-info.png)'>
+						<html:div
+							style='float:left; width: 90px;height: 90px;background-size: 100% 100%;text-align: center;vertical-align: middle;color: white;font-size: 28px;display: flex;justify-content: center;align-items: center;'>
+							公告
+						</html:div>
+						<html:div style='float:left;padding-left:20px;height:90px;width:calc(100% - 90px);box-sizing:border-box;display: flex;align-items: center;'>
+							<Text text="{/Announcement}"/>
+						</html:div>
+					</html:div>
+				</html:div>
+				<html:div style='background: #fff;padding:20px;margin-top:20px;box-sizing: border-box;'>
+					<html:span style='font-size: 18px;color: rgb(51, 51, 51);font-weight: 400;'>服务中心</html:span>
+					<html:div style='display: flex;justify-content: space-between;align-items: center;width:100%;margin-top:20px;'>
+						<html:div onclick='sap.ui.getCore().byId("__xmlview0").getController().onJumpToTrain()'
+							style='padding-top:9%;position:relative; cursor: pointer; overflow: hidden;width:49%;border-radius:8px;'>
+							<html:img src="../photo/bg-train.png" style="width:100%; position: absolute; top:0;"/>
+						</html:div>
+						<html:div onclick='sap.ui.getCore().byId("__xmlview0").getController().onJumpToRole()'
+							style='padding-top:9%;position:relative; cursor: pointer; overflow: hidden;width:49%;border-radius:8px;'>
+							<html:img src="../photo/bg-role.png" style="width:100%; position: absolute; top:0;"/>
+						</html:div>
+					</html:div>
+				</html:div>
+				<html:div style='background: #fff;padding:20px;margin-top:20px;box-sizing: border-box;'>
+					<html:span style='font-size: 18px;color: rgb(51, 51, 51);font-weight: 400;'>我的工单</html:span>
+					<html:div style='display: flex;justify-content: space-between;align-items: center;width:100%;margin-top:20px;'>
+						
+							<HBox justifyContent="SpaceBetween" fitContainer="true" height="130px" width="90%">
+								<VBox width="32%">
+									<VBox height="100%" width="100%" visible="true">
+										<html:div
+											style="position: relative;box-sizing: border-box;padding: 20px;width: 100%; height: 100%; border: 1px solid rgba(0,0,0,0.1);border-radius:8px;">
+											<html:div style="color:#666666;"><Text text="2022-7-9 9:30"/></html:div>
+											<html:div style="margin-top: 20px;font-size:14px;color:#333333;"><Text text="打印机安装连接支持"/></html:div>
+											<html:div
+												style="font-size:14px;color:#33BB5E;background:rgba(51,187,94,0.1);box-sizing: border-box;position:absolute; top:10px; right: 0px;height:32px; width:74px;border-radius: 2em 0 0 2em; display: flex; align-items: center; justify-content: center;">
+												已处理
+											</html:div>
+										</html:div>
+									</VBox>
+								</VBox>
+								<VBox width="32%">
+									<VBox height="100%" width="100%" visible="true">
+										<html:div
+											style="position: relative;box-sizing: border-box;padding: 20px;width: 100%; height: 100%; border: 1px solid rgba(0,0,0,0.1);border-radius:8px;">
+											<html:div style="color:#666666;"><Text text="2022-7-9 9:30"/></html:div>
+											<html:div style="margin-top: 20px;font-size:14px;color:#333333;"><Text text="打印机安装连接支持"/></html:div>
+											<html:div
+												style="font-size:14px;color:#F88000;background:rgba(248,128,0,0.1);box-sizing: border-box;position:absolute; top:10px; right: 0px;height:32px; width:74px;border-radius: 2em 0 0 2em; display: flex; align-items: center; justify-content: center;">
+												处理中
+											</html:div>
+										</html:div>
+									</VBox>
+								</VBox>
+								<VBox width="32%">
+									<VBox height="100%" width="100%" visible="true">
+										<html:div
+											style="position: relative;box-sizing: border-box;padding: 20px;width: 100%; height: 100%; border: 1px solid rgba(0,0,0,0.1);border-radius:8px;">
+											<html:div style="color:#666666;"><Text text="2022-7-9 9:30"/></html:div>
+											<html:div style="margin-top: 20px;font-size:14px;color:#333333;"><Text text="打印机安装连接支持"/></html:div>
+											<html:div
+												style="font-size:14px;color:#0494DF;background:rgba(4,148,223,0.1);box-sizing: border-box;position:absolute; top:10px; right: 0px;height:32px; width:74px;border-radius: 2em 0 0 2em; display: flex; align-items: center; justify-content: center;">
+												待接单
+											</html:div>
+										</html:div>
+									</VBox>
+								</VBox>
+							</HBox>
+						<html:div onclick='sap.ui.getCore().byId(\"__xmlview0\").getController().onViewAll()'
+							style='height:130px;font-size:14px;text-align:center;display: flex;justify-content: center;align-items: center;align-items: center;cursor: pointer; width:8%;border-radius:8px;background: #effaf2;'>
+							<html:div style="color: #33BB5E">查看全部</html:div>
+						</html:div>
+					</html:div>
+				</html:div>
+			</html:div>
+		</content>
+	</Page>
+</core:FragmentDefinition>

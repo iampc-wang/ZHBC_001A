@@ -1,0 +1,519 @@
+{
+	"selectedKey": "page0",
+	"initialPage": "page0",
+	"navigation": [
+		{
+			"title": "主页",
+			"key": "page0",
+			"url": "",
+			"icon": "sap-icon://chart-table-view"
+		},
+		
+		{
+			"title": "基础数据管理",
+			"icon": "sap-icon://activities",
+			"key": "page1",
+			"expanded": false,
+			"subs": [
+				{
+					"title": "业态管理",
+					"icon": "sap-icon://receipt",
+					
+					"key": "page1_1",
+					"url": "/ZSRE_009/index.html?sap-language=ZH"
+				},
+                {
+					"title": "品牌管理",
+					"key": "page1_2",
+					"url": "/zre_010/index.html?sap-language=ZH"
+				},
+				
+				
+				
+				{
+					"title": "项目管理",
+					"key": "page1_3",
+					"url": "/ZSRE_002/index.html?sap-language=ZH"
+				
+				},
+				{
+					"title": "铺位管理",
+					"key": "page1_4",
+					"url": "/zsre_004n/index.html?sap-language=ZH"
+				},
+				
+                {
+					"title": "商户管理",
+					"key": "page1_5",
+					"url": "/zsre_018/index.html?sap-language=ZH&navTarget=MerchantList#/MerchantList"
+				},
+                {
+					"title": "业主管理",
+					"key": "page1_6",
+					"url": "/zsre_018/index.html?sap-language=ZH&navTarget=CustomerList#/CustomerList"
+				}
+			]
+		},
+		
+		
+		{
+			"title": "招商规划管理",
+			"key": "page2",
+			"icon": "sap-icon://create-form",
+			"expanded": false,
+			"subs": [
+				{
+					"title": "租赁决策",
+					"key": "page2_1",
+					"url": "/zsre_041/index.html?sap-language=ZH#/LeaseList"
+				},
+				{
+					"title": "招商通知",
+					"key": "page2_2",
+					"url": "/zsre_042/index.html?sap-language=ZH"
+				},
+				{
+					"title": "租金分解",
+					"key": "page2_3",
+					"url": "/zsre_043/index.html?sap-language=ZH"
+				},
+				{
+					"title": "品牌落位",
+					"key": "page2_4",
+					"url": "/ZSRE_007/index.html?sap-language=ZH"
+				},
+				{
+					"title": "招调立项",
+					"key": "page2_5",
+					"url": "/ZSRE_049/index.html?sap-language=ZH"
+				},
+				{
+					"title": "招调方案",
+					"key": "page2_6",
+					"url": "/ZSRE_051/index.html?sap-language=ZH"
+				}
+			]
+		},
+		{
+			"title": "招商实施管理",
+			"key": "page3",
+			"icon": "sap-icon://curriculum",
+			"expanded": false,
+			"subs": [
+				{
+					"title": "招商分工",
+					"key": "page3_1",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "招商洽谈",
+					"key": "page3_2",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "特殊条款",
+					"key": "page3_3",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "意向合同",
+					"key": "page3_4",
+					"url": "/ZSRE_024/index.html?sap-language=ZH"
+				},
+				
+				{
+					"title": "合同管理",
+					"key": "page3_5",
+					"url": "/ZSRE_027N/index.html?sap-language=ZH"
+				},
+				
+				{
+					"title": "多经管理",
+					"key": "page3_6",
+					"url": "/ZSRE_182/index.html?sap-language=ZH"
+				},
+				{
+					"title": "室外街管理",
+					"key": "page3_7",
+					"url": "http://www.sina.com"
+				}
+				
+			]
+		},
+		{
+			"title": "营运管理",
+			"key": "page4",
+			"url": "http://www.sina.com",
+			"icon": "sap-icon://customer-financial-fact-sheet",
+			"expanded": false,
+			"subs": [
+				{
+					"title": "租赁管理",
+					"key": "page4_3",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "业绩管理",
+					"key": "page4_4",
+					"removeOthers": true,
+					"url": "###"
+				},
+				
+				{
+					"title": "现场管理",
+					"key": "page4_6",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "商户服务",
+					"key": "page4_5",
+					"removeOthers": true,
+					"url": "###"
+				}
+			]
+		},
+		{
+			"title": "企划管理",
+			"key": "page5",
+			"url": "http://www.sina.com",
+			"icon": "sap-icon://attachment-audio",
+			"expanded": false,
+			"subs": [
+				{
+					"title": "总部营销大纲",
+					"key": "page5_1",
+					"url": "/zsmc_018/index.html?sap-language=ZH"
+				},
+				{
+					"title": "营销大纲节点设置",
+					"key": "page5_2",
+					"url": "/ZSMC_020/index.html?sap-language=ZH"
+				},
+				{
+					"title": "企划预算管理",
+					"key": "page5_3",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "活动方案下发",
+					"key": "page5_4",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "广场营销大纲",
+					"key": "page5_5",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "活动方案上报",
+					"key": "page5_6",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "复盘报告管理",
+					"key": "page5_7",
+					"removeOthers": true,
+					"url": "###"
+				}
+			]
+		},{
+			"title": "招采管理",
+			"key": "page6",
+			"url": "http://www.sina.com",
+			"icon": "sap-icon://activity-items",
+			"expanded": false,
+			"subs": [
+				{
+					"title": "库内价格信息记录",
+					"key": "page6_1",
+					"refresh": true,
+					"url": "/zsmm_001/index.html?sap-language=ZH"
+				},
+				{
+					"title": "招采价格库-库内价格信息分类",
+					"key": "page6_2",
+					"url": "/zsmm_001a/index.html?sap-language=ZH"
+				},
+				
+				{
+					"title": "库外价格库报表查询",
+					"key": "page6_3",
+					"url": "/zsmm_001b/index.html?sap-language=ZH"
+				},
+				
+				{
+					"title": "招采申请管理",
+					"key": "page6_5",
+					"url": "/zsmm_002/index.html?sap-language=ZH"
+				},
+				{
+					"title": "招采合同管理",
+					"key": "page6_6",
+					"url": "/zsmm_007/index.html?sap-language=ZH"
+				},
+				{
+					"title": "定标结果",
+					"key": "page6_4",
+					"url": "/ZSMM_006/index.html?sap-language=ZH&id=1"
+				},
+				{
+					"title": "定标结果",
+					"key": "page6_4_1",
+					"url": "/ZSMM_006/index.html?sap-language=ZH&id=2"
+				},
+				
+				{
+					"title": "支付合同",
+					"key": "page6_7",
+					"url": "/ZSMM_007/index.html?id=1&sap-language=ZH"
+				},
+				{
+					"title": "支付合同变更合同",
+					"key": "page6_7_2",
+					"url": "/ZSMM_007/index.html?id=2&sap-language=ZH"
+				},
+				{
+					"title": "支付合同补充合同",
+					"key": "page6_7_3",
+					"url": "/ZSMM_007/index.html?id=3&sap-language=ZH"
+				},
+				{
+					"title": "支付合同终止合同",
+					"key": "page6_7_4",
+					"url": "/ZSMM_007/index.html?id=4&sap-language=ZH"
+				},
+				
+				{
+					"title": "框架主合同",
+					"key": "page6_8_1",
+					"url": "/ZSMM_007A/index.html?sap-language=ZH&id=1"
+				},
+				{
+					"title": "框架变更主合同",
+					"key": "page6_8_2",
+					"url": "/ZSMM_007A/index.html?sap-language=ZH&id=2"
+				},
+				{
+					"title": "框架补充主合同",
+					"key": "page6_8_3",
+					"url": "/ZSMM_007A/index.html?sap-language=ZH&id=3"
+				},
+				{
+					"title": "框架终止主合同",
+					"key": "page6_8_4",
+					"url": "/ZSMM_007A/index.html?sap-language=ZH&id=4"
+				},
+				{
+					"title": "成本合同管理",
+					"key": "page6_9_1",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "验收管理",
+					"key": "page6_9_2",
+					"url": "/ZSMM_010/index.html?sap-language=ZH"
+				},
+				{
+					"title": "付款申请",
+					"key": "page6_9_3",
+					"url": "/ZSFI_031/index.html?sap-language=ZH"
+				},
+				{
+					"title": "合同台账",
+					"key": "page6_10",
+					"url": "/ZSMM_014/index.html?sap-language=ZH"
+				}
+			]
+		},{
+			"title": "财务管理",
+			"key": "page7",
+			"url": "http://www.sina.com",
+			"icon": "sap-icon://accounting-document-verification",
+			"expanded": false,
+			"subs": [
+				{
+					"title": "预算管理",
+					"key": "page7_1",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "预算管理",
+					"key": "page7_2",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "核算管理",
+					"key": "page7_3",
+					"removeOthers": true,
+					"url": "###"
+				},
+				
+				{
+					"title": "资金管理",
+					"key": "page7_4",
+					"url": "/zsmm_001a/index.html?sap-language=ZH"
+				},
+				
+				{
+					"title": "税务管理",
+					"key": "page7_5",
+					"removeOthers": true,
+					"url": "###"
+				},
+				
+				{
+					"title": "融资管理",
+					"key": "page7_6",
+					"removeOthers": true,
+					"url": "###"
+				},
+				
+				
+				{
+					"title": "账单录入查看",
+					"key": "page7_7",
+					"url": "/ZSYC_002A/index.html?sap-language=ZH"
+				},
+				{
+					"title": "对账勾兑",
+					"key": "page7_8",
+					"url": "/ZSFI_096A/index.html?sap-language=ZH"
+				},
+				
+				{
+					"title": "记账",
+					"key": "page7_9",
+					"url": "/sap/bc/gui/sap/its/webgui?~transaction=F-02"
+				},
+				{
+					"title": "会计凭证查询",
+					"key": "page7_10",
+					"url": "/sap/bc/gui/sap/its/webgui?~transaction=FB03"
+				},
+				{
+					"title": "总账行项目浏览器（总账视图）",
+					"key": "page7_11",
+					"url": "/sap/bc/gui/sap/its/webgui?~transaction=FAGLL03H"
+				},
+				{
+					"title": "总帐科目行项目",
+					"key": "page7_12",
+					"url": "/sap/bc/gui/sap/its/webgui?~transaction=FAGLL03"
+				},
+				
+				{
+					"title": "银行流水查询",
+					"key": "page7_13",
+					"url": "/ZSFI_072/index.html?sap-language=ZH"
+				},
+				{
+					"title": "银行余额查询",
+					"key": "page7_14",
+					"url": "/ZSFI_110/index.html?sap-language=ZH"
+				},
+				{
+					"title": "专项费用科目建设",
+					"key": "page7_15",
+					"url": "/zsfi_004/index.html?sap-language=ZH#/KMList"
+				},
+				{
+					"title": "专项费用申请管理",
+					"key": "page7_16",
+					"url": "/zsfi_004/index.html?sap-language=ZH#/RequestMain"
+				},
+				{
+					"title": "收款单录入",
+					"key": "page7_17",
+					"url": "/zsyc_042/index.html?sap-language=ZH#/ReceiptEntryList"
+				},
+				{
+					"title": "租金管理",
+					"key": "page7_18",
+					"url": "/ZSFI_112/index.html?sap-language=ZH"
+				}
+				
+			]
+		},{
+			"title": "报表与分析管理",
+			"key": "page8",
+			"url": "http://www.sina.com",
+			"icon": "sap-icon://accounting-document-verification",
+			"expanded": false,
+			"subs": [
+			
+					{
+					"title": "招商规划主题域",
+					"key": "page8_1",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "招商实施主题域",
+					"key": "page8_2",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "营运管理主题域",
+					"key": "page8_3",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "企划管理主题域",
+					"key": "page8_4",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "招采管理主题域",
+					"key": "page8_5",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "财务管理主题域",
+					"key": "page8_6",
+					"removeOthers": true,
+					"url": "###"
+				},
+				{
+					"title": "成本核价台账报表",
+					"key": "page8_8",
+					"url": "/zsmm_013/index.html?sap-language=ZH"
+				}
+			]
+		}
+	
+	],
+
+	"headerItems": [
+		{
+			"text": "File"
+		},
+		{
+			"text": "Edit"
+		},
+		{
+			"text": "View"
+		},
+		{
+			"text": "Settings"
+		},
+		{
+			"text": "Help"
+		}
+	]
+}

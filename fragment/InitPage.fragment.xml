@@ -1,0 +1,173 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:html="http://www.w3.org/1999/xhtml"
+	xmlns:customControl="ZHBC_001A.controls">
+	<Page showHeader="false">
+		<content>
+			<html:div class="initpage-page">
+				<html:div class="initpage-panel">
+					<html:div class="initpage-banner">
+						<html:img src="photo/banner@2x.png"/>
+					</html:div>
+					<html:div class="initpage-info-panel">
+						<html:div class="initpage-info-des">
+							公告
+						</html:div>
+						<customControl:CustomerCarousel class="initpage-info-carousel-panel" height="90px;" items="{/Announcement}">
+							<customControl:items>
+								<customControl:CustomerCarouselItem clickViewMore="onClickViewMore" title="{ztitle}"></customControl:CustomerCarouselItem>
+							</customControl:items>
+						</customControl:CustomerCarousel>
+						<!--<html:div style='float:left;padding-left:20px;height:90px;width:calc(100% - 90px);box-sizing:border-box;display: flex;align-items: center;'>
+							
+							<Text text="{/Announcement}"/>
+						</html:div>-->
+					</html:div>
+				</html:div>
+				<html:div class="initpage-panel">
+					<html:span class="initpage-panel-title">服务中心</html:span>
+					<html:div class="initpage-service-panel">
+						<html:div class="initpage-service-btn" onclick='sap.ui.getCore().byId("__xmlview0").getController().onJumpToTrain()'>
+							<html:img src="photo/bg-train@2x.png"/>
+						</html:div>
+						<html:div class="initpage-service-btn" onclick='sap.ui.getCore().byId("__xmlview0").getController().onJumpToRole()'>
+							<html:img src="photo/bg-role@2x.png"/>
+						</html:div>
+					</html:div>
+				</html:div>
+				<!--<html:div class="initpage-panel" >-->
+				<!--	<html:div class="initpage-warningitem-panel">-->
+				<!--		<html:div class="initpage-warningitem-btn">-->
+				<!--			<html:span class="initpage-panel-title">采购计划预警</html:span>-->
+				<!--			<html:div class="initpage-warningitem-item-panel">-->
+				<!--				<customControl:WarningBox justifyContent="SpaceBetween" fitContainer="true" height="100px" width="100%" items="{/PurchasePlanWarningList}">-->
+				<!--					<customControl:items>-->
+				<!--						<customControl:WarningItem click="onPressPurchasePlanItem" number="{WarningNumber}" title="{WarningTitle}" type="{WarningType}"></customControl:WarningItem>-->
+				<!--					</customControl:items>-->
+				<!--				</customControl:WarningBox>-->
+				<!--			</html:div>-->
+				<!--		</html:div >-->
+				<!--		<html:div class="initpage-warningitem-btn">-->
+				<!--			<html:span class="initpage-panel-title">已定标未验收（包干）预警</html:span>-->
+				<!--			<html:div class="initpage-warningitem-item-panel">-->
+				<!--				<customControl:WarningBox  justifyContent="SpaceBetween" fitContainer="true" height="100px" width="100%" items="{/AssetAcceptanceOrderWarningList}">-->
+				<!--					<customControl:items>-->
+				<!--						<customControl:WarningItem click="onPressAssetAcceptanceOrderItem" number="{WarningNumber}" title="{WarningTitle}" type="{WarningType}"></customControl:WarningItem>-->
+				<!--					</customControl:items>-->
+				<!--				</customControl:WarningBox >-->
+				<!--			</html:div>-->
+				<!--		</html:div >-->
+				<!--	</html:div>-->
+				<!--</html:div>-->
+				<!--<html:div class="initpage-panel" >-->
+				<!--	<html:div class="initpage-warningitem-panel">-->
+				<!--		<VBox class="initpage-warningitem-btn">-->
+				<!--			<html:span class="initpage-panel-title">已定标未验收（审定）预警</html:span>-->
+				<!--			<html:div class="initpage-warningitem-item-panel">-->
+				<!--				<customControl:WarningBox justifyContent="SpaceAround" fitContainer="true" height="100px" width="100%" items="{/ProjectAcceptanceOrderWarningList}">-->
+				<!--					<customControl:items>-->
+				<!--						<customControl:WarningItem click="onPressProjectAcceptanceOrderItem" number="{WarningNumber}" title="{WarningTitle}" type="{WarningType}"></customControl:WarningItem>-->
+				<!--					</customControl:items>-->
+				<!--				</customControl:WarningBox>-->
+				<!--			</html:div>-->
+				<!--			<layoutData>-->
+				<!--				<FlexItemData growFactor="1"/>-->
+				<!--			</layoutData>-->
+				<!--		</VBox>-->
+				<!--		<VBox class="initpage-warningitem-btn">-->
+				<!--			<html:span class="initpage-panel-title">已定标未入库预警</html:span>-->
+				<!--			<html:div class="initpage-warningitem-item-panel">-->
+				<!--				<customControl:WarningBox justifyContent="SpaceAround" fitContainer="true" height="100px" width="100%" items="{/CalibratedUnacceptedWarningList}">-->
+				<!--					<customControl:items>-->
+				<!--						<customControl:WarningItem click="onPressCalibratedUnacceptedItem" number="{WarningNumber}" title="{WarningTitle}" type="{WarningType}"></customControl:WarningItem>-->
+				<!--					</customControl:items>-->
+				<!--				</customControl:WarningBox>-->
+				<!--			</html:div>-->
+				<!--			<layoutData>-->
+				<!--				<FlexItemData growFactor="1"/>-->
+				<!--			</layoutData>-->
+				<!--		</VBox>-->
+				<!--	</html:div>-->
+				<!--</html:div>-->
+				<!--<html:div class="initpage-panel">
+					<html:span class="initpage-panel-title">我的工单</html:span>
+					<html:div class="initpage-workorder-panel">
+						<HBox justifyContent="SpaceBetween" fitContainer="true" height="130px" width="90%" items="{/WorkOrderList}">
+							<items>
+								<customControl:WorkOrderItem click="onPressWorkOrderItem" time="{time}" title="{title}" type="{type}"></customControl:WorkOrderItem>
+							</items>
+						</HBox>
+						<html:div onclick='sap.ui.getCore().byId(\"__xmlview0\").getController().onViewAll()' class="initpage-workorder-right">查看全部
+						</html:div>
+					</html:div>
+				</html:div>-->
+				<html:div class="issue-container">
+					<html:div class="issue-title">优化建议</html:div>
+					<html:div class="issue-right">
+						<html:div class="button" onclick="sap.ui.getCore().byId('__xmlview0').getController().onJumpToYfkbZy()">查看
+							<html:br>全部</html:br>
+						</html:div>
+					</html:div>
+					<html:div class="issue-left">
+						 <!--onclick="sap.ui.getCore().byId('__xmlview0').getController().onJumpToYfkb('1')"-->
+						<html:div class="issue-item">
+							<!--<html:div class="status"></html:div>-->
+							<Text class="status" text="{yfkbDataModel>/Frontstatus1}"></Text>
+							<html:img class="icon" src="photo/time.svg"/>
+							<html:div class="time">
+								<Text class="time" text="{yfkbDataModel>/Planlaunchdate1}"></Text>
+							</html:div>
+							
+							<!--<html:div class="content"></html:div>-->
+							<!--<Text class="content" text="{yfkbDataModel>/Name1}" ></Text>-->
+							<html:div>
+								<Link class="link" href="{yfkbDataModel>/Url1}" target="_blank" text="{yfkbDataModel>/Name1}"></Link>
+							</html:div>
+						</html:div>
+						<!--onclick="sap.ui.getCore().byId('__xmlview0').getController().onJumpToYfkb('2')"-->
+						<html:div class="issue-item" >
+							<!--<html:div class="status"></html:div>-->
+							<Text class="status" text="{yfkbDataModel>/Frontstatus2}"></Text>
+							<html:img class="icon" src="photo/time.svg"/>
+							<!--<html:div class="time">-->
+							<!--	2020-05-05-->
+							<!--</html:div>-->
+							<html:div class = "time">
+								<Text class="time" text="{yfkbDataModel>/Planlaunchdate2}"></Text>
+							</html:div>
+							<!--<html:div class="content"></html:div>-->
+							<!--<Text class="content" text="{yfkbDataModel>/Name2}"></Text>-->
+							<html:div>
+								<Link class="link" href="{yfkbDataModel>/Url2}" target="_blank" text="{yfkbDataModel>/Name2}"></Link>
+							</html:div>
+						</html:div>
+						<!--<html:div class="issue-item">-->
+						<!--<html:div class="status confirm">需求确认中</html:div>-->
+						<!--	<Text class="status" text="{yfkbDataModel>/Frontstatus2}"></Text>-->
+						<!--	<html:img class="icon" src="photo/time.svg"/>-->
+						<!--<html:div class="time">-->
+						<!--	2020-05-05-->
+						<!--</html:div>-->
+						<!--	<Text class="time" text="{yfkbDataModel>/Planlaunchdate2}"></Text>-->
+						<!--<html:div class="content"> 商管资金-新增未认领收款流水查询功能</html:div>-->
+						<!--	<Text class="content" text="{yfkbDataModel>/Name2}"></Text>-->
+						<!--</html:div>-->
+						<!--onclick="sap.ui.getCore().byId('__xmlview0').getController().onJumpToYfkb('3')"-->
+						<html:div class="issue-item" >
+							<!--<html:div class="status confirm">需求确认中</html:div>-->
+							<Text class="status" text="{yfkbDataModel>/Frontstatus3}"></Text>
+							<html:img class="icon" src="photo/time.svg"/>
+							<html:div class="time">
+								<Text class="time" text="{yfkbDataModel>/Planlaunchdate3}"></Text>
+							</html:div>
+							<!--<html:div class="content"> 商管资金-新增未认领收款流水查询功能</html:div>-->
+							<!--<Text class="content" text="{yfkbDataModel>/Name3}"></Text>-->
+							<!--<Link class="content" href="{yfkbDataModel>/Url3}" target="_blank" text="{yfkbDataModel>/Name3}"></Link>-->
+							<html:div>
+								<Link class="link" href="{yfkbDataModel>/Url3}" target="_blank" text="{yfkbDataModel>/Name3}"></Link>
+							</html:div>
+						</html:div>
+					</html:div>
+				</html:div>
+			</html:div>
+		</content>
+	</Page>
+</core:FragmentDefinition>

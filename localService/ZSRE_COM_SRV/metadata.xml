@@ -1,0 +1,553 @@
+<edmx:Edmx
+    xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx"
+    xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata"
+    xmlns:sap="http://www.sap.com/Protocols/SAPData" Version="1.0">
+    <edmx:Reference
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" Uri="./IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="Common"/>
+    </edmx:Reference>
+    <edmx:Reference
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" Uri="./IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CAPABILITIES',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="Org.OData.Capabilities.V1" Alias="Capabilities"/>
+    </edmx:Reference>
+    <edmx:Reference
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" Uri="./IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMUNICATION',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="Communication"/>
+    </edmx:Reference>
+    <edmx:Reference
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" Uri="./IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_AGGREGATION',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="Org.OData.Aggregation.V1" Alias="Aggregation"/>
+    </edmx:Reference>
+    <edmx:Reference
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" Uri="./IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PERSONALDATA',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.PersonalData.v1" Alias="PersonalData"/>
+    </edmx:Reference>
+    <edmx:DataServices m:DataServiceVersion="2.0">
+        <Schema
+            xmlns="http://schemas.microsoft.com/ado/2008/09/edm" Namespace="ZSRE_COM_SRV" xml:lang="zh" sap:schema-version="1">
+            <EntityType Name="OriginalContent" m:HasStream="true" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Documenttype"/>
+                    <PropertyRef Name="Documentnumber"/>
+                    <PropertyRef Name="Documentpart"/>
+                    <PropertyRef Name="Documentversion"/>
+                    <PropertyRef Name="ApplicationId"/>
+                    <PropertyRef Name="FileId"/>
+                </Key>
+                <Property Name="Documenttype" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="文档类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Documentnumber" Type="Edm.String" Nullable="false" MaxLength="32" sap:unicode="false" sap:label="文档" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Documentpart" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="文档部分" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Documentversion" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="文档版本" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ApplicationId" Type="Edm.String" Nullable="false" MaxLength="32" sap:unicode="false" sap:label="应用程序标识" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="FileId" Type="Edm.String" Nullable="false" MaxLength="32" sap:unicode="false" sap:label="文件标识" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Wsapplication" Type="Edm.String" MaxLength="3" sap:unicode="false" sap:label="应用程序" sap:creatable="false" sap:updatable="false" sap:sortable="false"/>
+                <Property Name="MarkForDeletion" Type="Edm.Boolean" sap:unicode="false" sap:label="标记为删除" sap:creatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Filesize" Type="Edm.String" MaxLength="12" sap:unicode="false" sap:label="文件大小" sap:creatable="false" sap:updatable="false"/>
+                <Property Name="Filename" Type="Edm.String" MaxLength="255" sap:unicode="false" sap:label="文件名" sap:creatable="false" sap:updatable="false"/>
+                <Property Name="ContentSource" Type="Edm.String" sap:unicode="false" sap:label="媒介源 URI" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ContentType" Type="Edm.String" MaxLength="128" sap:unicode="false" sap:label="内容类型" sap:updatable="false" sap:filterable="false"/>
+                <Property Name="Content" Type="Edm.Binary" sap:unicode="false" sap:label="媒介源的内容" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="CreatedBy" Type="Edm.String" MaxLength="12" sap:unicode="false" sap:label="创建人" sap:creatable="false" sap:updatable="false" sap:semantics="name"/>
+                <Property Name="FirstName" Type="Edm.String" MaxLength="25" sap:unicode="false" sap:label="名" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false" sap:semantics="givenname"/>
+                <Property Name="LastName" Type="Edm.String" MaxLength="25" sap:unicode="false" sap:label="姓" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false" sap:semantics="familyname"/>
+                <Property Name="FullName" Type="Edm.String" MaxLength="82" sap:unicode="false" sap:label="人名全称" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false" sap:semantics="name"/>
+                <Property Name="Department" Type="Edm.String" MaxLength="40" sap:unicode="false" sap:label="部门" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="CreatedAt" Type="Edm.DateTime" Precision="7" sap:unicode="false" sap:label="创建时间" sap:creatable="false" sap:updatable="false" sap:filterable="false" sap:semantics="dtstart"/>
+                <Property Name="Storagecategory" Type="Edm.String" MaxLength="10" sap:unicode="false" sap:label="存储类别" sap:creatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="OrgInfo" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Id"/>
+                </Key>
+                <Property Name="Id" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="唯一标识ID" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Depttype" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="机构类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Code" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="编码" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Name" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="名称" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Deptlevel" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="层级" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Superiorhid" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="上级ID" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Bidtype" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="招商类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="OrgAssoL01" Relationship="ZSRE_COM_SRV.OrgAssoL01" FromRole="FromRole_OrgAssoL01" ToRole="ToRole_OrgAssoL01"/>
+            </EntityType>
+            <EntityType Name="OrgLevel01" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Id"/>
+                </Key>
+                <Property Name="Name" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="名称" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Id" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="唯一标识ID" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Depttype" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="机构类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Code" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="编码" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Deptlevel" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="层级" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Superiorhid" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="上级ID" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Bidtype" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="招商类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="OrgAssoL02" Relationship="ZSRE_COM_SRV.OrgAssoL02" FromRole="FromRole_OrgAssoL02" ToRole="ToRole_OrgAssoL02"/>
+            </EntityType>
+            <EntityType Name="OrgLevel02" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Id"/>
+                </Key>
+                <Property Name="Deptlevel" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="层级" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Id" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="唯一标识ID" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Depttype" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="机构类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Code" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="编码" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Name" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="名称" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Superiorhid" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="上级ID" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Bidtype" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="招商类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="OrgLevel03" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Id"/>
+                </Key>
+                <Property Name="Id" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="唯一标识ID" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Depttype" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="机构类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Code" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="编码" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Name" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="名称" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Deptlevel" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="层级" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Superiorhid" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="上级ID" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Bidtype" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="招商类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="fileobtyp" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Objecttype"/>
+                </Key>
+                <Property Name="Objecttype" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="对象" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Objecttypetxt" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="对象类型描述" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Appcomponent" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="模块缩写" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="menu" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="ZmenuP"/>
+                    <PropertyRef Name="Zmenu"/>
+                </Key>
+                <Property Name="Mentp" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="菜单类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ZmenuP" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="菜单" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Icon" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="图标名称" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Zmenu" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="菜单" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Zurl" Type="Edm.String" Nullable="false" MaxLength="500" sap:unicode="false" sap:label="链接" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Zsort" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="排序标识02" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Zlevel" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="层级" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Active" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="激活" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ZmenuName" Type="Edm.String" Nullable="false" MaxLength="30" sap:unicode="false" sap:label="名称 1" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ZmenuNameMark" Type="Edm.String" Nullable="false" MaxLength="300" sap:unicode="false" sap:label="菜单描述(带层级)" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="menuact" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Zmenu"/>
+                </Key>
+                <Property Name="Name" Type="Edm.String" Nullable="false" MaxLength="30" sap:unicode="false" sap:label="名称 1" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Zmenu" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="菜单" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Actvt" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="作业" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="MothBtDates" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Sdate"/>
+                    <PropertyRef Name="Edate"/>
+                </Key>
+                <Property Name="Btdays" Type="Edm.Int32" sap:unicode="false" sap:label="间隔天数" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sdate" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="开始日期" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Edate" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="结束日期" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Zmonth" Type="Edm.Decimal" Precision="5" Scale="2" sap:unicode="false" sap:label="月份差" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="DepartInfo" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Id"/>
+                </Key>
+                <Property Name="Id" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="唯一标识ID" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Parentid" Type="Edm.String" MaxLength="50" sap:unicode="false" sap:label="树中父项的确认" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Depttype" Type="Edm.String" MaxLength="32" sap:unicode="false" sap:label="部门类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Name" Type="Edm.String" MaxLength="40" sap:unicode="false" sap:label="姓名" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Deptlevel" Type="Edm.String" MaxLength="50" sap:unicode="false" sap:label="层级" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Bidtype" Type="Edm.String" MaxLength="50" sap:unicode="false" sap:label="招商类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="DepAssoL01" Relationship="ZSRE_COM_SRV.DepAssoL01" FromRole="FromRole_DepAssoL01" ToRole="ToRole_DepAssoL01"/>
+            </EntityType>
+            <EntityType Name="DepLeve01" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Id"/>
+                </Key>
+                <Property Name="Id" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="唯一标识ID" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Parentid" Type="Edm.String" MaxLength="50" sap:unicode="false" sap:label="树中父项的确认" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Depttype" Type="Edm.String" MaxLength="32" sap:unicode="false" sap:label="部门类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Name" Type="Edm.String" MaxLength="40" sap:unicode="false" sap:label="姓名" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Deptlevel" Type="Edm.String" MaxLength="50" sap:unicode="false" sap:label="层级" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Bidtype" Type="Edm.String" MaxLength="50" sap:unicode="false" sap:label="招商类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="DepAssoL02" Relationship="ZSRE_COM_SRV.DepAssoL02" FromRole="FromRole_DepAssoL02" ToRole="ToRole_DepAssoL02"/>
+            </EntityType>
+            <EntityType Name="DepLeve02" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Parentid"/>
+                </Key>
+                <Property Name="Id" Type="Edm.String" MaxLength="50" sap:unicode="false" sap:label="唯一标识ID" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Name" Type="Edm.String" MaxLength="40" sap:unicode="false" sap:label="姓名" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Parentid" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="树中父项的确认" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Code" Type="Edm.String" MaxLength="255" sap:unicode="false" sap:label="编码" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Deptlevel" Type="Edm.String" MaxLength="50" sap:unicode="false" sap:label="层级" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Bidtype" Type="Edm.String" MaxLength="50" sap:unicode="false" sap:label="招商类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="DepAssoL03" Relationship="ZSRE_COM_SRV.DepAssoL03" FromRole="FromRole_DepAssoL03" ToRole="ToRole_DepAssoL03"/>
+            </EntityType>
+            <EntityType Name="DepLeve03" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Parentid"/>
+                </Key>
+                <Property Name="Id" Type="Edm.String" MaxLength="50" sap:unicode="false" sap:label="唯一标识ID" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Parentid" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="树中父项的确认" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Code" Type="Edm.String" MaxLength="255" sap:unicode="false" sap:label="编码" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Name" Type="Edm.String" MaxLength="40" sap:unicode="false" sap:label="姓名" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Deptlevel" Type="Edm.String" MaxLength="50" sap:unicode="false" sap:label="层级" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Bidtype" Type="Edm.String" MaxLength="50" sap:unicode="false" sap:label="招商类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="DepAssoL04" Relationship="ZSRE_COM_SRV.DepAssoL04" FromRole="FromRole_DepAssoL04" ToRole="ToRole_DepAssoL04"/>
+            </EntityType>
+            <EntityType Name="DepLeve04" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Parentid"/>
+                </Key>
+                <Property Name="Id" Type="Edm.String" MaxLength="50" sap:unicode="false" sap:label="唯一标识ID" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Parentid" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="树中父项的确认" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Code" Type="Edm.String" MaxLength="255" sap:unicode="false" sap:label="编码" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Name" Type="Edm.String" MaxLength="40" sap:unicode="false" sap:label="姓名" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Deptlevel" Type="Edm.String" MaxLength="50" sap:unicode="false" sap:label="层级" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Bidtype" Type="Edm.String" MaxLength="50" sap:unicode="false" sap:label="招商类型" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="userInfo" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Ernam"/>
+                </Key>
+                <Property Name="Ernam" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="用户名" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="deptlevel" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="层级" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Code" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="员工ID" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="id" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="编码" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Accountname" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="登录名" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="name1" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="名称" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Name" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="姓名" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="userTocode" Relationship="ZSRE_COM_SRV.userTocode" FromRole="FromRole_userTocode" ToRole="ToRole_userTocode"/>
+            </EntityType>
+            <EntityType Name="approveLink" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Objkey"/>
+                </Key>
+                <Property Name="BpmUrl" Type="Edm.String" Nullable="false" MaxLength="500" sap:unicode="false" sap:label="BPM链接URL / LoginKey" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Objkey" Type="Edm.Guid" Nullable="false" sap:unicode="false" sap:label="单据GUID" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="codelist" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Ernam"/>
+                    <PropertyRef Name="id"/>
+                </Key>
+                <Property Name="Ernam" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="用户名" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="id" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="编码" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="name1" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="名称" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="exportloginfo" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Service"/>
+                    <PropertyRef Name="Filter"/>
+                </Key>
+                <Property Name="Service" Type="Edm.String" Nullable="false" MaxLength="100" sap:unicode="false" sap:label="服务名称" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Filter" Type="Edm.String" Nullable="false" MaxLength="225" sap:unicode="false" sap:label="过滤条件" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="ZCSFI_I_ORGINFOAType" sap:label="主数据管理-员工和单位" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="id"/>
+                </Key>
+                <Property Name="id" Type="Edm.String" Nullable="false" MaxLength="50" sap:label="唯一标识ID" sap:value-list="standard"/>
+                <Property Name="code" Type="Edm.String" MaxLength="20" sap:label="员工ID"/>
+                <Property Name="zuserid" Type="Edm.String" MaxLength="50" sap:label="登录名"/>
+                <Property Name="name" Type="Edm.String" MaxLength="40" sap:label="姓名"/>
+                <Property Name="orghid" Type="Edm.String" MaxLength="50" sap:label="所属组织单元"/>
+                <Property Name="orgname" Type="Edm.String" MaxLength="50" sap:display-format="UpperCase" sap:label="名称"/>
+                <Property Name="fullpathtext" Type="Edm.String" MaxLength="255" sap:display-format="UpperCase" sap:label="全路径名称"/>
+                <NavigationProperty Name="to_orgdb" Relationship="ZSRE_COM_SRV.assoc_99EF2702F11F1E139686C7A062266C80" FromRole="FromRole_assoc_99EF2702F11F1E139686C7A062266C80" ToRole="ToRole_assoc_99EF2702F11F1E139686C7A062266C80"/>
+            </EntityType>
+            <EntityType Name="ZCSFI_I_ORGINFODBType" sap:label="主数据管理-组织结构关联员工关系" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="id"/>
+                    <PropertyRef Name="orghid"/>
+                    <PropertyRef Name="employeeid"/>
+                </Key>
+                <Property Name="id" Type="Edm.String" Nullable="false" MaxLength="50" sap:text="name" sap:label="唯一标识ID"/>
+                <Property Name="orghid" Type="Edm.String" Nullable="false" MaxLength="50" sap:label="所属组织单元"/>
+                <Property Name="employeeid" Type="Edm.String" Nullable="false" MaxLength="50" sap:label="员工外键"/>
+                <Property Name="name" Type="Edm.String" MaxLength="50" sap:display-format="UpperCase" sap:label="名称"/>
+                <Property Name="fullpathtext" Type="Edm.String" MaxLength="255" sap:display-format="UpperCase" sap:label="全路径名称"/>
+            </EntityType>
+            <EntityType Name="ZCSRE_I_BRABITType" sap:label="品牌&amp;业态关联视图" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="brandid"/>
+                </Key>
+                <Property Name="brandid" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:text="brandname" sap:label="品牌ID"/>
+                <Property Name="brandname" Type="Edm.String" MaxLength="50" sap:label="品牌名称"/>
+                <Property Name="brandzh" Type="Edm.String" MaxLength="50" sap:label="品牌中文名"/>
+                <Property Name="branden" Type="Edm.String" MaxLength="50" sap:label="品牌英文名"/>
+                <Property Name="biztypeid" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:text="full_name" sap:label="业态ID"/>
+                <Property Name="grade" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="品牌等级"/>
+                <Property Name="status" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="状态"/>
+                <Property Name="biztype_name" Type="Edm.String" MaxLength="50" sap:display-format="UpperCase" sap:label="业态名称"/>
+                <Property Name="full_name" Type="Edm.String" MaxLength="200" sap:display-format="UpperCase" sap:label="业态全称"/>
+                <Property Name="graddesc" Type="Edm.String" MaxLength="60" sap:label="简短描述" sap:quickinfo="固定值的短文本"/>
+            </EntityType>
+            <EntityType Name="zcsre_i_condtypeType" sap:label="合同管理-条件类型搜索帮助视图" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="zprojid"/>
+                    <PropertyRef Name="condtype"/>
+                </Key>
+                <Property Name="zprojid" Type="Edm.String" Nullable="false" MaxLength="20" sap:display-format="UpperCase" sap:label="商管项目(业务财务)ID"/>
+                <Property Name="condtype" Type="Edm.String" Nullable="false" MaxLength="4" sap:display-format="UpperCase" sap:label="费项编码"/>
+                <Property Name="ztzbill" Type="Edm.String" MaxLength="2" sap:display-format="UpperCase" sap:label="调整账单类型"/>
+                <Property Name="mwskz" Type="Edm.String" MaxLength="2" sap:display-format="UpperCase" sap:label="税码" sap:quickinfo="销售/购买税代码"/>
+                <Property Name="xcondtypem" Type="Edm.String" MaxLength="30" sap:label="费项描述"/>
+                <Property Name="condgroup" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="费项组"/>
+                <Property Name="text1" Type="Edm.String" MaxLength="50" sap:label="描述" sap:quickinfo="附加税值名"/>
+                <Property Name="kbetr" Type="Edm.Decimal" Precision="12" Scale="3" sap:label="条件金额" sap:quickinfo="不存在等级的条件金额或百分比"/>
+            </EntityType>
+            <EntityType Name="ZCSRE_I_FLOORINFOType" sap:label="商管-楼层主数据" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="zkey"/>
+                </Key>
+                <Property Name="zkey" Type="Edm.String" Nullable="false" MaxLength="20" sap:display-format="UpperCase" sap:label="键值"/>
+                <Property Name="floor" Type="Edm.String" MaxLength="5" sap:display-format="UpperCase" sap:label="楼层编号"/>
+            </EntityType>
+            <EntityType Name="ZCSRE_I_PROJECTTREEType" sap:label="项目区域结构" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="id"/>
+                </Key>
+                <Property Name="id" Type="Edm.String" Nullable="false" MaxLength="50" sap:label="唯一标识ID"/>
+                <Property Name="parentid" Type="Edm.String" MaxLength="50" sap:label="树中父项的确认"/>
+                <Property Name="deptlevel" Type="Edm.String" MaxLength="50" sap:display-format="UpperCase" sap:label="层级"/>
+                <Property Name="areaId" Type="Edm.String" MaxLength="255" sap:label="编码"/>
+                <Property Name="name" Type="Edm.String" MaxLength="40" sap:label="姓名"/>
+                <Property Name="gcode" Type="Edm.String" MaxLength="24" sap:label="商管业务ID"/>
+                <Property Name="squareid" Type="Edm.String" MaxLength="20" sap:display-format="UpperCase" sap:label="商管项目(业务财务)ID"/>
+                <Property Name="squarename" Type="Edm.String" MaxLength="50" sap:display-format="UpperCase" sap:label="项目名称"/>
+                <Property Name="zxnxmlx" Type="Edm.String" MaxLength="2" sap:display-format="UpperCase" sap:label="虚拟项目类型"/>
+            </EntityType>
+            <EntityType Name="ZCSRE_I_PRONAMType" sap:label="铺位信息管理-项目名称视图" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="zprojid"/>
+                </Key>
+                <Property Name="zprojid" Type="Edm.String" Nullable="false" MaxLength="20" sap:display-format="UpperCase" sap:text="zprojnm" sap:label="商管项目(业务财务)ID"/>
+                <Property Name="gcode" Type="Edm.String" MaxLength="24" sap:label="商管业务ID"/>
+                <Property Name="zprojnm" Type="Edm.String" MaxLength="50" sap:display-format="UpperCase" sap:label="项目名称"/>
+                <Property Name="commercialarea" Type="Edm.Decimal" Precision="17" Scale="4" sap:label="商业建筑面积"/>
+                <Property Name="stage" Type="Edm.String" MaxLength="2" sap:display-format="UpperCase" sap:label="经营阶段"/>
+                <Property Name="zopeningdate" Type="Edm.DateTime" Precision="0" sap:display-format="Date" sap:label="开业日期"/>
+                <Property Name="stagetxt" Type="Edm.String" MaxLength="60" sap:label="简短描述" sap:quickinfo="固定值的短文本"/>
+            </EntityType>
+            <EntityType Name="ZCSRE_I_YESNOType" sap:label="商管是否Y/N搜索帮助视图" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="zkey"/>
+                </Key>
+                <Property Name="zkey" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:text="value" sap:label="下限值" sap:quickinfo="域值：单值/上限"/>
+                <Property Name="value" Type="Edm.String" MaxLength="60" sap:label="简短描述" sap:quickinfo="固定值的短文本"/>
+            </EntityType>
+            <EntityType Name="ZCSYC_I_EMPLOYEEType" sap:label="结算管理-账单调整经办人" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="code"/>
+                </Key>
+                <Property Name="code" Type="Edm.String" Nullable="false" MaxLength="20" sap:label="员工ID"/>
+                <Property Name="id" Type="Edm.String" MaxLength="50" sap:label="唯一标识ID"/>
+                <Property Name="accountname" Type="Edm.String" MaxLength="50" sap:label="登录名"/>
+                <Property Name="name" Type="Edm.String" MaxLength="40" sap:label="姓名"/>
+                <Property Name="deptid" Type="Edm.String" MaxLength="50" sap:label="唯一标识ID"/>
+                <Property Name="bidname" Type="Edm.String" MaxLength="50" sap:display-format="UpperCase" sap:label="名称"/>
+                <Property Name="orghid" Type="Edm.String" MaxLength="50" sap:label="所属组织单元"/>
+                <Property Name="orghnm" Type="Edm.String" MaxLength="50" sap:display-format="UpperCase" sap:label="名称"/>
+                <Property Name="bidtype" Type="Edm.String" MaxLength="60" sap:label="简短描述" sap:quickinfo="固定值的短文本"/>
+                <Property Name="bidtypeid" Type="Edm.String" MaxLength="1"/>
+                <Property Name="fullpathtext" Type="Edm.String" MaxLength="255" sap:display-format="UpperCase" sap:label="全路径名称"/>
+            </EntityType>
+            <EntityType Name="ZSCRE_I_EMPLOYEEType" sap:label="多经合同-招商负责人/推荐人" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="code"/>
+                </Key>
+                <Property Name="code" Type="Edm.String" Nullable="false" MaxLength="20" sap:label="员工ID"/>
+                <Property Name="id" Type="Edm.String" MaxLength="50" sap:label="唯一标识ID"/>
+                <Property Name="accountname" Type="Edm.String" MaxLength="50" sap:label="登录名"/>
+                <Property Name="name" Type="Edm.String" MaxLength="40" sap:label="姓名"/>
+                <Property Name="deptid" Type="Edm.String" MaxLength="50" sap:label="唯一标识ID"/>
+                <Property Name="bidname" Type="Edm.String" MaxLength="50" sap:display-format="UpperCase" sap:label="名称"/>
+                <Property Name="orghid" Type="Edm.String" MaxLength="50" sap:label="所属组织单元"/>
+                <Property Name="orghnm" Type="Edm.String" MaxLength="50" sap:display-format="UpperCase" sap:label="名称"/>
+                <Property Name="bidtype" Type="Edm.String" MaxLength="60" sap:label="简短描述" sap:quickinfo="固定值的短文本"/>
+                <Property Name="bidtypeid" Type="Edm.String" MaxLength="1"/>
+                <Property Name="fullpathtext" Type="Edm.String" MaxLength="255" sap:display-format="UpperCase" sap:label="全路径名称"/>
+            </EntityType>
+            <Association Name="OrgAssoL01" sap:content-version="1">
+                <End Type="ZSRE_COM_SRV.OrgInfo" Multiplicity="1" Role="FromRole_OrgAssoL01"/>
+                <End Type="ZSRE_COM_SRV.OrgLevel01" Multiplicity="*" Role="ToRole_OrgAssoL01"/>
+            </Association>
+            <Association Name="assoc_99EF2702F11F1E139686C7A062266C80" sap:content-version="1">
+                <End Type="ZSRE_COM_SRV.ZCSFI_I_ORGINFOAType" Multiplicity="1" Role="FromRole_assoc_99EF2702F11F1E139686C7A062266C80"/>
+                <End Type="ZSRE_COM_SRV.ZCSFI_I_ORGINFODBType" Multiplicity="0..1" Role="ToRole_assoc_99EF2702F11F1E139686C7A062266C80"/>
+            </Association>
+            <Association Name="OrgAssoL02" sap:content-version="1">
+                <End Type="ZSRE_COM_SRV.OrgLevel01" Multiplicity="1" Role="FromRole_OrgAssoL02"/>
+                <End Type="ZSRE_COM_SRV.OrgLevel02" Multiplicity="*" Role="ToRole_OrgAssoL02"/>
+            </Association>
+            <Association Name="DepAssoL04" sap:content-version="1">
+                <End Type="ZSRE_COM_SRV.DepLeve03" Multiplicity="1" Role="FromRole_DepAssoL04"/>
+                <End Type="ZSRE_COM_SRV.DepLeve04" Multiplicity="*" Role="ToRole_DepAssoL04"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_DepAssoL04">
+                        <PropertyRef Name="Parentid"/>
+                    </Principal>
+                    <Dependent Role="ToRole_DepAssoL04">
+                        <PropertyRef Name="Parentid"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="DepAssoL02" sap:content-version="1">
+                <End Type="ZSRE_COM_SRV.DepLeve01" Multiplicity="1" Role="FromRole_DepAssoL02"/>
+                <End Type="ZSRE_COM_SRV.DepLeve02" Multiplicity="*" Role="ToRole_DepAssoL02"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_DepAssoL02">
+                        <PropertyRef Name="Id"/>
+                    </Principal>
+                    <Dependent Role="ToRole_DepAssoL02">
+                        <PropertyRef Name="Parentid"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="userTocode" sap:content-version="1">
+                <End Type="ZSRE_COM_SRV.userInfo" Multiplicity="0..1" Role="FromRole_userTocode"/>
+                <End Type="ZSRE_COM_SRV.codelist" Multiplicity="*" Role="ToRole_userTocode"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_userTocode">
+                        <PropertyRef Name="Ernam"/>
+                    </Principal>
+                    <Dependent Role="ToRole_userTocode">
+                        <PropertyRef Name="Ernam"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="DepAssoL03" sap:content-version="1">
+                <End Type="ZSRE_COM_SRV.DepLeve02" Multiplicity="1" Role="FromRole_DepAssoL03"/>
+                <End Type="ZSRE_COM_SRV.DepLeve03" Multiplicity="*" Role="ToRole_DepAssoL03"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_DepAssoL03">
+                        <PropertyRef Name="Parentid"/>
+                    </Principal>
+                    <Dependent Role="ToRole_DepAssoL03">
+                        <PropertyRef Name="Parentid"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="DepAssoL01" sap:content-version="1">
+                <End Type="ZSRE_COM_SRV.DepartInfo" Multiplicity="1" Role="FromRole_DepAssoL01"/>
+                <End Type="ZSRE_COM_SRV.DepLeve01" Multiplicity="*" Role="ToRole_DepAssoL01"/>
+            </Association>
+            <EntityContainer Name="ZSRE_COM_SRV_Entities" m:IsDefaultEntityContainer="true" sap:message-scope-supported="true" sap:supported-formats="atom json xlsx">
+                <EntitySet Name="ZCSFI_I_ORGINFOA" EntityType="ZSRE_COM_SRV.ZCSFI_I_ORGINFOAType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"/>
+                <EntitySet Name="ZCSFI_I_ORGINFODB" EntityType="ZSRE_COM_SRV.ZCSFI_I_ORGINFODBType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:searchable="true" sap:content-version="1"/>
+                <EntitySet Name="ZCSRE_I_BRABIT" EntityType="ZSRE_COM_SRV.ZCSRE_I_BRABITType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:searchable="true" sap:content-version="1"/>
+                <EntitySet Name="zcsre_i_condtype" EntityType="ZSRE_COM_SRV.zcsre_i_condtypeType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"/>
+                <EntitySet Name="ZCSRE_I_FLOORINFO" EntityType="ZSRE_COM_SRV.ZCSRE_I_FLOORINFOType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"/>
+                <EntitySet Name="ZCSRE_I_PROJECTTREE" EntityType="ZSRE_COM_SRV.ZCSRE_I_PROJECTTREEType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"/>
+                <EntitySet Name="ZCSRE_I_PRONAM" EntityType="ZSRE_COM_SRV.ZCSRE_I_PRONAMType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:searchable="true" sap:content-version="1"/>
+                <EntitySet Name="ZCSRE_I_YESNO" EntityType="ZSRE_COM_SRV.ZCSRE_I_YESNOType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"/>
+                <EntitySet Name="ZCSYC_I_EMPLOYEE" EntityType="ZSRE_COM_SRV.ZCSYC_I_EMPLOYEEType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"/>
+                <EntitySet Name="ZSCRE_I_EMPLOYEE" EntityType="ZSRE_COM_SRV.ZSCRE_I_EMPLOYEEType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"/>
+                <EntitySet Name="OriginalContentSet" EntityType="ZSRE_COM_SRV.OriginalContent" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="OrgInfoSet" EntityType="ZSRE_COM_SRV.OrgInfo" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="OrgLevel01Set" EntityType="ZSRE_COM_SRV.OrgLevel01" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="OrgLevel02Set" EntityType="ZSRE_COM_SRV.OrgLevel02" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="OrgLevel03Set" EntityType="ZSRE_COM_SRV.OrgLevel03" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="fileobtypSet" EntityType="ZSRE_COM_SRV.fileobtyp" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="menuSet" EntityType="ZSRE_COM_SRV.menu" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="menuactSet" EntityType="ZSRE_COM_SRV.menuact" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="MothBtDatesSet" EntityType="ZSRE_COM_SRV.MothBtDates" sap:label="计算日期间隔月份" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="DepartInfoSet" EntityType="ZSRE_COM_SRV.DepartInfo" sap:label="招商单位" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="DepLeve01Set" EntityType="ZSRE_COM_SRV.DepLeve01" sap:label="招商单位200" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="DepLeve02Set" EntityType="ZSRE_COM_SRV.DepLeve02" sap:label="招商单位240" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="DepLeve03Set" EntityType="ZSRE_COM_SRV.DepLeve03" sap:label="招商单位280" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="DepLeve04Set" EntityType="ZSRE_COM_SRV.DepLeve04" sap:label="招商单位320" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="userInfoSet" EntityType="ZSRE_COM_SRV.userInfo" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="approveLinkSet" EntityType="ZSRE_COM_SRV.approveLink" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="codelistSet" EntityType="ZSRE_COM_SRV.codelist" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="exportloginfoSet" EntityType="ZSRE_COM_SRV.exportloginfo" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <AssociationSet Name="OrgAssoL01Set" Association="ZSRE_COM_SRV.OrgAssoL01" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="OrgInfoSet" Role="FromRole_OrgAssoL01"/>
+                    <End EntitySet="OrgLevel01Set" Role="ToRole_OrgAssoL01"/>
+                </AssociationSet>
+                <AssociationSet Name="userTocode" Association="ZSRE_COM_SRV.userTocode" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="userInfoSet" Role="FromRole_userTocode"/>
+                    <End EntitySet="codelistSet" Role="ToRole_userTocode"/>
+                </AssociationSet>
+                <AssociationSet Name="DepAssoL02Set" Association="ZSRE_COM_SRV.DepAssoL02" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="DepLeve01Set" Role="FromRole_DepAssoL02"/>
+                    <End EntitySet="DepLeve02Set" Role="ToRole_DepAssoL02"/>
+                </AssociationSet>
+                <AssociationSet Name="DepAssoL04Set" Association="ZSRE_COM_SRV.DepAssoL04" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="DepLeve03Set" Role="FromRole_DepAssoL04"/>
+                    <End EntitySet="DepLeve04Set" Role="ToRole_DepAssoL04"/>
+                </AssociationSet>
+                <AssociationSet Name="DepAssoL03Set" Association="ZSRE_COM_SRV.DepAssoL03" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="DepLeve02Set" Role="FromRole_DepAssoL03"/>
+                    <End EntitySet="DepLeve03Set" Role="ToRole_DepAssoL03"/>
+                </AssociationSet>
+                <AssociationSet Name="OrgAssoL02Set" Association="ZSRE_COM_SRV.OrgAssoL02" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="OrgLevel01Set" Role="FromRole_OrgAssoL02"/>
+                    <End EntitySet="OrgLevel02Set" Role="ToRole_OrgAssoL02"/>
+                </AssociationSet>
+                <AssociationSet Name="DepAssoL01Set" Association="ZSRE_COM_SRV.DepAssoL01" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="DepartInfoSet" Role="FromRole_DepAssoL01"/>
+                    <End EntitySet="DepLeve01Set" Role="ToRole_DepAssoL01"/>
+                </AssociationSet>
+                <AssociationSet Name="assoc_99EF2702F11F1E139686C7A062266C80" Association="ZSRE_COM_SRV.assoc_99EF2702F11F1E139686C7A062266C80" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="ZCSFI_I_ORGINFOA" Role="FromRole_assoc_99EF2702F11F1E139686C7A062266C80"/>
+                    <End EntitySet="ZCSFI_I_ORGINFODB" Role="ToRole_assoc_99EF2702F11F1E139686C7A062266C80"/>
+                </AssociationSet>
+                <FunctionImport Name="GetAllOriginals" ReturnType="Collection(ZSRE_COM_SRV.OriginalContent)" EntitySet="OriginalContentSet" m:HttpMethod="GET">
+                    <Parameter Name="OBJECTTYPE" Type="Edm.String" Mode="In"/>
+                    <Parameter Name="OBJECTKEY" Type="Edm.String" Mode="In"/>
+                </FunctionImport>
+            </EntityContainer>
+            <Annotations
+                xmlns="http://docs.oasis-open.org/odata/ns/edm" Target="ZSRE_COM_SRV.ZCSFI_I_ORGINFOAType/id">
+                <Annotation Term="Common.ValueList">
+                    <Record>
+                        <PropertyValue Property="Label" String="主数据管理-组织结构关联员工关系"/>
+                        <PropertyValue Property="CollectionPath" String="ZCSFI_I_ORGINFODB"/>
+                        <PropertyValue Property="SearchSupported" Bool="true"/>
+                        <PropertyValue Property="Parameters">
+                            <Collection>
+                                <Record Type="Common.ValueListParameterInOut">
+                                    <PropertyValue Property="LocalDataProperty" PropertyPath="id"/>
+                                    <PropertyValue Property="ValueListProperty" String="employeeid"/>
+                                </Record>
+                                <Record Type="Common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="id"/>
+                                </Record>
+                                <Record Type="Common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="orghid"/>
+                                </Record>
+                                <Record Type="Common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="name"/>
+                                </Record>
+                                <Record Type="Common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="fullpathtext"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations
+                xmlns="http://docs.oasis-open.org/odata/ns/edm" Target="ZSRE_COM_SRV.ZSRE_COM_SRV_Entities">
+                <Annotation Term="Aggregation.ApplySupported">
+                    <Record>
+                        <PropertyValue Property="Transformations">
+                            <Collection>
+                                <String>aggregate</String>
+                                <String>groupby</String>
+                                <String>filter</String>
+                            </Collection>
+                        </PropertyValue>
+                        <PropertyValue Property="Rollup" EnumMember="None"/>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <atom:link
+                xmlns:atom="http://www.w3.org/2005/Atom" rel="self" href="./sap/ZSRE_COM_SRV/$metadata"/>
+                <atom:link
+                    xmlns:atom="http://www.w3.org/2005/Atom" rel="latest-version" href="./sap/ZSRE_COM_SRV/$metadata"/>
+                </Schema>
+            </edmx:DataServices>
+        </edmx:Edmx>

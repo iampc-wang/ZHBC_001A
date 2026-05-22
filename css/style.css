@@ -1,0 +1,4762 @@
+@font-face {
+    font-family: 'icomoon';
+    src: url('fonts/icomoon.eot?9j7erx');
+    src: url('fonts/icomoon.eot?9j7erx#iefix') format('embedded-opentype'), url('fonts/icomoon.ttf?9j7erx') format('truetype'), url('fonts/icomoon.woff?9j7erx') format('woff'), url('fonts/icomoon.svg?9j7erx#icomoon') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: block;
+}
+
+[class^="icon-"],
+[class*=" icon-"] {
+    /* use !important to prevent issues with browser extensions that change fonts */
+    font-family: 'icomoon' !important;
+    speak: never;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    /* Better Font Rendering =========== */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-ic-0:before {
+    content: "\e900";
+}
+
+.icon-ic-1:before {
+    content: "\e901";
+}
+
+.icon-ic-2:before {
+    content: "\e902";
+}
+
+.icon-ic-3:before {
+    content: "\e903";
+}
+
+.icon-ic-4:before {
+    content: "\e904";
+}
+
+.icon-ic-5:before {
+    content: "\e905";
+}
+
+.icon-ic-6:before {
+    content: "\e906";
+}
+
+.icon-ic-7:before {
+    content: "\e907";
+}
+
+.icon-ic-8:before {
+    content: "\e908";
+}
+
+.icon-ic-9:before {
+    content: "\e909";
+}
+
+.icon-ic-10:before {
+    content: "\e90a";
+}
+
+.icon-ic-11:before {
+    content: "\e90b";
+}
+
+.icon-ic-12:before {
+    content: "\e90c";
+}
+
+.icon-ic-13:before {
+    content: "\e90d";
+}
+
+.icon-ic-14:before {
+    content: "\e90e";
+}
+
+.icon-ic-15:before {
+    content: "\e90f";
+}
+
+.icon-ic-16:before {
+    content: "\e910";
+}
+
+.icon-ic-17:before {
+    content: "\e911";
+}
+
+.icon-ic-18:before {
+    content: "\e912";
+}
+
+.icon-ic-19:before {
+    content: "\e913";
+}
+
+.icon-ic-20:before {
+    content: "\e914";
+}
+
+.icon-ic-21 .path1:before {
+    content: "\e915";
+    /*color: rgb(44, 44, 44);*/
+    font-size: 2rem;
+}
+
+.icon-ic-21 .path2:before {
+    content: "\e916";
+    margin-left: -1em;
+    /*color: rgb(44, 44, 44);*/
+    /*opacity: 0.5;*/
+    font-size: 2rem;
+}
+
+.icon-red-style {
+    color: red;
+}
+
+.icon-orange-style {
+    color: orange;
+}
+
+.icon-green-style {
+    color: green;
+}
+
+.XsapUiIcon {
+    font-size: 14px;
+    margin-right: 8px;
+}
+
+.bodyCenter {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.sapTntToolHeader.sapMTB {
+    box-shadow: inset 0 -0.0625rem 0 0 transparent !important;
+}
+
+.MenuIconTabHeader {}
+
+html {
+    font-family: "Microsoft YaHei", "PingFang Sc", "思源黑体", Helvetica Neue, Helvetica, Arial, sans-serif !important;
+}
+
+.sapUiBody {
+    font-family: "Microsoft YaHei", "PingFang Sc", "思源黑体", Helvetica Neue, Helvetica, Arial, sans-serif !important;
+}
+
+.sapTntNavLI li:focus>.sapTntNavLIItem::before,
+.sapTntNavLIItem:focus::before {
+    border: 0px dotted #000000 !important;
+}
+
+
+/*首页*/
+
+#__page0 {
+    background: #f2f3f5;
+}
+
+.initpage-page {
+    box-sizing: border-box;
+    padding: 10px;
+    background: #f2f3f5;
+}
+
+.initpage-panel {
+    box-sizing: border-box;
+    padding: 20px;
+    margin-bottom: 14px;
+    background: #fff;
+}
+
+.initpage-panel-last-box {
+    padding-left: 20px;
+}
+
+.initpage-panel-title {
+    font-size: 18px;
+    height: 24px;
+    font-weight: 400;
+    color: rgb(51, 51, 51);
+}
+
+.initpage-banner {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding-top: 12%;
+}
+
+.initpage-banner img {
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+
+
+/*公告栏*/
+
+.initpage-info-carousel-panel * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.initpage-info-carousel-panel {
+    position: relative;
+    float: left;
+    padding-left: 20px;
+    height: 90px;
+    width: calc(100% - 90px);
+    background: #eaf8ee;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+.initpage-info-carousel-panel li {
+    position: relative;
+    list-style: none;
+    height: 90px;
+    width: calc(100% - 20px);
+    font-size: 14px;
+}
+
+.initpage-info-carousel-panel li .title {
+    position: absolute;
+    top: 20px;
+}
+
+.initpage-info-carousel-panel li .title .level {
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+.initpage-info-carousel-panel li .title .levelA {
+    color: #F88000;
+    border: 1px solid #F88000;
+}
+
+.initpage-info-carousel-panel li .viewmore {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: 20px;
+    right: 30px;
+    cursor: pointer;
+}
+
+.initpage-info-carousel-panel li .viewmore:hover {
+    color: #33BB5E;
+}
+
+.initpage-info-carousel-box {
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+
+
+/*轮播点*/
+
+.initpage-info-carousel-panel .tab {
+    position: absolute;
+    top: calc(50% - 30px);
+    right: 10px;
+    width: 10px;
+}
+
+.initpage-info-carousel-panel .tab span {
+    display: inline-block;
+    width: 3px;
+    height: 12px;
+    margin: 3px;
+    background: rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    border: 2px solid rgba(0, 0, 0, 0.1);
+    border-radius: 2em;
+}
+
+.initpage-info-carousel-panel .tab span.on {
+    background: #33BB5E;
+    border: 2px solid #33BB5E;
+}
+
+.initpage-info-carousel-panel .tab span:hover {
+    background: #33BB5E;
+}
+
+.initpage-info-panel {
+    overflow: hidden;
+    height: 90px;
+    width: 100%;
+    margin-top: 24px;
+    /*background: url(../photo/bg-info@2x.png);*/
+    background-size: cover;
+}
+
+.initpage-info-des {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    float: left;
+    width: 90px;
+    height: 90px;
+    background-image: linear-gradient(to bottom right, #52c676, #8de7a7);
+    background-size: 100% 100%;
+    font-size: 28px;
+    color: white;
+}
+
+.initpage-info-panel-des {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    float: left;
+    width: 90px;
+    height: 90px;
+    background-size: 100% 100%;
+    color: white;
+    font-size: 28px;
+}
+
+.initpage-service-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.initpage-service-btn {
+    position: relative;
+    overflow: hidden;
+    width: 49%;
+    padding-top: 9%;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.initpage-service-btn img {
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+
+.initpage-workorder-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.initpage-workorder-panel .sapMFlexItem {
+    width: 32% !important;
+}
+
+.initpage-workorder-left-item {
+    box-sizing: border-box;
+    position: relative;
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.initpage-workorder-left-time {
+    display: flex;
+    align-items: center;
+    color: #666666;
+}
+
+.initpage-workorder-left-title {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #333333;
+}
+
+.initpage-workorder-left-tag {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 10px;
+    right: 0px;
+    height: 32px;
+    width: 74px;
+    font-size: 14px;
+    border-radius: 2em 0 0 2em;
+}
+
+
+/*已处理*/
+
+.initpage-workorder-left-tag-A-bg {
+    background: rgba(51, 187, 94, 0.1);
+}
+
+.initpage-workorder-left-tag-A {
+    color: #33BB5E;
+}
+
+
+/*处理中*/
+
+.initpage-workorder-left-tag-B-bg {
+    background: rgba(248, 128, 0, 0.1);
+}
+
+.initpage-workorder-left-tag-B {
+    color: #F88000;
+}
+
+
+/*待处理*/
+
+.initpage-workorder-left-tag-C-bg {
+    background: rgba(4, 148, 223, 0.1);
+}
+
+.initpage-workorder-left-tag-C {
+    color: #0494DF;
+}
+
+.initpage-workorder-right {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 130px;
+    width: 8%;
+    padding: 20px;
+    background: #effaf2;
+    color: #33BB5E;
+    font-size: 14px;
+    text-align: center;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+/*** Warning Item Begin ***/
+
+.initpage-warningitem-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.initpage-warningitem-item-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.initpage-warningitem-panel .sapMFlexItem {
+    width: 100% !important;
+}
+
+.initpage-warningitem-btn {
+    position: relative;
+    overflow: hidden;
+    width: 49%;
+    /*padding-top: 9%;*/
+    /*border-radius: 8px;*/
+    cursor: pointer;
+}
+
+.justBox {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.initpage-warningitem-left-item {
+    box-sizing: border-box;
+    position: relative;
+    padding: 10px;
+    width: 32%;
+    height: 100%;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.initpage-warningitem-left-item-red {
+    border-color: red;
+}
+
+.initpage-warningitem-left-item-orange {
+    border-color: orange;
+}
+
+.initpage-warningitem-left-item-green {
+    border-color: green;
+}
+
+.initpage-warningitem-left-time {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: red;
+}
+
+.initpage-warningitem-left-top-red {
+    /*display: flex;*/
+    align-items: center;
+    font-size: 1vw;
+    height: 22px;
+    width: 100%;
+    color: red;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+.initpage-warningitem-left-top-orange {
+    /*display: flex;*/
+    align-items: center;
+    font-size: 1vw;
+    height: 22px;
+    min-width: 50px;
+    color: orange;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+.initpage-warningitem-left-top-green {
+    /*display: flex;*/
+    align-items: center;
+    font-size: 1vw;
+    height: 22px;
+    min-width: 50px;
+    color: green;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+.initpage-warningitem-left-title {
+    /*margin-top: 20px;*/
+    font-size: 14px;
+    color: #333333;
+}
+
+.initpage-warningitem-left-title-red {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    /*margin-top: 30px;*/
+    font-size: 0.9vw;
+    color: red;
+}
+
+.initpage-warningitem-left-title-orange {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    /*margin-top: 30px;*/
+    font-size: 0.9vw;
+    color: orange;
+}
+
+.initpage-warningitem-left-title-green {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    /*margin-top: 30px;*/
+    font-size: 0.9vw;
+    color: green;
+}
+
+.initpage-warningitem-left-tag {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 10px;
+    right: 0px;
+    height: 32px;
+    width: 74px;
+    font-size: 14px;
+    border-radius: 2em 0 0 2em;
+}
+
+.initpage-warningitem-right-tag {
+    box-sizing: border-box;
+    display: flex;
+    align-items: end;
+    justify-content: flex-end;
+    /*position: absolute;*/
+    height: 90%;
+    width: 50px;
+    font-size: 2.2rem;
+    border-radius: 2em 0 0 2em;
+}
+
+
+/*已处理*/
+
+.initpage-warningitem-left-tag-A-bg {
+    background: rgba(51, 187, 94, 0.1);
+}
+
+.initpage-warningitem-left-tag-A {
+    color: #33BB5E;
+}
+
+.initpage-warningitem-right-tag-A-bg {
+    background: rgba(51, 187, 94, 0.1);
+}
+
+.initpage-warningitem-right-tag-A {
+    margin-left: 0.6vw;
+    font-weight: bold;
+}
+
+
+/*处理中*/
+
+.initpage-warningitem-left-tag-B-bg {
+    background: rgba(248, 128, 0, 0.1);
+}
+
+.initpage-warningitem-left-tag-B {
+    color: #F88000;
+}
+
+.initpage-warningitem-right-tag-B-bg {
+    background: rgba(248, 128, 0, 0.1);
+}
+
+.initpage-warningitem-right-tag-B {
+    margin-left: 0.6vw;
+    font-weight: bold;
+}
+
+
+/*待处理*/
+
+.initpage-warningitem-left-tag-C-bg {
+    background: rgba(4, 148, 223, 0.1);
+}
+
+.initpage-warningitem-left-tag-C {
+    color: #0494DF;
+}
+
+.initpage-warningitem-right-tag-C-bg {
+    background: rgba(4, 148, 223, 0.1);
+}
+
+.initpage-warningitem-right-tag-C {
+    margin-left: 0.6vw;
+    font-weight: bold;
+}
+
+.initpage-warningitem-left-font {
+    margin-left: 8px;
+    white-space: nowrap;
+}
+
+.initpage-warningitem-right {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 110px;
+    width: 8%;
+    padding: 20px;
+    background: #effaf2;
+    color: #33BB5E;
+    font-size: 14px;
+    text-align: center;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+/*** 条 ***/
+
+.initpage-warningitem-right-tag-last {
+    margin-left: 5px;
+    margin-top: auto;
+    margin-bottom: 5px;
+    font-size: 0.6vw;
+}
+
+
+/*** Warning Item End***/
+
+
+/*首页*/
+
+.sapUiUx3NavBarList .sapMToken {
+    font-size: 0.75rem !important;
+    padding: 0 0.5rem;
+    height: 27px;
+    line-height: 30px;
+    border-radius: 0;
+    border: 1px solid transparent;
+}
+
+.sapUiUx3NavBarList .sapMToken:hover {
+    border: 1px solid transparent !important;
+    border-radius: 0 !important;
+}
+
+.sapUiUx3NavBarList .sapMToken .sapMTokenIcon {
+    line-height: 26px;
+    margin-left: 0.25rem;
+}
+
+.sapUiUx3NavBarList .sapMTokenSelected,
+.sapUiUx3NavBarList .sapMToken.sapMTokenReadOnly.sapMTokenSelected {
+    color: #33bb5e !important;
+    /*background: #f4fff0;*/
+    background: #e6f7e8;
+    border-bottom: 1px solid #33bb5e;
+}
+
+.sapUiUx3NavBarList .sapMTokenSelected .sapMTokenText,
+.sapUiUx3NavBarList .sapMTokenSelected .sapMTokenIcon {
+    color: #33bb5e !important;
+}
+
+.logo {
+    padding: 5px 25px;
+    width: 203px;
+    height: 100%;
+    /*background: #fff !important;
+    border-right: 1px solid #d1d1d1 !important;
+    margin-left: -0.25rem !important;}
+    background: #32bb5e !important;*/
+    border-right: 1px solid #32bb5e !important;
+    margin-left: -0.25rem !important;
+}
+
+.logo img {
+    margin-top: 0.5rem;
+}
+
+.sapMITBFilterIcon {
+    border-width: 0 !important;
+}
+
+.MenuIconTabHeader .sapMITBFilterIcon {
+    font-size: 2rem !important;
+    height: 2.25rem !important;
+    line-height: 2.25rem !important;
+    width: 2.25rem !important;
+}
+
+.sapMITBHead .sapMITBFilter:first-child .sapMITBTab,
+.sapMITBHead .sapMITBFilter:first-child .sapMITBText {
+    width: 7rem !important;
+}
+
+.sapMITBFilter .sapMITBText {
+    padding-top: 0.15rem !important;
+}
+
+.sapTntToolHeader .sapMITH {
+    height: 3.5rem !important;
+}
+
+.sapTntToolHeader .sapMITH .sapMITBSelected .sapMITBText {
+    color: #faba03 !important;
+}
+
+.sapMITBVertical {
+    height: 3.625rem;
+}
+
+.sapTntToolHeader .sapMITH {
+    height: 3.75rem;
+}
+
+.sapTntToolPageAside,
+.sapTntSideNavigation {
+    width: 200px !important;
+}
+
+.sap-desktop .sapTntToolPageAside + .sapTntToolPageMain,
+.sap-tablet .sapTntToolPageAside + .sapTntToolPageMain {
+    padding-left: 200px !important;
+}
+
+.sap-desktop .sapTntToolPageAsideCollapsed>.sapTntToolPageAside,
+.sap-tablet .sapTntToolPageAsideCollapsed>.sapTntToolPageAside {
+    width: 3rem !important;
+}
+
+.sapMITBSelected .sapMITBFilterDefault {
+    background: transparent !important;
+}
+
+.borderBtn>.sapMBtnTransparent {
+    border: 0.0625rem solid #fff !important;
+    /*background-color: #f0f6ff !important;*/
+}
+
+.borderBtn>.sapMBtnTransparent bdi {
+    color: #33bb5e !important;
+}
+
+.borderBtn:hover>.sapMBtnTransparent {
+    border: 0.0625rem solid #33bb5e !important;
+    background-color: #f0f6ff !important;
+}
+
+.borderBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi {
+    color: #33bb5e !important;
+}
+
+.sapTntToolHeader.sapMTB,
+.sapTntToolPageHeader {
+    height: 4.5rem !important;
+    padding-left: 0 !important;
+}
+
+.sapTntSideNavigation.sapTntSideNavigationNotExpandedWidth {
+    width: 3rem !important;
+}
+
+.sap-desktop .sapTntToolPageAsideCollapsed>.sapTntToolPageAside + .sapTntToolPageMain,
+.sap-tablet .sapTntToolPageAsideCollapsed>.sapTntToolPageAside + .sapTntToolPageMain {
+    padding-left: 3rem !important;
+}
+
+
+/* Enter your custom styles here */
+
+.sapTntNavLI:not(.sapTntNavLINoIcons) .sapTntNavLIGroupItem>.sapMText {
+    padding-left: 4rem !important;
+}
+
+.sapContrast.sapTntToolHeader.sapMTB,
+.sapContrast .sapTntToolHeader.sapMTB {
+    background-color: #33bb5e !important;
+    border: 0px !important;
+    /*border: 1px solid transparent !important;
+   border-bottom: 1px solid #eaeaea !important;*/
+}
+
+.bgwhite {
+    background: #fff !important;
+    border-right: 1px solid #dbdbdb !important;
+}
+
+.bgblack {
+    background: #fff !important;
+    /*background: #f2f3f5 !important;*/
+    border-right: 1px solid #d1d1d1 !important;
+}
+
+.sapContrast.sapMText,
+.sapContrast .sapMText {
+    color: #333 !important;
+}
+
+.sapContrast.sapMBtnInner,
+.sapContrast .sapMBtnInner {
+    text-shadow: none;
+}
+
+.sapContrast.sapTntNavLIGroupItem.sapTntNavLIItem,
+.sapContrast .sapTntNavLIGroupItem.sapTntNavLIItem {
+    background-color: #f3f4f3 !important;
+}
+
+.sapContrast.sapTntNavLIItem,
+.sapContrast .sapTntNavLIItem {
+    background: #fff !important;
+    /*background-color: #f2f3f5 !important;*/
+}
+
+.sapTntNavLI:not(.sapTntNavLIPopup) .sapTntNavLIGroupItem.sapTntNavLIItem:last-child {
+    border-bottom: 1px solid transparent !important;
+}
+
+.sapContrast .sapTntNavLIItem .sapMText {
+    color: #333 !important;
+    font-size: 14px;
+}
+
+.sapUiSizeCompact .sapTntNavLIItem {
+    height: 40px !important;
+    line-height: 40px;
+}
+
+
+/*.sapTntNavLI li{
+	overflow: hidden !important;
+}*/
+
+.sapContrast.sapTntNavLIItem .sapUiIcon,
+.sapContrast .sapTntNavLIItem .sapUiIcon {
+    color: #ccc !important;
+}
+
+.sapTntNavLI:not(.sapTntNavLINoIcons) span.sapTntNavLIGroupIcon {
+    float: left;
+    min-width: 10% !important;
+    padding: 0.4875rem 0 !important;
+    color: #333 !important;
+}
+
+.XsapTntNavLIItem {
+    overflow: hidden;
+    float: left;
+    width: 90% !important;
+}
+
+.sapTntNavLI span.sapTntNavLIGroupIcon {
+    /*display: inherit !important;*/
+}
+
+.XsapTntNavLIItemDiv+.sapTntNavLIGroupItems>li[aria-level="1"]>.XsapTntNavLIItemDiv>.XsapTntNavLIItem>span:first-child {
+    padding-left: 15px !important;
+}
+
+.XsapTntNavLIItemDiv+.sapTntNavLIGroupItems>li[aria-level="2"]>.XsapTntNavLIItemDiv>.XsapTntNavLIItem>span:first-child {
+    padding-left: 30px !important;
+}
+
+.XsapTntNavLIItemDiv+.sapTntNavLIGroupItems>li[aria-level="3"]>.XsapTntNavLIItemDiv>.XsapTntNavLIItem>span:first-child {
+    padding-left: 45px !important;
+}
+
+.XsapTntNavLIItemDiv+.sapTntNavLIGroupItems>li[aria-level="4"]>.XsapTntNavLIItemDiv>.XsapTntNavLIItem>span:first-child {
+    padding-left: 60px !important;
+}
+
+.XsapTntNavLIItem+.sapTntNavLIGroupItems>li[aria-level="5"]>.XsapTntNavLIItem>span:first-child {
+    padding-left: 7px !important;
+}
+
+.sapTntNavLICollapsed .XsapTntNavLIGroup {
+    display: none;
+}
+
+.sapTntNavLICollapsed>li>.XsapTntNavLIItemDiv>.sapUiIcon {
+    margin-left: 10px !important;
+}
+
+
+/*.XsapTntNavLIItem+.sapTntNavLIGroupItems>li>.XsapTntNavLIItem+.sapTntNavLIGroupItems>li>.XsapTntNavLIItem>span:first-child{
+	padding-left:30px !important;
+}
+*/
+
+.sapContrast.sapTntNavLIGroup,
+.sapContrast .sapTntNavLIGroup {
+    border-bottom: 1px solid transparent !important;
+    padding-left: 20px !important;
+}
+
+.sapTntNavLIItemSelected:not(.sapTntNavLIItemDisabled) {
+    border-bottom: 1px solid transparent !important;
+}
+
+
+/*.sapContrast :not(.sapMBtnDisabled) .sapMBtnBack>.sapMBtnIcon, .sapContrast :not(.sapMBtnDisabled) .sapMBtnTransparent>.sapMBtnIcon, .sapContrast :not(.sapMBtnDisabled) .sapMBtnGhost>.sapMBtnIcon {
+    color: #33bb5e !important
+}
+*/
+
+.sapTntToolHeader .sapMBtn .sapMBtnTransparent .sapUiIcon,
+.sapTntToolHeader .sapUiIcon {
+    color: #ffffff;
+}
+
+.sapContrast *.sapMBtn:hover:not(.sapMBtnDisabled)>span.sapMBtnInner.sapMBtnTransparent:not(.sapMBtnActive):not(.sapMToggleBtnPressed)>.sapMBtnIcon {
+    color: #33bb5e !important;
+}
+
+.sapContrast.sapTntNavLI:not(.sapTntNavLIPopup) .sapTntNavLIGroup[aria-expanded="true"],
+.sapContrast .sapTntNavLI:not(.sapTntNavLIPopup) .sapTntNavLIGroup[aria-expanded="true"] {
+    border-color: transparent;
+}
+
+.sapContrast.sapTntNavLIItemSelected.sapTntNavLIItem,
+.sapContrast .sapTntNavLIItemSelected.sapTntNavLIItem,
+.sapContrast.sapTntNavLIItemSelected .sapTntNavLIGroup,
+.sapContrast .sapTntNavLIItemSelected .sapTntNavLIGroup,
+.sapContrast.sapTntNavLIItemSelected.sapTntNavLIGroupItem.sapTntNavLIGroupItem,
+.sapContrast .sapTntNavLIItemSelected.sapTntNavLIGroupItem.sapTntNavLIGroupItem {
+    background-color: transparent !important;
+}
+
+.XsapTntNavLIItemDiv:hover .sapTntNavLIItem>span {
+    color: #33bb5e !important;
+}
+
+.sapContrast .sapTntNavLIItemSelected .XsapTntNavLIItemDiv {
+    background: #eeeeee !important;
+    /*border-left: 4px solid #33bb5e;*/
+    box-shadow: 6px 0px 0px 0px #33bb5e inset;
+}
+
+.sapContrast .sapTntNavLIItemSelected .sapTntNavLIItem>span {
+    /*color: #33bb5e !important;*/
+}
+
+.XsapTntNavLIItemDiv:hover .sapTntNavLIItemSelected .sapTntNavLIItem>span {
+    /*color: #33bb5e !important;*/
+}
+
+html.sap-desktop .sapContrast::-webkit-scrollbar {
+    background-color: transparent;
+}
+
+html.sap-desktop::-webkit-scrollbar {
+    background-color: transparent;
+}
+
+html.sap-desktop .sapContrast::-webkit-scrollbar-corner {
+    background-color: transparent;
+}
+
+html.sap-desktop::-webkit-scrollbar-corner {
+    background-color: transparent;
+}
+
+html.sap-desktop .sapContrast::-webkit-scrollbar-thumb {
+    /*background-color: #949494;*/
+    background-color: #dcdcdc;
+}
+
+html.sap-desktop::-webkit-scrollbar-thumb {
+    background-color: transparent;
+}
+
+.sapTntToolPageMainContent {
+    background: #fcfbf9;
+}
+
+.sapMTabContainer {
+    height: auto;
+}
+
+.sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed),
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) {
+    background-color: #e5f6f0;
+    border-color: #33bb5e;
+    color: #33bb5e;
+}
+
+.sapTntToolHeader .sapMBtn .sapMBtnTransparent {
+    /*color: #33bb5e !important;*/
+}
+
+.sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi,
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi {
+    color: #33bb5e !important;
+}
+
+:not(.sapMBtnDisabled)>span.sapMBtnInner.sapMBtnIconFirst.sapMBtnTransparent.sapMBtnActive,
+:not(.sapMBtnDisabled)>span.sapMBtnInner.sapMBtnIconLast.sapMBtnTransparent.sapMBtnActive {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+}
+
+:not(.sapMBtnDisabled)>.sapMBtnInner.sapMBtnActive {
+    color: #fff !important;
+}
+
+
+/* Enter your custom styles here */
+
+.bgTransparent .sapMInputBaseReadonlyWrapper {
+    border-color: transparent;
+    background: transparent;
+}
+
+.bgTransparent input {
+    padding-left: 0;
+    border-width: 0px;
+}
+
+.sapContrast .sapTntNavLIItem .greenText {
+    color: #33bb5e !important;
+}
+
+.sapTntNavLI:not(.sapTntNavLINoIcons) span.sapTntNavLIGroupIcon.greenText {
+    color: #33bb5e !important;
+}
+
+.sapContrast .sapTntNavLIItem .blackText {
+    color: #333 !important;
+}
+
+.sapMST.sapMSTIconPressed .sapMSTIconClickTapArea:hover~.sapMSTIconDisplayArea {
+    background-color: #33bb5e
+}
+
+.sapMBreadcrumbs .sapMSltIcon:before {
+    color: #33bb5e;
+}
+
+span.sapMBtnInner.sapMBtnEmphasized {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+}
+
+.sapMFeedListItem .sapMFeedListItemTextText a,
+.sapMFeedListItem .sapMFeedListItemTextName a {
+    color: #33bb5e
+}
+
+.sapMFeedListItem:hover .sapMFeedListItemTextText>.sapMFeedListItemLinkExpandCollapse {
+    color: #33bb5e
+}
+
+.sapMGenericTagInformation .sapMGenericTagWrap {
+    border-color: #33bb5e
+}
+
+.sapMLightBoxImage .sapMLightBoxMagnifyingGlass {
+    background-color: #33bb5e;
+}
+
+.sapMLnk {
+    color: #33bb5e;
+}
+
+.sapMLnk:active:not(.sapMLnkDsbl),
+.sapMLnk:focus:not(.sapMLnkDsbl) {
+    color: #33bb5e
+}
+
+.sapMLnk:visited {
+    color: #33bb5e
+}
+
+.sapMLIBHighlightInformation {
+    background: #33bb5e
+}
+
+.sapMLIBHighlightIndication05 {
+    background: #33bb5e
+}
+
+.sapMMsgPopoverDescriptionText a {
+    text-decoration: none;
+    color: #33bb5e
+}
+
+.sapMMsgPopoverDescriptionText a:visited {
+    text-decoration: none;
+    color: #33bb5e
+}
+
+.sapMMsgPopoverDescriptionText a:active {
+    color: #33bb5e
+}
+
+.sapMListTbl .sapMObjectAttributeActive .sapMText,
+.sapMObjectAttributeActive .sapMText,
+.sapMObjectAttributeActive .sapMObjectAttributeText {
+    color: #33bb5e;
+    cursor: pointer;
+    pointer-events: auto
+}
+
+.sapMOHR .sapMObjectAttributeActive .sapMObjectAttributeText {
+    color: #33bb5e;
+    cursor: pointer
+}
+
+.sapMOH .sapMObjectAttributeActive .sapMObjectAttributeText {
+    color: #33bb5e;
+    cursor: pointer
+}
+
+.sapMOHTitle.sapMOHTitleActive>h6 .sapMText,
+.sapMOHTitle.sapMOHTitleActive>h5 .sapMText,
+.sapMOHTitle.sapMOHTitleActive>h4 .sapMText,
+.sapMOHTitle.sapMOHTitleActive>h3 .sapMText,
+.sapMOHTitle.sapMOHTitleActive>h2 .sapMText,
+.sapMOHTitle.sapMOHTitleActive>h1 .sapMText {
+    color: #33bb5e;
+    cursor: pointer
+}
+
+.sapMOH .sapMObjectAttributeActive {
+    color: #33bb5e
+}
+
+.sapMOHRTitleActive .sapMOHRTitleText {
+    cursor: pointer;
+    color: #33bb5e;
+    text-decoration: none
+}
+
+.sapMObjectIdentifierTitle .sapMLnk,
+.sapMOITitleActive .sapMLnk {
+    color: #33bb5e
+}
+
+.sapMObjStatusIndication05 .sapMObjStatusText,
+.sapMObjStatusIndication05 .sapMObjStatusIcon {
+    color: #33bb5e
+}
+
+.sapMObjStatusInverted.sapMObjStatusIndication05 .sapMObjStatusText,
+.sapMObjStatusInverted.sapMObjStatusIndication05 .sapMObjStatusIcon {
+    background-color: #33bb5e
+}
+
+.sapMPIBarInformation {
+    background: #33bb5e
+}
+
+.sapMQuickViewPage .sapUiVltCell .sapMLnk {
+    color: #33bb5e
+}
+
+.sapMQuickViewPage .sapUiVltCell .sapMLnk:active {
+    color: #33bb5e
+}
+
+.sapMQuickViewPage .sapUiVltCell .sapMLnk:visited {
+    color: #33bb5e
+}
+
+.sapMShellBrandingBar {
+    background-color: #33bb5e
+}
+
+.sapMSLIExpandCollapse {
+    color: #33bb5e;
+}
+
+.sapMTokenizer.sapMTokenizerReadonly .sapMTokenizerIndicator {
+    color: #33bb5e
+}
+
+.sapMCb.sapMCbInfo .sapMCbBg {
+    background-color: #ffffff;
+    border: 0.125rem solid #33bb5e
+}
+
+.sapMCb.sapMCbInfo .sapMCbBg.sapMCbMarkChecked:before {
+    color: #33bb5e
+}
+
+.sapMGenericTagInformation .sapMGenericTagWrap {
+    border-color: #33bb5e
+}
+
+.sapMGenericTagInformation .sapMGenericTagWrap .sapMGenericTagIcon {
+    color: #33bb5e
+}
+
+.sapMInputBaseContentWrapperInformation {
+    background: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMDialog.sapMMessageDialog.sapMMessageBoxInfo .sapMDialogTitle>.sapMBar {
+    box-shadow: inset 0 -0.125rem #33bb5e;
+    box-shadow: inset 0 -0.0625rem #33bb5e
+}
+
+.sapMDialog.sapMMessageBoxInfo .sapMDialogIcon.sapUiIcon {
+    color: #33bb5e
+}
+
+.sapMMsgStripInformation {
+    background-color: #f5faff;
+    border-color: #33bb5e;
+    color: #32363a
+}
+
+.sapMMsgStripInformation .sapMMsgStripIcon {
+    color: #33bb5e
+}
+
+.sapMMsgView .sapMMsgViewDescriptionLink {
+    color: #33bb5e
+}
+
+.sapMRbInfo.sapMRbSel .sapMRbBInn,
+.sapMRbInfo.sapMRbSel.sapMRbRo .sapMRbBInn {
+    fill: #33bb5e;
+    stroke: none
+}
+
+.sapMRbInfo .sapMRbB .sapMRbBOut,
+.sapMRbInfo.sapMRbBTouched .sapMRbB .sapMRbBOut {
+    stroke: #33bb5e;
+    fill: #ffffff
+}
+
+.sapMALIText {
+    color: #33bb5e
+}
+
+.sapMBtnInner {
+    border: 0.0625rem solid #33bb5e;
+    color: #33bb5e;
+}
+
+.sapMBtnIcon {
+    color: #33bb5e
+}
+
+.sapMBtn:hover>.sapMBtnHoverable {
+    background-image: none;
+    background-color: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+:not(.sapMBtnDisabled)>.sapMBtnInner.sapMBtnActive {
+    background-image: none;
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    color: #ffffff;
+    text-shadow: none
+}
+
+.sapMBtn:hover>.sapMBtnHoverable.sapMBtnEmphasized:not(.sapMBtnActive):not(.sapMToggleBtnPressed) {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMBtn:hover>.sapMBtnHoverable.sapMBtnEmphasized:not(.sapMBtnActive):not(.sapMToggleBtnPressed) .sapMBtnIcon {
+    color: #ffffff
+}
+
+:not(.sapMBtnDisabled)>span.sapMBtnInner.sapMBtnEmphasized.sapMBtnActive {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+}
+
+:not(.sapMBtnDisabled)>span.sapMBtnInner.sapMBtnEmphasized.sapMBtnActive bdi {
+    color: #ffffff
+}
+
+.sapMBtnBack,
+.sapMBtnTransparent {
+    background-image: none;
+    background-color: transparent;
+    border-color: transparent;
+    color: #33bb5e
+}
+
+.sapMBtnGhost {
+    color: #33bb5e
+}
+
+:not(.sapMBtnDisabled) .sapMBtnBack>.sapMBtnIcon,
+:not(.sapMBtnDisabled) .sapMBtnTransparent>.sapMBtnIcon,
+:not(.sapMBtnDisabled) .sapMBtnGhost>.sapMBtnIcon {
+    color: #33bb5e
+}
+
+.sapMBtn:hover>.sapMBtnBack.sapMBtnHoverable {
+    background-color: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive) {
+    color: #33bb5e
+}
+
+.sapMBtn:hover:not(.sapMBtnDisabled)>.sapMBtnHoverable.sapMBtnTransparent:not(.sapMBtnActive):not(.sapMToggleBtnPressed)>.sapMBtnIcon,
+*.sapMBtn:hover:not(.sapMBtnDisabled)>span.sapMBtnInner.sapMBtnTransparent:not(.sapMBtnActive):not(.sapMToggleBtnPressed)>.sapMBtnIcon,
+:not(.sapMBtnDisabled):not(.sapMSBActive)>span.sapMBtnInner.sapMBtnTransparent:not(.sapMBtnActive):not(.sapMToggleBtnPressed):hover>.sapMBtnIcon {
+    color: #33bb5e
+}
+
+:not(.sapMBtnDisabled)>.sapMBtnBack.sapMBtnActive,
+:not(.sapMBtnDisabled):hover>.sapMBtnBack.sapMBtnActive,
+:not(.sapMBtnDisabled)>.sapMBtnTransparent.sapMBtnActive,
+:not(.sapMBtnDisabled):hover>.sapMBtnTransparent.sapMBtnActive,
+:not(.sapMBtnDisabled)>.sapMBtnGhost.sapMBtnActive,
+:not(.sapMBtnDisabled):hover>.sapMBtnGhost.sapMBtnActive {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    text-shadow: none
+}
+
+.sapMBar-CTX:not(.sapMBtnDisabled)>.sapMBtnInner.sapMBtnActive,
+.sapMBar-CTX:not(.sapMBtnDisabled)>.sapMBtnInner.sapMBtnTransparent.sapMBtnHoverable.sapMBtnActive,
+.sapMBar-CTX:not(.sapMBtnDisabled)>.sapMBtnInner.sapMBtnGhost.sapMBtnHoverable.sapMBtnActive {
+    background-color: #33bb5e !important;
+}
+
+.sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed),
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) {
+    background-color: #f0fff2 !important;
+    border-color: #33bb5e !important;
+    color: #33bb5e !important;
+}
+
+.sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi,
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi {
+    color: #33bb5e !important;
+}
+
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnHoverable:not(.sapMBtnActive) {
+    background-color: #f4fff0 !important;
+    color: #33bb5e !important;
+}
+
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnHoverable.sapMBtnEmphasized:not(.sapMBtnActive) {
+    background-color: #33bb5e;
+    border-color: #33bb5e !important;
+}
+
+.sapMIBar-CTX.sapMFooter-CTX:not(.sapMBtnDisabled) .sapMBtnTransparent.sapMBtnActive {
+    background-color: #33bb5e;
+    color: #ffffff;
+    border-color: #33bb5e !important;
+}
+
+.sapMIBar-CTX .sapMBtnDisabled,
+.sapMIBar-CTX .sapMBtnDisabled .sapMBtnContent>.sapMBtnIcon {
+    color: #33bb5e !important;
+    text-shadow: none !important;
+}
+
+.sapMIBar-CTX.sapMHeader-CTX:not(.sapMBtnDisabled)>.sapMBtnActive,
+.sapMIBar-CTX.sapMFooter-CTX:not(.sapMBtnDisabled)>.sapMBtnActive {
+    background-color: #33bb5e;
+    color: #ffffff;
+    text-shadow: none
+}
+
+.sapMCrslHud a {
+    color: #33bb5e
+}
+
+.sapMCrslControls .sapMCrslPrev,
+.sapMCrslControls .sapMCrslNext {
+    border: 1px solid #33bb5e
+}
+
+.sapMCrslHud .sapMCrslPrev,
+.sapMCrslHud .sapMCrslNext {
+    position: absolute;
+    background-color: #ffffff;
+    border: 1px solid #33bb5e;
+    border-radius: 50%
+}
+
+.sapMCrsl .sapMCrslHud a:active {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMCrsl .sapMCrslControls a:active {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMLIB.sapMLIBActive+.sapMListTblSubRow {
+    color: #ffffff;
+    background: #33bb5e
+}
+
+.sapMLIBHoverable.sapMLIBSelected.sapMLIBActive:hover+.sapMListTblSubRow {
+    background: #33bb5e
+}
+
+.sapMColorPalette .sapMBtn:not(active) {
+    color: #33bb5e;
+    text-shadow: none
+}
+
+.sapMColorPalette .sapMBtn:active:not(:hover) {
+    background-color: #ffffff;
+    color: #33bb5e;
+    text-shadow: none
+}
+
+.sapMColorPalette .sapMBtn:active {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMDialogInformation>header.sapMDialogTitle .sapMDialogIcon.sapUiIcon {
+    color: #33bb5e
+}
+
+.sapMDialogInformation>header:last-of-type .sapMIBar.sapMIBar {
+    box-shadow: inset 0 -0.125rem #33bb5e
+}
+
+.sapMFFArrowScroll {
+    color: #33bb5e;
+}
+
+.sapMFF .sapMFFArrowScroll:active {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMFF .sapMFFLRemoveIcon:active {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMFF .sapMFFLRemoveIcon {
+    color: #33bb5e;
+}
+
+.sapMFeedListItem .sapUiSelectable>*::selection {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMFeedListItem .sapUiSelectable>*::-moz-selection {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMFeedListItemImage,
+.sapMLIBActive .sapMFeedListItem span.sapMFeedListItemImage {
+    color: #33bb5e
+}
+
+.sapMGenericTagActive .sapMGenericTagWrap {
+    background: #33bb5e
+}
+
+.sapMGT.sapMGTScopeActions .sapMGTMoreIcon {
+    height: 1rem;
+    position: absolute;
+    right: 0.75rem;
+    bottom: 0.563rem;
+    z-index: 1;
+    color: #33bb5e
+}
+
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnInner,
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnActive.sapMBtnInner,
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnInner:hover,
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnActive.sapMBtnInner:hover,
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnInner:active,
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnActive.sapMBtnInner:active,
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnInner:focus,
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnActive.sapMBtnInner:focus {
+    border-color: #33bb5e;
+    border-radius: 50%!important
+}
+
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton {
+    background-color: #ffffff;
+    color: #33bb5e;
+}
+
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton:before {
+    color: #33bb5e;
+}
+
+.sapMGHLI.sapMLIBActive.sapMLIB,
+.sapMGHLI.sapMLIBActive.sapMLIB>td {
+    color: #ffffff;
+    background: #33bb5e
+}
+
+.sapMITBArrowScroll {
+    color: #33bb5e
+}
+
+.sapMITH .sapMBtn.sapMBtnDragOver .sapMBtnInner {
+    background: rgba(8, 84, 160, 0.05);
+    border: 0.125rem solid #33bb5e
+}
+
+.sapMITBSelectList .sapMITBSelectItem:not(.sapUiDnDDragging):active,
+.sapMITBSelectList .sapMITBSelectItem.sapMITBSelectItemSelected:not(.sapUiDnDDragging):active {
+    background-color: #33bb5e
+}
+
+.sapMInputBaseContentWrapper:not(.sapMInputBaseReadonlyWrapper):not(.sapMInputBaseContentWrapperState):not(.sapMInputBaseDisabledWrapper):hover {
+    background: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMInputBaseContentWrapper:not(.sapMInputBaseReadonlyWrapper):not(.sapMInputBaseContentWrapperState):not(.sapMInputBaseDisabledWrapper):active {
+    background: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMInputBaseInner::selection,
+.sapMInputBaseInner::-moz-selection {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+html[data-sap-ui-browser^="sf"] .sapMInputBaseInner::selection,
+html[data-sap-ui-browser^="cr"] .sapMInputBaseInner::selection {
+    background: rgba(8, 84, 160, 0.99);
+    color: rgba(255, 255, 255, 0.99)
+}
+
+.sapMInputBaseIconPressed .sapMInputBaseIcon,
+html.sap-desktop .sapMInputBaseIconPressed .sapMInputBaseIcon:hover {
+    background: #33bb5e
+}
+
+.sapMInputBaseIconPressed .sapMInputBaseContentWrapper:not(.sapMInputBaseReadonlyWrapper):not(.sapMInputBaseContentWrapperState):not(.sapMInputBaseDisabledWrapper) {
+    border-color: #33bb5e
+}
+
+.sapMLnk:hover:not(.sapMLnkDsbl) {
+    color: #33bb5e
+}
+
+.sapMGrowingListTriggerText>.sapMSLITitle {
+    margin: 0.813rem 0;
+    padding-bottom: 0;
+    color: #33bb5e;
+    font-weight: bold
+}
+
+.sapMGrowingListDescription.sapMSLIDescription {
+    color: #33bb5e
+}
+
+.sapMLIB.sapMLIBActive {
+    color: #ffffff;
+    background: #33bb5e
+}
+
+.sapMLIBHoverable.sapMLIBSelected.sapMLIBActive:hover {
+    background: #33bb5e
+}
+
+.sapMMenuBtn.sapMMenuBtnRegular .sapMBtnInner::after {
+    color: #33bb5e
+}
+
+.sapMMenuBtn.sapMMenuBtnSplit .sapMSBActive:not(.sapMBtnDisabled)>.sapMBtnInner {
+    background-color: #33bb5e;
+    border-color: #33bb5e
+}
+
+.sapMMenuBtn.sapMMenuBtnSplit .sapMSBActive:not(.sapMBtnDisabled)>.sapMBtnInner.sapMBtnEmphasized {
+    background-color: #33bb5e;
+    border-color: #33bb5e
+}
+
+.sapMMsgPopoverCloseBtn .sapMBtnIcon {
+    color: #33bb5e
+}
+
+.sapMMsgPopoverDescriptionText a:hover {
+    text-decoration: underline;
+    color: #33bb5e
+}
+
+.sapMMsgViewCloseBtn .sapMBtnIcon {
+    color: #33bb5e
+}
+
+.sapMNLB-AuthorPicture .sapUiIcon {
+    color: #33bb5e;
+    font-size: 1.5rem
+}
+
+.sapMOHTitleArrow {
+    color: #33bb5e
+}
+
+.sapMOHIcon .sapUiIcon {
+    color: #33bb5e
+}
+
+.sapMOHC .sapMOHTitleArrow .sapUiIcon:active,
+.sapMOH .sapMOHTitleArrow .sapUiIcon:active {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMOHRIcon .sapUiIcon {
+    color: #33bb5e
+}
+
+.sapMOHRTitleArrow .sapUiIcon {
+    color: #33bb5e
+}
+
+html.sap-desktop .sapMOHRTitleArrow .sapUiIcon:hover {
+    background-color: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMOHRTitleIcon .sapMOHRTitleFollowArrow .sapMOHRTitleArrow .sapUiIcon:active {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMOHR .sapMObjStatusMarker {
+    color: #286eb4
+}
+
+.sapMObjLIcon {
+    margin-top: 2px;
+    color: #33bb5e
+}
+
+.sapMObjStatusInverted.sapMObjStatusIndication05 .sapMObjStatusLink:hover .sapMObjStatusText,
+.sapMObjStatusInverted.sapMObjStatusIndication05 .sapMObjStatusLink:hover .sapMObjStatusIcon {
+    background-color: #0961b9
+}
+
+.sapMObjStatusInverted.sapMObjStatusIndication05 .sapMObjStatusLink:active .sapMObjStatusText,
+.sapMObjStatusInverted.sapMObjStatusIndication05 .sapMObjStatusLink:active .sapMObjStatusIcon {
+    background-color: #33bb5e
+}
+
+.sapMObjStatusInverted.sapMObjStatusInformation .sapMObjStatusLink:hover .sapMObjStatusText,
+.sapMObjStatusInverted.sapMObjStatusInformation .sapMObjStatusLink:hover .sapMObjStatusIcon {
+    background-color: #0961b9
+}
+
+.sapMObjStatusInverted.sapMObjStatusInformation .sapMObjStatusLink:active .sapMObjStatusText,
+.sapMObjStatusInverted.sapMObjStatusInformation .sapMObjStatusLink:active .sapMObjStatusIcon {
+    background-color: #33bb5e
+}
+
+.sapMObjStatusInverted.sapMObjStatusNone .sapMObjStatusLink:hover.sapMObjStatusText,
+.sapMObjStatusInverted.sapMObjStatusNone .sapMObjStatusLink:hover.sapMObjStatusIcon {
+    background-color: #0961b9
+}
+
+.sapMObjStatusInverted.sapMObjStatusNone .sapMObjStatusLink:hover.sapMObjStatusText,
+.sapMObjStatusInverted.sapMObjStatusNone .sapMObjStatusLink:hover.sapMObjStatusIcon {
+    background-color: #33bb5e
+}
+
+.sapMOTAPopover .sapMBtnTransparent:not(.sapMBtnActive):not(.sapMToggleBtnPressed),
+.sapMOTAPopover .sapMBtnDisabled .sapMBtnTransparent {
+    color: #33bb5e
+}
+
+.sapMP13nColumnsPanel .sapMLIBActive .sapMCbBg.sapMCbMarkChecked::before {
+    color: #33bb5e
+}
+
+.sapMPanelExpandableIcon {
+    color: #33bb5e
+}
+
+.sapMPullDownTouch>.sapMPullDownIcon::before {
+    color: #33bb5e;
+}
+
+.sapMQuickViewPage .sapUiVltCell .sapMLnkhover:not(.sapMLnkDsbl) {
+    color: #33bb5e
+}
+
+.sapMQuickViewPage .sapMFlexItem:last-child {
+    color: #33bb5e
+}
+
+.sapMRbSel .sapMRbBInn {
+    fill: #33bb5e;
+    stroke: none
+}
+
+.sapMSliderHandle.sapMSliderHandleOverlap {
+    background-color: #33bb5e;
+    border: #33bb5e
+}
+
+.sapMSliderInner>.sapMSliderHandle.sapMSliderHandlePressed {
+    background: #33bb5e;
+    border: 0.125rem solid #33bb5e
+}
+
+:not(.sapMSFDisabled)>.sapMSFF:hover {
+    border-color: #33bb5e
+}
+
+.sapMSFB {
+    color: #33bb5e;
+}
+
+.sapMSegB .sapMSegBBtn .sapMSegBBtnInner {
+    color: #33bb5e;
+    border: 1px solid #33bb5e;
+    background-color: #ffffff
+}
+
+.sapMSegBBtn.sapMSegBBtnSel .sapMSegBBtnInner {
+    background: #33bb5e;
+    color: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMSegBBtnSel:active .sapMSegBBtnInner,
+.sapMSegBBtnFocusable.sapMBtnActive .sapMSegBBtnInner {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMSegBBtn .sapUiIcon {
+    color: #33bb5e;
+}
+
+.sapMSltPressed:not(.sapMSltDisabled):not(.sapMSltState) {
+    border-color: #33bb5e
+}
+
+.sapMSltPressed.sapMSltIconOnly:not(.sapMSltDisabled) {
+    background: #33bb5e;
+    text-shadow: none
+}
+
+.sapMSltInformation {
+    background: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMSltIcon {
+    color: #33bb5e;
+}
+
+.sapMSltArrow {
+    color: #33bb5e;
+}
+
+.sapMSltPressed>.sapMSltArrow {
+    background: #33bb5e
+}
+
+.sapMHeader-CTX .sapMSltIconOnly.sapMSltHoverable:hover,
+.sapMSubHeader-CTX .sapMSltIconOnly.sapMSltHoverable:hover {
+    border-color: #33bb5e;
+    background: #f0f6ff
+}
+
+.sapUiSizeCondensed .sapUiTableCell .sapMSltHoverable:not(.sapMSltState):hover {
+    border-color: #33bb5e
+}
+
+html.sap-desktop .sapMITBArrowScroll:hover,
+html.sap-desktop .sapMITBArrowScroll:active {
+    color: #33bb5e
+}
+
+.sapMInputBaseIcon {
+    line-height: 32px;
+    color: #33bb5e
+}
+
+.sapMInputBaseIcon:active {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMInputBaseDisabledWrapper .sapMInputBaseIcon {
+    color: #33bb5e
+}
+
+.sapMObjectAttributeActive .sapMObjectAttributeText:active,
+.sapMObjectAttributeActive .sapMObjectAttributeText:hover {
+    text-decoration: underline;
+    color: #33bb5e
+}
+
+.sapMOHR .sapMObjectAttributeActive .sapMObjectAttributeText:active,
+.sapMOHR .sapMObjectAttributeActive .sapMObjectAttributeText:hover,
+.sapMOHR .sapMObjectAttributeActive:focus .sapMObjectAttributeText {
+    text-decoration: underline;
+    color: #33bb5e
+}
+
+.sapMOH .sapMObjectAttributeActive .sapMObjectAttributeText:active,
+.sapMOH .sapMObjectAttributeActive .sapMObjectAttributeText:hover {
+    text-decoration: underline;
+    color: #33bb5e
+}
+
+.sapMPanelExpandableIcon {
+    color: #33bb5e
+}
+
+.sapMRb:not(.sapMRbErr):not(.sapMRbWarn):not(.sapMRbInfo):not(.sapMRbSucc) .sapMRbHoverable:hover .sapMRbBOut {
+    stroke: #33bb5e;
+    fill: #ffffff
+}
+
+.sapMLIBActive .sapMRbSel .sapMRbBOut {
+    background-color: #33bb5e
+}
+
+.sapMSwtOff .sapMSwtHandle {
+    border: 2px solid #33bb5e
+}
+
+.sapMTableTBody:not(.sapMListTblHasPopin)>.sapMLIBSelected,
+.sapMTableTBody.sapMListTblHasPopin>.sapMLIBSelected+.sapMListTblSubRow {
+    box-shadow: inset 0 -0.0625rem #33bb5e
+}
+
+.sapMMsgStripCloseButton {
+    color: #33bb5e
+}
+
+.sapMMsgStripCloseButton:hover {
+    background-color: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMMsgStripCloseButton:active {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMLIB.sapMLIBSelected {
+    border-bottom: 0.0625rem solid #33bb5e
+}
+
+.sapMSelectListItemBase.sapMSelectListItemBasePressed,
+.sapMSelectListItemBase.sapMSelectListItemBasePressed.sapMSelectListItemBaseSelected {
+    background: #33bb5e
+}
+
+html.sap-desktop .sapMShellHeaderLogout:active {
+    background-color: #33bb5e;
+}
+
+.sapMSliderProgress {
+    background: #33bb5e
+}
+
+.sapMST.sapMSTScopeActions .sapMSTMoreIcon {
+    color: #33bb5e;
+}
+
+.sapMST.sapMSTScopeActions .sapMSTRemoveButton {
+    border: 1px solid #33bb5e;
+    color: #33bb5e;
+}
+
+.sapMST.sapMSTScopeActions .sapMSTRemoveButton:before {
+    color: #33bb5e;
+}
+
+.sapMSLIExpandCollapse:hover {
+    color: #33bb5e;
+    text-decoration: underline
+}
+
+.sapMSupport .sapUiSupportBtn {
+    background-color: #ffffff;
+    border-color: #33bb5e;
+    padding-bottom: 3px;
+    cursor: pointer
+}
+
+.sapMSwtOn:not(.sapMSwtAcceptReject) {
+    background: #33bb5e;
+    border-color: #33bb5e
+}
+
+.sapMSwtOff:not(.sapMSwtAcceptReject) {
+    background: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMSwt.sapMSwtHoverable:not(.sapMSwtAcceptReject):hover {
+    border-color: #33bb5e
+}
+
+.sapMColumnHeaderActive:active {
+    color: #ffffff;
+    background-color: #33bb5e;
+    outline-color: #ffffff
+}
+
+.sapMCrslControls .sapMCrslPrev,
+.sapMCrslHud .sapMCrslPrev,
+.sapMCrslControls .sapMCrslNext,
+.sapMCrslHud .sapMCrslNext {
+    border: 1px solid #33bb5e;
+    color: #33bb5e
+}
+
+.sapMTabStrip .sapMTSTabsContainer .sapMTSTabs .sapMTabStripItem.sapMTabStripItemSelected {
+    border-bottom: solid 0.125rem #33bb5e
+}
+
+.sapMTabContIcon.sapUiIcon {
+    color: #33bb5e;
+}
+
+html.sap-phone .sapMTabStrip .sapMTSTouchArea .sapMSltIcon.sapUiIcon.sapUiIconMirrorInRTL {
+    border-color: #33bb5e;
+}
+
+.sapMTile.sapMTileActive {
+    background: #33bb5e
+}
+
+.sapMTC .sapMTCScroller .sapMTCInner {
+    color: #33bb5e;
+}
+
+.sapMTC.sapMTCEditable .sapMTCRemove {
+    border: 1px solid #33bb5e;
+    color: #33bb5e
+}
+
+.sapMTC.sapMTCEditable .sapMTCRemove:active {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMTimePickerContainer .sapMTPColumn .sapMTimePickerSlider .sapMTimePickerItem {
+    background: #33bb5e;
+}
+
+.sapMTimePickerContainer .sapMTPColumn .sapMTimePickerSlider .sapMTimePickerItem:hover {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMTimePickerContainer .sapMTPColumn .sapMTimePickerSlider .sapMTimePickerItem:active {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTimePickerItem:hover {
+    background: #33bb5e
+}
+
+.sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTimePickerItem:active {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTPPickerSelectionFrame:hover+ul>li.sapMTimePickerItem.sapMTimePickerItemSelected {
+    background: #33bb5e
+}
+
+.sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTPPickerSelectionFrame:active+ul>li.sapMTimePickerItem.sapMTimePickerItemSelected {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sap-phone .sapMTimePickerContainer .sapMTPColumn .sapMTimePickerSlider .sapMTimePickerItem {
+    background: #33bb5e;
+}
+
+.sap-phone .sapMTimePickerContainer .sapMTPColumn .sapMTimePickerSlider .sapMTimePickerItem:active {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sap-phone .sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTimePickerItem:active {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+html.sap-desktop .sapMToggleBtnPressed,
+.sapMToggleBtnPressed:not(.sapMBtnDisabled),
+html.sap-desktop .sapMIBar-CTX .sapMToggleBtnPressed,
+.sapMIBar-CTX .sapMToggleBtnPressed:not(.sapMBtnDisabled),
+html.sap-desktop .sapMTB-Transparent-CTX .sapMBtnInner.sapMToggleBtnPressed,
+.sapMTB-Transparent-CTX .sapMBtnInner.sapMToggleBtnPressed:not(.sapMBtnDisabled) {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    color: #ffffff;
+}
+
+.sapMToken {
+    border: 1px solid #33bb5e;
+    color: #33bb5e
+}
+
+html.sap-desktop .sapMToken:hover {
+    background: #f4fff0 !important;
+    border: 1px solid #33bb5e;
+}
+
+.sapMTokenSelected,
+.sapMToken.sapMTokenReadOnly.sapMTokenSelected {
+    color: #ffffff;
+    background: #33bb5e;
+    border: 1px solid #33bb5e;
+}
+
+.sapMTokenIcon {
+    color: #33bb5e
+}
+
+.sapMTokenizer.sapMTokenizerReadonly .sapMTokenizerIndicator:hover {
+    color: #33bb5e
+}
+
+.sapMTreeItemBaseExpander {
+    color: #33bb5e;
+}
+
+.sapMUC .sapMUCDragDropOverlay.sapMUCDropIndicator:after {
+    background-color: rgba(8, 84, 160, 0.05);
+    border: 0.125rem solid #33bb5e
+}
+
+.sapMUC .sapMUCDragDropOverlay.sapMUCDropIndicator .sapMUCDragDropIndicator .sapMText {
+    color: #33bb5e
+}
+
+.sapMUC .sapMUCDragDropOverlay.sapMUCDropIndicator .sapMUCDragDropIndicator .sapUiIcon {
+    color: #33bb5e
+}
+
+.sapMUCItemIcon {
+    color: #33bb5e
+}
+
+.sapMUCItemPlaceholder {
+    color: #33bb5e
+}
+
+.sapMBtnDisabled.sapMUCDeleteBtn>.sapMBtnInner>.sapMBtnIcon {
+    color: #33bb5e
+}
+
+@media (min-width:30rem) {
+    .sapMUCEditBtn:hover>.sapMBtnHoverable,
+    .sapMUCDeleteBtn:hover>.sapMBtnHoverable {
+        background-color: #f4fff0 !important;
+        border-color: #33bb5e
+    }
+}
+
+@media (min-width:30rem) {
+    :not(.sapMBtnDisabled).sapMUCEditBtn>.sapMBtnActive,
+    :not(.sapMBtnDisabled).sapMUCEditBtn:hover>.sapMBtnActive,
+    :not(.sapMBtnDisabled).sapMUCDeleteBtn>.sapMBtnActive,
+    :not(.sapMBtnDisabled).sapMUCDeleteBtn:hover>.sapMBtnActive {
+        background-color: #33bb5e;
+        border-color: #33bb5e
+    }
+}
+
+.sapMWizardProgressNavStep:hover .sapMWizardProgressNavAnchorCircle {
+    background: #33bb5e
+}
+
+.sapMWizardProgressNavStep[data-sap-ui-wpn-step-current="true"] .sapMWizardProgressNavAnchor::after {
+    background: #33bb5e;
+    height: 0.25rem
+}
+
+.sapMWizardProgressNavStep[data-sap-ui-wpn-step-current="true"] .sapMWizardProgressNavAnchorCircle {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapUiLocalBusyIndicatorAnimation>div::before {
+    background: #33bb5e;
+    animation-duration: 0ms
+}
+
+.sapUiLocalBusyIndicatorAnimation>div::after {
+    box-shadow: inset 0 0 0 0 #33bb5e
+}
+
+.sapMBtnGhost {
+    color: #33bb5e;
+    border: 0.0625rem solid #33bb5e;
+    background: transparent
+}
+
+.sapMBtnGhost.sapMBtnHoverable.sapMBtnActive {
+    color: #ffffff;
+    border-color: #33bb5e;
+    background: #33bb5e
+}
+
+.sapMBtn:hover>.sapMBtnGhost.sapMBtnHoverable:not(.sapMBtnActive) {
+    background: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapUiSizeCompact .sapMBar-CTX .sapMBtnInner.sapMBtnGhost:not(.sapMBtnDisabled) {
+    background: transparent;
+    border: 0.0625rem solid #33bb5e
+}
+
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnGhost.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) {
+    background: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMIBar-CTX .sapMBtn:not(.sapMBtnDisabled):hover>.sapMBtnInner:not(.sapMToggleBtnPressed):not(.sapMBtnEmphasized):not(.sapMBtnAccept):not(.sapMBtnReject):not(.sapMBtnActive):not(.sapMBtnGhost),
+.sapMTB-Transparent-CTX .sapMBtn:not(.sapMBtnDisabled):hover>.sapMBtnInner:not(.sapMToggleBtnPressed):not(.sapMBtnEmphasized):not(.sapMBtnAccept):not(.sapMBtnReject):not(.sapMBtnActive):not(.sapMBtnGhost) {
+    border-color: #33bb5e
+}
+
+.sapMTB-Transparent-CTX .sapMBtn:not(.sapMBtnDisabled)>.sapMBtnDefault.sapMBtnActive {
+    background-color: #33bb5e
+}
+
+:not(.sapMBtnDisabled)>span.sapMBtnInner.sapMBtnIconFirst.sapMBtnTransparent.sapMBtnActive,
+:not(.sapMBtnDisabled)>span.sapMBtnInner.sapMBtnIconLast.sapMBtnTransparent.sapMBtnActive {
+    background-color: #33bb5e;
+    border-color: #33bb5e
+}
+
+.sapMCrsl .sapMCrslHud a:hover,
+.sapMCrsl .sapMCrslHud a:focus {
+    box-shadow: 0 0 0 0.0625rem rgba(0, 0, 0, 0.15), 0 0.125rem 0.5rem 0 rgba(0, 0, 0, 0.3);
+    border: 1px solid #33bb5e;
+    background: #f0f6ff
+}
+
+.sapMCrsl .sapMCrslHud a:active {
+    box-shadow: 0 0 0 0.0625rem rgba(0, 0, 0, 0.15), 0 0.125rem 0.5rem 0 rgba(0, 0, 0, 0.3);
+    background-color: #33bb5e
+}
+
+.sapMCbBg.sapMCbMarkChecked:before {
+    color: #33bb5e
+}
+
+.sapMLIBActive .sapMCbBg {
+    background-color: #33bb5e
+}
+
+.sapMCbHoverable:hover {
+    border-color: #33bb5e;
+    background: #ffffff
+}
+
+.sapMGTLineMode .sapMGTActionsContainer .sapMGTRemoveButton {
+    background-color: #ffffff;
+    color: #33bb5e
+}
+
+.sapMGTLineMode .sapMGTActionsContainer .sapMGTRemoveButton:before {
+    color: #33bb5e
+}
+
+.sapMGTLineMode .sapMGTHdrTxt {
+    color: #33bb5e;
+}
+
+.sapMITBTextOnly .sapMITBFilterDefault.sapMITBSelected>.sapMITBText {
+    color: #33bb5e
+}
+
+.sapMITBFilterIcon {
+    border: 1px solid #33bb5e
+}
+
+.sapMITBFilterDefault {
+    color: #33bb5e
+}
+
+.sapMITBSelected>.sapMITBContentArrow::after {
+    background: #33bb5e
+}
+
+.sapMITBSelected .sapMITBFilterDefault {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMRangeSlider.sapMSlider .sapMSliderInner>.sapMSliderHandle:hover {
+    background-color: rgba(235, 245, 254, 0.25);
+    border-color: #33bb5e
+}
+
+.sapMFocus>.sapMSFF>.sapMSFB {
+    color: #33bb5e
+}
+
+.sapMSFF>.sapMSFB:not(.sapMSFBF):active,
+.sapMSFF>.sapMSFB.sapMSFBA {
+    background-color: #33bb5e;
+}
+
+.sapMSegB .sapMSegBBtn .sapMSegBBtnInner {
+    color: #33bb5e;
+    border-top: 1px solid #33bb5e;
+    border-left: 1px solid #33bb5e;
+    border-bottom: 1px solid #33bb5e;
+}
+
+.sapMSegBBtn.sapMSegBBtnFocusable:active:hover .sapMSegBBtnInner {
+    background: #33bb5e;
+    color: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMSegBBtn.sapMSegBBtnSel .sapMSegBBtnInner {
+    background: #33bb5e;
+    color: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMSegBBtnFocusable.sapMBtnActive .sapMSegBBtnInner {
+    background: #33bb5e;
+}
+
+.sapMSegBBtn.sapMSegBBtnFocusable.sapMSegBBtnSel .sapMSegBBtnInner {
+    border-right: 1px solid #33bb5e
+}
+
+.sapMSegBBtn .sapUiIcon {
+    color: #33bb5e;
+}
+
+.sapMSegBBtn.sapMSegBtnLastVisibleButton .sapMSegBBtnInner {
+    border-right: 1px solid #33bb5e;
+}
+
+.sapMSltPressed.sapMSltIconOnly:not(.sapMSltDisabled) {
+    background: #33bb5e;
+    border: 0.0625rem solid #33bb5e
+}
+
+.sapMSltHoverable:not(.sapMSltState):not(.sapMSltIconOnly):hover {
+    border-color: #33bb5e;
+    background: #ffffff
+}
+
+.sapMSltIconOnly.sapMSltPressed.sapMSltHoverable:not(.sapMSltState):hover {
+    background: #33bb5e;
+    border-color: #33bb5e
+}
+
+.sapMSliderProgress {
+    background: #33bb5e;
+}
+
+.sapMSliderInner .sapMSliderHandle:hover {
+    background-color: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMSliderPressed:not(.sapMSliderInnerDisabled)>.sapMSliderHandle,
+.sapMSlider .sapMSliderInner>.sapMSliderHandle.sapMSliderHandlePressed {
+    background-color: #33bb5e;
+    border: 0.125rem solid #33bb5e
+}
+
+.sapMSB .sapMSBArrow:not(.sapMBtnDisabled) .sapMBtnActive.sapMBtnTransparent:not(.sapMToggleBtnPressed),
+.sapContrast.sapMIBar-CTX .sapMSB .sapMSBArrow:not(.sapMBtnDisabled) .sapMBtnActive.sapMBtnTransparent:not(.sapMToggleBtnPressed),
+.sapContrast .sapMIBar-CTX .sapMSB .sapMSBArrow:not(.sapMBtnDisabled) .sapMBtnActive.sapMBtnTransparent:not(.sapMToggleBtnPressed) {
+    border-left-color: #33bb5e
+}
+
+.sapMStdTileIconDiv {
+    color: #33bb5e
+}
+
+.sapMSwt.sapMSwtOn:not(.sapMSwtAcceptReject) {
+    background: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMSwt.sapMSwtOn:not(.sapMSwtAcceptReject) .sapMSwtHandle {
+    box-sizing: border-box;
+    background: #33bb5e;
+    border-color: #33bb5e
+}
+
+.sapMSwt.sapMSwtOff:not(.sapMSwtAcceptReject).sapMSwtHoverable:not(.sapMSwtAcceptReject):hover {
+    border-color: #33bb5e
+}
+
+.sapMSwt.sapMSwtOff:not(.sapMSwtAcceptReject).sapMSwtHoverable:not(.sapMSwtAcceptReject):hover .sapMSwtHandle {
+    background: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMTabStrip .sapMTSTabsContainer .sapMTSTabs .sapMTabStripItem.sapMTabStripItemSelected {
+    color: #33bb5e;
+}
+
+.sapMTabStrip .sapMTSTabsContainer .sapMTSTabs .sapMTabStripItem.sapMTabStripItemSelected {
+    border-top: solid 0.125rem #33bb5e;
+}
+
+.sapMTimePickerContainer .sapMTPColumn .sapMTimePickerSlider .sapMTimePickerItem {
+    background: #33bb5e;
+}
+
+.sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTimePickerItem:active {
+    background: #33bb5e;
+}
+
+.sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTPPickerSelectionFrame {
+    border: 0.125rem solid #33bb5e;
+}
+
+.sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTPPickerSelectionFrame:active+ul>li.sapMTimePickerItem.sapMTimePickerItemSelected {
+    background: #33bb5e;
+}
+
+.sap-phone .sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTPPickerSelectionFrame {
+    outline: 0.125rem solid #33bb5e;
+}
+
+.sapMTokenSelected,
+.sapMToken.sapMTokenReadOnly.sapMTokenSelected {
+    background: #33bb5e;
+    border: 0.0625rem solid #33bb5e;
+}
+
+.sapMTokenIcon {
+    color: #33bb5e;
+}
+
+.sapMTokenizer.sapMTokenizerDisabled .sapMToken.sapMTokenSelected .sapMTokenIcon {
+    color: #33bb5e;
+}
+
+.sapMWizardProgressNavStep:hover .sapMWizardProgressNavAnchorCircle {
+    color: #33bb5e
+}
+
+.sapMWizardProgressNavStep[data-sap-ui-wpn-step-current="true"]:hover .sapMWizardProgressNavAnchorCircle {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMWizardProgressNavStep[data-sap-ui-wpn-step-current="true"] .sapMWizardProgressNavAnchorCircle::after {
+    height: 0.188rem;
+    background: #33bb5e;
+}
+
+.sapMWizardProgressNavStep[data-sap-ui-wpn-step-current="true"] .sapMWizardProgressNavAnchorCircle {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMWizardProgressNavAnchorCircle {
+    background: #ffffff;
+    border-color: #33bb5e;
+    color: #33bb5e
+}
+
+.sapMWizardProgressNavStep::after {
+    border-bottom-color: #33bb5e
+}
+
+.sapMWizardProgressNavStep[data-sap-ui-wpn-step-open-prev="true"][data-sap-ui-wpn-step-open="false"][data-sap-ui-wpn-step-current="true"] .sapMWizardProgressNavAnchorCircle {
+    background: #33bb5e;
+    border-color: #33bb5e
+}
+
+.sapMBtn:hover .sapMBtnHoverable.sapMToggleBtnPressed,
+.sapMBtn .sapMBtnHoverable.sapMToggleBtnPressed:hover,
+.sapMTB-Transparent-CTX .sapMBtnHoverable.sapMToggleBtnPressed:hover {
+    background-image: none;
+    background-color: #33bb5e
+}
+
+.sapMBtn:hover>.sapMBtnHoverable.sapMToggleBtnPressed:not(.sapMBtnActive),
+.sapMBtn .sapMBtnHoverable.sapMToggleBtnPressed:hover {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    color: #ffffff;
+    text-shadow: none
+}
+
+html.sap-desktop .sapMToken.sapMTokenSelected:hover {
+    background: #33bb5e;
+    border: 1px solid #33bb5e;
+    border-radius: 0.125rem
+}
+
+.sapMSegBBtn.sapMSegBBtnSel:hover .sapMSegBBtnInner {
+    border-color: #33bb5e
+}
+
+html.sap-desktop .sapMSegBBtn.sapMSegBBtnFocusable.sapMSegBBtnSel:hover .sapMSegBBtnInner,
+html.sap-desktop .sapMSegBBtnFocusable.sapMBtnActive:hover .sapMSegBBtnInner {
+    background: #33bb5e
+}
+
+.sapMSegBBtn.sapMSegBBtnFocusable.sapMSegBBtnSel .sapMSegBBtnInner:hover {
+    border-right: 1px solid #33bb5e
+}
+
+.sapMSwt.sapMSwtOn:not(.sapMSwtAcceptReject).sapMSwtHoverable:not(.sapMSwtAcceptReject):hover {
+    background: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMSwt.sapMSwtOn:not(.sapMSwtAcceptReject).sapMSwtHoverable:not(.sapMSwtAcceptReject):hover .sapMSwtHandle {
+    background: #33bb5e;
+    border-color: #33bb5e
+}
+
+html.sap-desktop .sapMToken.sapMTokenSelected:hover {
+    background: #33bb5e;
+    border: 0.0625rem solid #33bb5e;
+    border-radius: 0.25rem
+}
+
+html.sap-desktop .sapMSegBBtn.sapMSegBBtnFocusable.sapMSegBBtnSel:hover .sapMSegBBtnInner,
+html.sap-desktop .sapMSegBBtnFocusable.sapMBtnActive:hover .sapMSegBBtnInner {
+    background: #33bb5e
+}
+
+.sapMSegBBtn.sapMSegBBtnFocusable.sapMSegBBtnSel .sapMSegBBtnInner {
+    border-right: 1px solid #33bb5e
+}
+
+.sapMSwtHoverable.sapMSwtOn:not(.sapMSwtAcceptReject):hover {
+    background: #33bb5e;
+    border-color: #33bb5e
+}
+
+.padding0: {
+    padding: 0;
+}
+
+.padding30: {
+    padding-left: 30px;
+    background: red;
+    color: red;
+}
+
+.sapMBtnIcon {
+    color: #33bb5e;
+}
+
+.sapMBtn:hover:not(.sapMBtnDisabled)>.sapMBtnHoverable.sapMBtnTransparent:not(.sapMBtnActive):not(.sapMToggleBtnPressed)>.sapMBtnIcon,
+*.sapMBtn:hover:not(.sapMBtnDisabled)>span.sapMBtnInner.sapMBtnTransparent:not(.sapMBtnActive):not(.sapMToggleBtnPressed)>.sapMBtnIcon,
+:not(.sapMBtnDisabled):not(.sapMSBActive)>span.sapMBtnInner.sapMBtnTransparent:not(.sapMBtnActive):not(.sapMToggleBtnPressed):hover>.sapMBtnIcon {
+    color: #33bb5e;
+}
+
+.sapFDynamicPageToggleHeaderIndicator:after,
+.sapFDynamicPageHeaderPinButton:after {
+    background-image: linear-gradient(to right, #33bb5e, rgba(80, 177, 44, 0)) !important;
+    left: 100%;
+}
+
+.sapMInputBaseContentWrapper:not(.sapMInputBaseReadonlyWrapper):not(.sapMInputBaseContentWrapperState):not(.sapMInputBaseDisabledWrapper):hover {
+    border-color: #33bb5e;
+}
+
+.sapFDynamicPageToggleHeaderIndicator:before,
+.sapFDynamicPageHeaderPinButton:before {
+    background-image: linear-gradient(to left, #33bb5e, rgba(80, 177, 44, 0)) !important;
+    right: 100%;
+}
+
+.sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi,
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi {
+    color: #33bb5e;
+}
+
+.sapMBtn>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi,
+.sapMIBar-CTX .sapMBtn>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi {
+    color: #ffffff;
+}
+
+.sapMPopoverCont .sapMBtn>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi,
+.sapMPopoverCont .sapMIBar-CTX .sapMBtn>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi {
+    color: #ffffff;
+}
+
+.sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed),
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) {
+    background-color: #f0fff2 !important;
+    border-color: #33bb5e !important;
+    color: #33bb5e;
+}
+
+:not(.sapMBtnDisabled) .sapMBtnBack>.sapMBtnIcon,
+:not(.sapMBtnDisabled) .sapMBtnTransparent>.sapMBtnIcon,
+:not(.sapMBtnDisabled) .sapMBtnGhost>.sapMBtnIcon {
+    color: #111111;
+}
+
+.sapUiCompVarMngmt .sapUICompVarMngmtClickable {
+    color: #33bb5e;
+}
+
+.sapUiSizeCompact .sapUxAPAnchorBar .sapUxAPAnchorBarButton.sapUxAPAnchorBarButtonSelected .sapMBtnDefault .sapMBtnContent,
+.sapUxAPAnchorBar .sapUxAPAnchorBarButton.sapUxAPAnchorBarButtonSelected .sapMBtnDefault .sapMBtnContent {
+    color: #33bb5e;
+}
+
+.sapUiSizeCompact .sapUxAPAnchorBar .sapUxAPAnchorBarButton.sapUxAPAnchorBarButtonSelected .sapMBtnDefault .sapMBtnContent::after,
+.sapUxAPAnchorBar .sapUxAPAnchorBarButton.sapUxAPAnchorBarButtonSelected .sapMBtnDefault .sapMBtnContent::after {
+    background-color: #33bb5e;
+}
+
+.sapUiSizeCompact .sapUxAPObjectPageSectionTitle,
+.sapUxAPObjectPageSectionTitle {
+    border-bottom: .0625rem solid #33bb5e;
+}
+
+sapMLIB.sapMLIBSelected {
+    background: #e5f0fa;
+}
+
+.sapMLIB.sapMLIBSelected {
+    background: #f4fff0 !important;
+}
+
+.sapMLIBHoverable.sapMLIBSelected:hover {
+    background: #f4fff0 !important;
+}
+
+.sapMTableTBody:not(.sapMListTblHasPopin)>.sapMLIBSelected:last-child,
+.sapMTableTBody.sapMListTblHasPopin>.sapMLIBSelected+.sapMListTblSubRow:last-child {
+    box-shadow: inset 0 -0.125rem #33bb5e;
+}
+
+.sap-desktop .sapMIBar-CTX .sapMBtn:not(.sapMBtnDisabled):hover>.sapMBtnInner:not(.sapMToggleBtnPressed):not(.sapMBtnEmphasized):not(.sapMBtnAccept):not(.sapMBtnAttention):not(.sapMBtnReject):not(.sapMBtnActive):not(.sapMBtnGhost):not(.sapMBtnCritical):not(.sapMBtnNegative):not(.sapMBtnNeutral):not(.sapMBtnSuccess),
+.sap-desktop .sapMTB-Transparent-CTX .sapMBtn:not(.sapMBtnDisabled):hover>.sapMBtnInner:not(.sapMToggleBtnPressed):not(.sapMBtnEmphasized):not(.sapMBtnAccept):not(.sapMBtnAttention):not(.sapMBtnReject):not(.sapMBtnActive):not(.sapMBtnGhost):not(.sapMBtnCritical):not(.sapMBtnNegative):not(.sapMBtnNeutral):not(.sapMBtnSuccess) {
+    border-color: #33bb5e;
+}
+
+.sapMTB-Transparent-CTX .sapMBtn:hover>.sapMBtnDefault.sapMBtnHoverable {
+    background: #f4fff0 !important;
+}
+
+html.sap-desktop .sapMBtn:focus>.sapMBtnActive.sapMFocusable {
+    outline-color: #33bb5e;
+}
+
+.sapUxAPAnchorBar .anchorBarArrow .sapMBtn:focus>.sapMFocusable,
+html.sap-desktop .sapUxAPAnchorBarButton.sapMBtn:focus>.sapMBtnActive.sapMFocusable {
+    outline-color: #33bb5e;
+}
+
+.sapMInputBaseIconContainer .sapMInputBaseIcon {
+    color: #33bb5e;
+}
+
+
+/*!
+ * OpenUI5
+ * (c) Copyright 2009-2020 SAP SE or an SAP affiliate company.
+ * Licensed under the Apache License, Version 2.0 - see LICENSE.txt.
+ */
+
+.sapMBtn>.sapMBtnHoverable.sapMBtnEmphasized:not(.sapMBtnActive):not(.sapMToggleBtnPressed) {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    color: #fff;
+}
+
+.sapUiTableGroupIcon::before,
+.sapUiTableTreeIcon::before {
+    font-family: "SAP-icons";
+    font-size: .75rem;
+    color: #33bb5e !important;
+}
+
+.sapMSFF,
+.sapMInputBase,
+.sapMSFI {
+    height: 35px;
+    line-height: 32px;
+}
+
+.sapMSFB {
+    height: 30px;
+    line-height: 30px;
+}
+
+.sapMSFB:hover {
+    background-color: #f4fff0 !important;
+}
+
+.sapMInputBaseIconContainer .sapMInputBaseIcon:hover {
+    background: #f4fff0 !important;
+}
+
+.sapMSelectListItemBaseSelected.sapMSelectListItemBaseHoverable:hover {
+    background-color: #f4fff0 !important;
+}
+
+.sapMSltHoverable:not(.sapMSltPressed):hover>.sapMSltArrow {
+    background: #f4fff0 !important;
+}
+
+.sapMSelectListItemBaseSelected {
+    background: #f4fff0 !important;
+    border-bottom: .0625rem solid #33bb5e;
+}
+
+
+/*.sapFDynamicPage-Std-Tablet .sapFDynamicPageTitle {
+    padding:0 2rem !important;
+}*/
+
+.sapFDynamicPage-Std-Tablet .sapFDynamicPageHeaderWithContent {
+    padding: 0 2rem 1rem 2rem !important;
+}
+
+.sapFDynamicPageHeader.sapFDynamicPageHeaderWithContent {
+    padding: 0 3rem 1rem 3rem !important;
+}
+
+
+/*.sapFDynamicPageTitle{
+	padding: 0 3rem !important;
+}*/
+
+.sapFDynamicPageTitleMain>.sapFDynamicPageTitleMainInner .sapFDynamicPageTitleMainHeading .sapFDynamicPageTitleMainHeadingInner {
+    margin-top: 0 !important;
+}
+
+
+/*.sapUiSizeCozy .sapUiCompVarMngmt .sapMTitle.sapUICompVarMngmtTitle{
+	padding-top: 0.5rem;
+}*/
+
+.sapUiCompFilterBar .sapUiAFLayoutItem,
+.sapUiCompFilterBar .sapUiAFLayoutEnd {
+    margin-top: 0;
+}
+
+.sapUxAPObjectPageContainer,
+.sapUxAPObjectPageContainer+div,
+.sapUxAPObjectPageHeaderDetailsHidden {
+    background-color: #fff;
+}
+
+.sapMRbSvg {
+    height: 1rem;
+    width: 1rem;
+    margin: 0.825rem;
+    overflow: visible;
+}
+
+.sapMListTblSelCol {
+    width: 1.5rem;
+}
+
+.sapMFooter-CTX .sapUiFup:hover .sapMBtnHoverable:not(.sapMBtnActive),
+.sapMTB-Transparent-CTX .sapUiFup:hover .sapMBtnInner.sapMBtnHoverable:not(.sapMToggleBtnPressed):not(.sapMBtnEmphasized):not(.sapMBtnAccept):not(.sapMBtnReject):not(.sapMBtnActive) {
+    background-color: #f0f6ff !important;
+}
+
+.sapUiFup:active .sapMBtnInner,
+.sapUiFup:active .sapMBtnTransparent.sapMBtnHoverable,
+.sapMTB-Transparent-CTX .sapUiFup:active .sapMBtnInner.sapMBtnTransparent.sapMBtnHoverable:not(.sapMToggleBtnPressed):not(.sapMBtnEmphasized):not(.sapMBtnAccept):not(.sapMBtnReject):not(.sapMBtnActive) {
+    background-image: none;
+    background-color: #33bb5e !important;
+    border-color: #33bb5e !important;
+    color: #fff !important;
+    text-shadow: none;
+}
+
+.sapMIBar.sapMTB .sapMBarChild .sapMBtn>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi {
+    color: #fff;
+}
+
+.sapTntToolHeader .sapMBtn:not(.sapMBtnDisabled) .sapMBtnTransparent.sapMBtnActive .sapUiIcon {
+    color: #ffffff !important;
+}
+
+.welcomText {
+    font-size: 18px;
+    color: #33bb5e;
+    line-height: 24px;
+}
+
+.yitiSystem {
+    font-size: 24px;
+    line-height: 36px;
+    color: #666;
+}
+
+.sapMScrollContScroll {
+    height: 100% !important;
+}
+
+.sapMFlexItem {
+    height: 100% !important;
+    background: transparent !important;
+}
+
+.weldiv {
+    width: 100%;
+    height: 100%;
+    background: #ffffff url(/photo/wel02.png) no-repeat bottom;
+    background-size: 100% auto;
+    box-shadow: 0px 0px 15px #cccccc;
+}
+
+.welinfo {
+    height: 130px;
+    padding: 36px 32px;
+    display: flex;
+}
+
+.welimg {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: inline-block;
+    overflow: hidden;
+}
+
+.welperinfo {
+    display: inline-block;
+    margin-left: 20px;
+    text-align: left;
+    vertical-align: top;
+    padding-top: 10px;
+}
+
+.welinforight {
+    text-align: right;
+}
+
+.welinfoleft,
+.welinforight {
+    width: 50%;
+    height: 100%;
+}
+
+.welperinfo p:last-child {
+    color: #B3935E;
+}
+
+.welperinfo p {
+    margin: 0px;
+}
+
+.welimg img {
+    width: 100%;
+}
+
+.mryy:last-child:before {
+    content: '';
+    display: inline-block;
+    position: relative;
+    top: 3px;
+    width: 66px;
+    height: 17px;
+    background: url(../photo/mryy.png) no-repeat;
+    background-size: 100% 100%;
+}
+
+
+/* Enter your custom styles here */
+
+
+/*.sapUiComponentContainer,.sapMDialogSection{zoom:0.8 !important;}*/
+
+.sapMBtnBack,
+.sapMBtnTransparent {
+    background-image: none;
+    background-color: transparent;
+    border-color: transparent;
+    color: #262626 !important;
+}
+
+html {
+    font-size: 12px !important;
+}
+
+#__component0---List--smartFilterBar-btnBasicSearch {
+    margin-top: 2px;
+}
+
+#__component0---List--LineItemsSmartTable-btnExcelExport {
+    display: none;
+}
+
+.sapFDynamicPageContent,
+.sapFDynamicPageContentFitContainer {
+    position: relative;
+    padding: 0 !important;
+}
+
+
+/*.CreateLayout{}
+
+.CreateLayout td .sapMSlt, .CreateLayout td .sapMInputBaseContentWrapper, .CreateLayout td .sapMComboBox{
+    border-width: 0;
+    outline:0;
+}
+td .sapUiTableCellInner{
+	outline:0;
+}*/
+
+.sapMColumnHeader {
+    justify-content: center !important;
+    text-align: center !important;
+}
+
+.sapUiTableHeaderCell .sapUiTableCellInner>div {
+    justify-content: center !important;
+}
+
+td .sapMSlt,
+td .sapMComboBox {
+    width: 100% !important;
+}
+
+.sapUiTableDataCell>.sapUiTableCellInner {
+    padding: 0 !important;
+}
+
+.sapUiTableDataCell>.sapUiTableCellInner>span {
+    padding: 0 0.5rem !important;
+}
+
+.width100 {
+    width: 100%;
+}
+
+.bgTransparent.sapMSltReadonly {
+    border-color: transparent;
+    background: transparent;
+}
+
+.bgTransparent.sapMSltReadonly .sapMSelectListItemText {
+    padding-left: 0.5rem !important;
+}
+
+.bgTransparent input {
+    padding-left: 0;
+    border-width: 0px;
+}
+
+.bgTransparent>.sapMSltLabel {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.sapUiSizeCompact .sapUxAPAnchorBar .sapUxAPAnchorBarButton .sapMBtnInner .sapMBtnContent,
+.sapUxAPAnchorBar .sapUxAPAnchorBarButton .sapMBtnInner .sapMBtnContent {
+    font-size: 13.5px !important;
+}
+
+.sapUiSizeCompact .sapUxAPObjectPageSectionHeader,
+.sapUxAPObjectPageSectionHeader {
+    border-bottom: 0.0625rem solid #e5e5e5
+}
+
+.sapFDynamicPageTitleMain>.sapFDynamicPageTitleMainInner .sapFDynamicPageTitleMainHeading .sapFDynamicPageTitleMainHeadingInner .sapMTitle {
+    font-size: 13.5px !important;
+}
+
+.sapUiMedia-Std-Desktop .sapMITB.sapUiResponsiveContentPadding .sapMITBScrollContainer {
+    margin: 0 !important;
+}
+
+.sapMITBTextOnly .sapMITBText {
+    font-size: 13.5px !important;
+}
+
+.sapUiSizeCompact .sapUxAPObjectPageSectionTitle,
+.sapUxAPObjectPageSectionTitle {
+    font-size: 13.5px !important;
+}
+
+.sapMTitleStyleAuto {
+    font-size: 13.5px !important;
+}
+
+.sapMTitle span {
+    color: #333333 !important;
+}
+
+.sapUiCompFilterBar .sapUiAFLayoutItem {
+    flex-basis: 18%!important
+}
+
+.sapFDynamicPageTitle {
+    padding: 0.5rem 0.5rem !important;
+}
+
+
+/*用于select当前版本不兼容required*/
+
+.requiredLabel:before {
+    content: "*";
+    color: #ce3b3b;
+    font-family: "72", "72full", Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    position: relative;
+    vertical-align: middle;
+    line-height: 0;
+}
+
+.sapMUCNoDataPage>.sapUiIconMirrorInRTL {
+    font-size: 3rem !important;
+}
+
+.sapMUCNoDataPage .sapMUCNoDataText {
+    padding: 0 !important;
+    line-height: 2rem;
+    font-size: 1rem;
+}
+
+.editableFalse>.sapMInputBaseContentWrapper>input {
+    background: rgba(242, 242, 242, 0.5);
+}
+
+.lineheightInput {
+    line-height: 2rem;
+}
+
+.paddingLeftRight {
+    padding-right: 0.25rem;
+    padding-left: 0.25rem;
+}
+
+.bgTransparent .sapMInputBaseReadonlyWrapper {
+    border-color: transparent;
+    background: transparent;
+}
+
+.bgTransparent input {
+    padding-left: 0;
+    border-width: 0px;
+}
+
+.sapUiFormResGrid>div {
+    padding: 0 !important;
+}
+
+.sapMITB.sapUiResponsiveContentPadding>.sapMITBContainerContent>.sapMITBContent {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+
+/**********************************/
+
+.sapUiTableContentRow.sapUiTableRowAlternate.sapUiTableRowSel {
+    background-color: #f0f6ff !important;
+}
+
+.sapMLabel {
+    color: #333333;
+}
+
+.sapMST.sapMSTIconPressed .sapMSTIconClickTapArea:hover~.sapMSTIconDisplayArea {
+    background-color: #33bb5e
+}
+
+.sapMBreadcrumbs .sapMSltIcon:before {
+    color: #33bb5e;
+}
+
+span.sapMBtnInner.sapMBtnEmphasized {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+}
+
+.sapMFeedListItem .sapMFeedListItemTextText a,
+.sapMFeedListItem .sapMFeedListItemTextName a {
+    color: #33bb5e
+}
+
+.sapMFeedListItem:hover .sapMFeedListItemTextText>.sapMFeedListItemLinkExpandCollapse {
+    color: #33bb5e
+}
+
+.sapMGenericTagInformation .sapMGenericTagWrap {
+    border-color: #33bb5e
+}
+
+.sapMLightBoxImage .sapMLightBoxMagnifyingGlass {
+    background-color: #33bb5e;
+}
+
+.sapMLnk {
+    color: #33bb5e;
+}
+
+.sapMLnk:active:not(.sapMLnkDsbl),
+.sapMLnk:focus:not(.sapMLnkDsbl) {
+    color: #33bb5e
+}
+
+.sapMLnk:visited {
+    color: #33bb5e
+}
+
+.sapMLIBHighlightInformation {
+    background: #33bb5e
+}
+
+.sapMLIBHighlightIndication05 {
+    background: #33bb5e
+}
+
+.sapMMsgPopoverDescriptionText a {
+    text-decoration: none;
+    color: #33bb5e
+}
+
+.sapMMsgPopoverDescriptionText a:visited {
+    text-decoration: none;
+    color: #33bb5e
+}
+
+.sapMMsgPopoverDescriptionText a:active {
+    color: #33bb5e
+}
+
+.sapMListTbl .sapMObjectAttributeActive .sapMText,
+.sapMObjectAttributeActive .sapMText,
+.sapMObjectAttributeActive .sapMObjectAttributeText {
+    color: #33bb5e;
+    cursor: pointer;
+    pointer-events: auto
+}
+
+.sapMOHR .sapMObjectAttributeActive .sapMObjectAttributeText {
+    color: #33bb5e;
+    cursor: pointer
+}
+
+.sapMOH .sapMObjectAttributeActive .sapMObjectAttributeText {
+    color: #33bb5e;
+    cursor: pointer
+}
+
+.sapMOHTitle.sapMOHTitleActive>h6 .sapMText,
+.sapMOHTitle.sapMOHTitleActive>h5 .sapMText,
+.sapMOHTitle.sapMOHTitleActive>h4 .sapMText,
+.sapMOHTitle.sapMOHTitleActive>h3 .sapMText,
+.sapMOHTitle.sapMOHTitleActive>h2 .sapMText,
+.sapMOHTitle.sapMOHTitleActive>h1 .sapMText {
+    color: #33bb5e;
+    cursor: pointer
+}
+
+.sapMOH .sapMObjectAttributeActive {
+    color: #33bb5e
+}
+
+.sapMOHRTitleActive .sapMOHRTitleText {
+    cursor: pointer;
+    color: #33bb5e;
+    text-decoration: none
+}
+
+.sapMObjectIdentifierTitle .sapMLnk,
+.sapMOITitleActive .sapMLnk {
+    color: #33bb5e
+}
+
+.sapMObjStatusIndication05 .sapMObjStatusText,
+.sapMObjStatusIndication05 .sapMObjStatusIcon {
+    color: #33bb5e
+}
+
+.sapMObjStatusInverted.sapMObjStatusIndication05 .sapMObjStatusText,
+.sapMObjStatusInverted.sapMObjStatusIndication05 .sapMObjStatusIcon {
+    background-color: #33bb5e
+}
+
+.sapMPIBarInformation {
+    background: #33bb5e
+}
+
+.sapMQuickViewPage .sapUiVltCell .sapMLnk {
+    color: #33bb5e
+}
+
+.sapMQuickViewPage .sapUiVltCell .sapMLnk:active {
+    color: #33bb5e
+}
+
+.sapMQuickViewPage .sapUiVltCell .sapMLnk:visited {
+    color: #33bb5e
+}
+
+.sapMShellBrandingBar {
+    background-color: #33bb5e
+}
+
+.sapMSLIExpandCollapse {
+    color: #33bb5e;
+}
+
+.sapMTokenizer.sapMTokenizerReadonly .sapMTokenizerIndicator {
+    color: #33bb5e
+}
+
+.sapMCb.sapMCbInfo .sapMCbBg {
+    background-color: #ffffff;
+    border: 0.125rem solid #33bb5e
+}
+
+.sapMCb.sapMCbInfo .sapMCbBg.sapMCbMarkChecked:before {
+    color: #33bb5e
+}
+
+.sapMGenericTagInformation .sapMGenericTagWrap {
+    border-color: #33bb5e
+}
+
+.sapMGenericTagInformation .sapMGenericTagWrap .sapMGenericTagIcon {
+    color: #33bb5e
+}
+
+.sapMInputBaseContentWrapperInformation {
+    background: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMDialog.sapMMessageDialog.sapMMessageBoxInfo .sapMDialogTitle>.sapMBar {
+    box-shadow: inset 0 -0.125rem #33bb5e;
+    box-shadow: inset 0 -0.0625rem #33bb5e
+}
+
+.sapMDialog.sapMMessageBoxInfo .sapMDialogIcon.sapUiIcon {
+    color: #33bb5e
+}
+
+.sapMMsgStripInformation {
+    background-color: #f5faff;
+    border-color: #33bb5e;
+    color: #32363a
+}
+
+.sapMMsgStripInformation .sapMMsgStripIcon {
+    color: #33bb5e
+}
+
+.sapMMsgView .sapMMsgViewDescriptionLink {
+    color: #33bb5e
+}
+
+.sapMRbInfo.sapMRbSel .sapMRbBInn,
+.sapMRbInfo.sapMRbSel.sapMRbRo .sapMRbBInn {
+    fill: #33bb5e;
+    stroke: none
+}
+
+.sapMRbInfo .sapMRbB .sapMRbBOut,
+.sapMRbInfo.sapMRbBTouched .sapMRbB .sapMRbBOut {
+    stroke: #33bb5e;
+    fill: #ffffff
+}
+
+.sapMALIText {
+    color: #33bb5e
+}
+
+.sapMBtnInner {
+    border: 0.0625rem solid #33bb5e;
+    color: #33bb5e;
+}
+
+.sapMBtnIcon {
+    color: #33bb5e
+}
+
+.sapMBtn:hover>.sapMBtnHoverable {
+    background-image: none;
+    background-color: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+:not(.sapMBtnDisabled)>.sapMBtnInner.sapMBtnActive {
+    background-image: none;
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    color: #ffffff;
+    text-shadow: none
+}
+
+.sapMBtn:hover>.sapMBtnHoverable.sapMBtnEmphasized:not(.sapMBtnActive):not(.sapMToggleBtnPressed) {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMBtn:hover>.sapMBtnHoverable.sapMBtnEmphasized:not(.sapMBtnActive):not(.sapMToggleBtnPressed) .sapMBtnIcon {
+    color: #ffffff
+}
+
+:not(.sapMBtnDisabled)>span.sapMBtnInner.sapMBtnEmphasized.sapMBtnActive {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+}
+
+:not(.sapMBtnDisabled)>span.sapMBtnInner.sapMBtnEmphasized.sapMBtnActive bdi {
+    color: #ffffff
+}
+
+.sapMBtnBack,
+.sapMBtnTransparent {
+    background-image: none;
+    background-color: transparent;
+    border-color: transparent;
+    color: #33bb5e
+}
+
+.sapMBtnGhost {
+    color: #33bb5e
+}
+
+:not(.sapMBtnDisabled) .sapMBtnBack>.sapMBtnIcon,
+:not(.sapMBtnDisabled) .sapMBtnTransparent>.sapMBtnIcon,
+:not(.sapMBtnDisabled) .sapMBtnGhost>.sapMBtnIcon {
+    color: #33bb5e
+}
+
+.sapMBtn:hover>.sapMBtnBack.sapMBtnHoverable {
+    background-color: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive) {
+    color: #33bb5e
+}
+
+.sapMBtn:hover:not(.sapMBtnDisabled)>.sapMBtnHoverable.sapMBtnTransparent:not(.sapMBtnActive):not(.sapMToggleBtnPressed)>.sapMBtnIcon,
+*.sapMBtn:hover:not(.sapMBtnDisabled)>span.sapMBtnInner.sapMBtnTransparent:not(.sapMBtnActive):not(.sapMToggleBtnPressed)>.sapMBtnIcon,
+:not(.sapMBtnDisabled):not(.sapMSBActive)>span.sapMBtnInner.sapMBtnTransparent:not(.sapMBtnActive):not(.sapMToggleBtnPressed):hover>.sapMBtnIcon {
+    color: #33bb5e
+}
+
+:not(.sapMBtnDisabled)>.sapMBtnBack.sapMBtnActive,
+:not(.sapMBtnDisabled):hover>.sapMBtnBack.sapMBtnActive,
+:not(.sapMBtnDisabled)>.sapMBtnTransparent.sapMBtnActive,
+:not(.sapMBtnDisabled):hover>.sapMBtnTransparent.sapMBtnActive,
+:not(.sapMBtnDisabled)>.sapMBtnGhost.sapMBtnActive,
+:not(.sapMBtnDisabled):hover>.sapMBtnGhost.sapMBtnActive {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    text-shadow: none
+}
+
+.sapMBar-CTX:not(.sapMBtnDisabled)>.sapMBtnInner.sapMBtnActive,
+.sapMBar-CTX:not(.sapMBtnDisabled)>.sapMBtnInner.sapMBtnTransparent.sapMBtnHoverable.sapMBtnActive,
+.sapMBar-CTX:not(.sapMBtnDisabled)>.sapMBtnInner.sapMBtnGhost.sapMBtnHoverable.sapMBtnActive {
+    background-color: #33bb5e !important;
+}
+
+.sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed),
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) {
+    background-color: #f0fff2 !important;
+    border-color: #33bb5e !important;
+    color: #33bb5e
+}
+
+.sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi,
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi {
+    color: #33bb5e
+}
+
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnHoverable:not(.sapMBtnActive) {
+    background-color: #f4fff0 !important;
+    color: #33bb5e
+}
+
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnHoverable.sapMBtnEmphasized:not(.sapMBtnActive) {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+}
+
+.sapMIBar-CTX.sapMFooter-CTX:not(.sapMBtnDisabled) .sapMBtnTransparent.sapMBtnActive {
+    background-color: #33bb5e;
+    color: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMIBar-CTX .sapMBtnDisabled,
+.sapMIBar-CTX .sapMBtnDisabled .sapMBtnContent>.sapMBtnIcon {
+    color: #33bb5e;
+    text-shadow: none
+}
+
+.sapMIBar-CTX.sapMHeader-CTX:not(.sapMBtnDisabled)>.sapMBtnActive,
+.sapMIBar-CTX.sapMFooter-CTX:not(.sapMBtnDisabled)>.sapMBtnActive {
+    background-color: #33bb5e;
+    color: #ffffff;
+    text-shadow: none
+}
+
+.sapMCrslHud a {
+    color: #33bb5e
+}
+
+.sapMCrslControls .sapMCrslPrev,
+.sapMCrslControls .sapMCrslNext {
+    border: 1px solid #33bb5e
+}
+
+.sapMCrslHud .sapMCrslPrev,
+.sapMCrslHud .sapMCrslNext {
+    position: absolute;
+    background-color: #ffffff;
+    border: 1px solid #33bb5e;
+    border-radius: 50%
+}
+
+.sapMCrsl .sapMCrslHud a:active {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMCrsl .sapMCrslControls a:active {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMLIB.sapMLIBActive+.sapMListTblSubRow {
+    color: #ffffff;
+    background: #33bb5e
+}
+
+.sapMLIBHoverable.sapMLIBSelected.sapMLIBActive:hover+.sapMListTblSubRow {
+    background: #33bb5e
+}
+
+.sapMColorPalette .sapMBtn:not(active) {
+    color: #33bb5e;
+    text-shadow: none
+}
+
+.sapMColorPalette .sapMBtn:active:not(:hover) {
+    background-color: #ffffff;
+    color: #33bb5e;
+    text-shadow: none
+}
+
+.sapMColorPalette .sapMBtn:active {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMDialogInformation>header.sapMDialogTitle .sapMDialogIcon.sapUiIcon {
+    color: #33bb5e
+}
+
+.sapMDialogInformation>header:last-of-type .sapMIBar.sapMIBar {
+    box-shadow: inset 0 -0.125rem #33bb5e
+}
+
+.sapMFFArrowScroll {
+    color: #33bb5e;
+}
+
+.sapMFF .sapMFFArrowScroll:active {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMFF .sapMFFLRemoveIcon:active {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMFF .sapMFFLRemoveIcon {
+    color: #33bb5e;
+}
+
+.sapMFeedListItem .sapUiSelectable>*::selection {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMFeedListItem .sapUiSelectable>*::-moz-selection {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMFeedListItemImage,
+.sapMLIBActive .sapMFeedListItem span.sapMFeedListItemImage {
+    color: #33bb5e
+}
+
+.sapMGenericTagActive .sapMGenericTagWrap {
+    background: #33bb5e
+}
+
+.sapMGT.sapMGTScopeActions .sapMGTMoreIcon {
+    height: 1rem;
+    position: absolute;
+    right: 0.75rem;
+    bottom: 0.563rem;
+    z-index: 1;
+    color: #33bb5e
+}
+
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnInner,
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnActive.sapMBtnInner,
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnInner:hover,
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnActive.sapMBtnInner:hover,
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnInner:active,
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnActive.sapMBtnInner:active,
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnInner:focus,
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton .sapMBtnActive.sapMBtnInner:focus {
+    border-color: #33bb5e;
+    border-radius: 50%!important
+}
+
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton {
+    background-color: #ffffff;
+    color: #33bb5e;
+}
+
+.sapMGT.sapMGTScopeActions .sapMGTRemoveButton:before {
+    color: #33bb5e;
+}
+
+.sapMGHLI.sapMLIBActive.sapMLIB,
+.sapMGHLI.sapMLIBActive.sapMLIB>td {
+    color: #ffffff;
+    background: #33bb5e
+}
+
+.sapMITBArrowScroll {
+    color: #33bb5e
+}
+
+.sapMITH .sapMBtn.sapMBtnDragOver .sapMBtnInner {
+    background: rgba(8, 84, 160, 0.05);
+    border: 0.125rem solid #33bb5e
+}
+
+.sapMITBSelectList .sapMITBSelectItem:not(.sapUiDnDDragging):active,
+.sapMITBSelectList .sapMITBSelectItem.sapMITBSelectItemSelected:not(.sapUiDnDDragging):active {
+    background-color: #33bb5e
+}
+
+.sapMInputBaseContentWrapper:not(.sapMInputBaseReadonlyWrapper):not(.sapMInputBaseContentWrapperState):not(.sapMInputBaseDisabledWrapper):hover {
+    background: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMInputBaseContentWrapper:not(.sapMInputBaseReadonlyWrapper):not(.sapMInputBaseContentWrapperState):not(.sapMInputBaseDisabledWrapper):active {
+    background: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMInputBaseInner::selection,
+.sapMInputBaseInner::-moz-selection {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+html[data-sap-ui-browser^="sf"] .sapMInputBaseInner::selection,
+html[data-sap-ui-browser^="cr"] .sapMInputBaseInner::selection {
+    background: rgba(8, 84, 160, 0.99);
+    color: rgba(255, 255, 255, 0.99)
+}
+
+.sapMInputBaseIconPressed .sapMInputBaseIcon,
+html.sap-desktop .sapMInputBaseIconPressed .sapMInputBaseIcon:hover {
+    background: #33bb5e
+}
+
+.sapMInputBaseIconPressed .sapMInputBaseContentWrapper:not(.sapMInputBaseReadonlyWrapper):not(.sapMInputBaseContentWrapperState):not(.sapMInputBaseDisabledWrapper) {
+    border-color: #33bb5e
+}
+
+.sapMLnk:hover:not(.sapMLnkDsbl) {
+    color: #33bb5e
+}
+
+.sapMGrowingListTriggerText>.sapMSLITitle {
+    margin: 0.813rem 0;
+    padding-bottom: 0;
+    color: #33bb5e;
+    font-weight: bold
+}
+
+.sapMGrowingListDescription.sapMSLIDescription {
+    color: #33bb5e
+}
+
+.sapMLIB.sapMLIBActive {
+    color: #ffffff;
+    background: #33bb5e
+}
+
+.sapMLIBHoverable.sapMLIBSelected.sapMLIBActive:hover {
+    background: #33bb5e
+}
+
+.sapMMenuBtn.sapMMenuBtnRegular .sapMBtnInner::after {
+    color: #33bb5e
+}
+
+.sapMMenuBtn.sapMMenuBtnSplit .sapMSBActive:not(.sapMBtnDisabled)>.sapMBtnInner {
+    background-color: #33bb5e;
+    border-color: #33bb5e
+}
+
+.sapMMenuBtn.sapMMenuBtnSplit .sapMSBActive:not(.sapMBtnDisabled)>.sapMBtnInner.sapMBtnEmphasized {
+    background-color: #33bb5e;
+    border-color: #33bb5e
+}
+
+.sapMMsgPopoverCloseBtn .sapMBtnIcon {
+    color: #33bb5e
+}
+
+.sapMMsgPopoverDescriptionText a:hover {
+    text-decoration: underline;
+    color: #33bb5e
+}
+
+.sapMMsgViewCloseBtn .sapMBtnIcon {
+    color: #33bb5e
+}
+
+.sapMNLB-AuthorPicture .sapUiIcon {
+    color: #33bb5e;
+    font-size: 1.5rem
+}
+
+.sapMOHTitleArrow {
+    color: #33bb5e
+}
+
+.sapMOHIcon .sapUiIcon {
+    color: #33bb5e
+}
+
+.sapMOHC .sapMOHTitleArrow .sapUiIcon:active,
+.sapMOH .sapMOHTitleArrow .sapUiIcon:active {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMOHRIcon .sapUiIcon {
+    color: #33bb5e
+}
+
+.sapMOHRTitleArrow .sapUiIcon {
+    color: #33bb5e
+}
+
+html.sap-desktop .sapMOHRTitleArrow .sapUiIcon:hover {
+    background-color: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMOHRTitleIcon .sapMOHRTitleFollowArrow .sapMOHRTitleArrow .sapUiIcon:active {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMOHR .sapMObjStatusMarker {
+    color: #286eb4
+}
+
+.sapMObjLIcon {
+    margin-top: 2px;
+    color: #33bb5e
+}
+
+.sapMObjStatusInverted.sapMObjStatusIndication05 .sapMObjStatusLink:hover .sapMObjStatusText,
+.sapMObjStatusInverted.sapMObjStatusIndication05 .sapMObjStatusLink:hover .sapMObjStatusIcon {
+    background-color: #0961b9
+}
+
+.sapMObjStatusInverted.sapMObjStatusIndication05 .sapMObjStatusLink:active .sapMObjStatusText,
+.sapMObjStatusInverted.sapMObjStatusIndication05 .sapMObjStatusLink:active .sapMObjStatusIcon {
+    background-color: #33bb5e
+}
+
+.sapMObjStatusInverted.sapMObjStatusInformation .sapMObjStatusLink:hover .sapMObjStatusText,
+.sapMObjStatusInverted.sapMObjStatusInformation .sapMObjStatusLink:hover .sapMObjStatusIcon {
+    background-color: #0961b9
+}
+
+.sapMObjStatusInverted.sapMObjStatusInformation .sapMObjStatusLink:active .sapMObjStatusText,
+.sapMObjStatusInverted.sapMObjStatusInformation .sapMObjStatusLink:active .sapMObjStatusIcon {
+    background-color: #33bb5e
+}
+
+.sapMObjStatusInverted.sapMObjStatusNone .sapMObjStatusLink:hover.sapMObjStatusText,
+.sapMObjStatusInverted.sapMObjStatusNone .sapMObjStatusLink:hover.sapMObjStatusIcon {
+    background-color: #0961b9
+}
+
+.sapMObjStatusInverted.sapMObjStatusNone .sapMObjStatusLink:hover.sapMObjStatusText,
+.sapMObjStatusInverted.sapMObjStatusNone .sapMObjStatusLink:hover.sapMObjStatusIcon {
+    background-color: #33bb5e
+}
+
+.sapMOTAPopover .sapMBtnTransparent:not(.sapMBtnActive):not(.sapMToggleBtnPressed),
+.sapMOTAPopover .sapMBtnDisabled .sapMBtnTransparent {
+    color: #33bb5e
+}
+
+.sapMP13nColumnsPanel .sapMLIBActive .sapMCbBg.sapMCbMarkChecked::before {
+    color: #33bb5e
+}
+
+.sapMPanelExpandableIcon {
+    color: #33bb5e
+}
+
+.sapMPullDownTouch>.sapMPullDownIcon::before {
+    color: #33bb5e;
+}
+
+.sapMQuickViewPage .sapUiVltCell .sapMLnkhover:not(.sapMLnkDsbl) {
+    color: #33bb5e
+}
+
+.sapMQuickViewPage .sapMFlexItem:last-child {
+    color: #33bb5e
+}
+
+.sapMRbSel .sapMRbBInn {
+    fill: #33bb5e;
+    stroke: none
+}
+
+.sapMSliderHandle.sapMSliderHandleOverlap {
+    background-color: #33bb5e;
+    border: #33bb5e
+}
+
+.sapMSliderInner>.sapMSliderHandle.sapMSliderHandlePressed {
+    background: #33bb5e;
+    border: 0.125rem solid #33bb5e
+}
+
+:not(.sapMSFDisabled)>.sapMSFF:hover {
+    border-color: #33bb5e
+}
+
+.sapMSFB {
+    color: #33bb5e;
+}
+
+.sapMSegB .sapMSegBBtn .sapMSegBBtnInner {
+    color: #33bb5e;
+    border: 1px solid #33bb5e;
+    background-color: #ffffff
+}
+
+.sapMSegBBtn.sapMSegBBtnSel .sapMSegBBtnInner {
+    background: #33bb5e;
+    color: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMSegBBtnSel:active .sapMSegBBtnInner,
+.sapMSegBBtnFocusable.sapMBtnActive .sapMSegBBtnInner {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMSegBBtn .sapUiIcon {
+    color: #33bb5e;
+}
+
+.sapMSltPressed:not(.sapMSltDisabled):not(.sapMSltState) {
+    border-color: #33bb5e
+}
+
+.sapMSltPressed.sapMSltIconOnly:not(.sapMSltDisabled) {
+    background: #33bb5e;
+    text-shadow: none
+}
+
+.sapMSltInformation {
+    background: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMSltIcon {
+    color: #33bb5e;
+}
+
+.sapMSltArrow {
+    color: #33bb5e;
+}
+
+.sapMSltPressed>.sapMSltArrow {
+    background: #33bb5e
+}
+
+.sapMHeader-CTX .sapMSltIconOnly.sapMSltHoverable:hover,
+.sapMSubHeader-CTX .sapMSltIconOnly.sapMSltHoverable:hover {
+    border-color: #33bb5e;
+    background: #f0f6ff
+}
+
+.sapUiSizeCondensed .sapUiTableCell .sapMSltHoverable:not(.sapMSltState):hover {
+    border-color: #33bb5e
+}
+
+html.sap-desktop .sapMITBArrowScroll:hover,
+html.sap-desktop .sapMITBArrowScroll:active {
+    color: #33bb5e
+}
+
+.sapMInputBaseIcon {
+    line-height: 32px;
+    color: #33bb5e
+}
+
+.sapMInputBaseIcon:active {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMInputBaseDisabledWrapper .sapMInputBaseIcon {
+    color: #33bb5e
+}
+
+.sapMObjectAttributeActive .sapMObjectAttributeText:active,
+.sapMObjectAttributeActive .sapMObjectAttributeText:hover {
+    text-decoration: underline;
+    color: #33bb5e
+}
+
+.sapMOHR .sapMObjectAttributeActive .sapMObjectAttributeText:active,
+.sapMOHR .sapMObjectAttributeActive .sapMObjectAttributeText:hover,
+.sapMOHR .sapMObjectAttributeActive:focus .sapMObjectAttributeText {
+    text-decoration: underline;
+    color: #33bb5e
+}
+
+.sapMOH .sapMObjectAttributeActive .sapMObjectAttributeText:active,
+.sapMOH .sapMObjectAttributeActive .sapMObjectAttributeText:hover {
+    text-decoration: underline;
+    color: #33bb5e
+}
+
+.sapMPanelExpandableIcon {
+    color: #33bb5e
+}
+
+.sapMRb:not(.sapMRbErr):not(.sapMRbWarn):not(.sapMRbInfo):not(.sapMRbSucc) .sapMRbHoverable:hover .sapMRbBOut {
+    stroke: #33bb5e;
+    fill: #ffffff
+}
+
+.sapMLIBActive .sapMRbSel .sapMRbBOut {
+    background-color: #33bb5e
+}
+
+.sapMSwtOff .sapMSwtHandle {
+    border: 2px solid #33bb5e
+}
+
+.sapMTableTBody:not(.sapMListTblHasPopin)>.sapMLIBSelected,
+.sapMTableTBody.sapMListTblHasPopin>.sapMLIBSelected+.sapMListTblSubRow {
+    box-shadow: inset 0 -0.0625rem #33bb5e
+}
+
+.sapMMsgStripCloseButton {
+    color: #33bb5e
+}
+
+.sapMMsgStripCloseButton:hover {
+    background-color: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMMsgStripCloseButton:active {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMLIB.sapMLIBSelected {
+    border-bottom: 0.0625rem solid #33bb5e
+}
+
+.sapMSelectListItemBase.sapMSelectListItemBasePressed,
+.sapMSelectListItemBase.sapMSelectListItemBasePressed.sapMSelectListItemBaseSelected {
+    background: #33bb5e
+}
+
+html.sap-desktop .sapMShellHeaderLogout:active {
+    background-color: #33bb5e;
+}
+
+.sapMSliderProgress {
+    background: #33bb5e
+}
+
+.sapMST.sapMSTScopeActions .sapMSTMoreIcon {
+    color: #33bb5e;
+}
+
+.sapMST.sapMSTScopeActions .sapMSTRemoveButton {
+    border: 1px solid #33bb5e;
+    color: #33bb5e;
+}
+
+.sapMST.sapMSTScopeActions .sapMSTRemoveButton:before {
+    color: #33bb5e;
+}
+
+.sapMSLIExpandCollapse:hover {
+    color: #33bb5e;
+    text-decoration: underline
+}
+
+.sapMSupport .sapUiSupportBtn {
+    background-color: #ffffff;
+    border-color: #33bb5e;
+    padding-bottom: 3px;
+    cursor: pointer
+}
+
+.sapMSwtOn:not(.sapMSwtAcceptReject) {
+    background: #33bb5e;
+    border-color: #33bb5e
+}
+
+.sapMSwtOff:not(.sapMSwtAcceptReject) {
+    background: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMSwt.sapMSwtHoverable:not(.sapMSwtAcceptReject):hover {
+    border-color: #33bb5e
+}
+
+.sapMColumnHeaderActive:active {
+    color: #ffffff;
+    background-color: #33bb5e;
+    outline-color: #ffffff
+}
+
+.sapMCrslControls .sapMCrslPrev,
+.sapMCrslHud .sapMCrslPrev,
+.sapMCrslControls .sapMCrslNext,
+.sapMCrslHud .sapMCrslNext {
+    border: 1px solid #33bb5e;
+    color: #33bb5e
+}
+
+.sapMTabStrip .sapMTSTabsContainer .sapMTSTabs .sapMTabStripItem.sapMTabStripItemSelected {
+    border-bottom: solid 0.125rem #33bb5e
+}
+
+.sapMTabContIcon.sapUiIcon {
+    color: #33bb5e;
+}
+
+html.sap-phone .sapMTabStrip .sapMTSTouchArea .sapMSltIcon.sapUiIcon.sapUiIconMirrorInRTL {
+    border-color: #33bb5e;
+}
+
+.sapMTile.sapMTileActive {
+    background: #33bb5e
+}
+
+.sapMTC .sapMTCScroller .sapMTCInner {
+    color: #33bb5e;
+}
+
+.sapMTC.sapMTCEditable .sapMTCRemove {
+    border: 1px solid #33bb5e;
+    color: #33bb5e
+}
+
+.sapMTC.sapMTCEditable .sapMTCRemove:active {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMTimePickerContainer .sapMTPColumn .sapMTimePickerSlider .sapMTimePickerItem {
+    background: #33bb5e;
+}
+
+.sapMTimePickerContainer .sapMTPColumn .sapMTimePickerSlider .sapMTimePickerItem:hover {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMTimePickerContainer .sapMTPColumn .sapMTimePickerSlider .sapMTimePickerItem:active {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTimePickerItem:hover {
+    background: #33bb5e
+}
+
+.sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTimePickerItem:active {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTPPickerSelectionFrame:hover+ul>li.sapMTimePickerItem.sapMTimePickerItemSelected {
+    background: #33bb5e
+}
+
+.sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTPPickerSelectionFrame:active+ul>li.sapMTimePickerItem.sapMTimePickerItemSelected {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sap-phone .sapMTimePickerContainer .sapMTPColumn .sapMTimePickerSlider .sapMTimePickerItem {
+    background: #33bb5e;
+}
+
+.sap-phone .sapMTimePickerContainer .sapMTPColumn .sapMTimePickerSlider .sapMTimePickerItem:active {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sap-phone .sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTimePickerItem:active {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+html.sap-desktop .sapMToggleBtnPressed,
+.sapMToggleBtnPressed:not(.sapMBtnDisabled),
+html.sap-desktop .sapMIBar-CTX .sapMToggleBtnPressed,
+.sapMIBar-CTX .sapMToggleBtnPressed:not(.sapMBtnDisabled),
+html.sap-desktop .sapMTB-Transparent-CTX .sapMBtnInner.sapMToggleBtnPressed,
+.sapMTB-Transparent-CTX .sapMBtnInner.sapMToggleBtnPressed:not(.sapMBtnDisabled) {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    color: #ffffff;
+}
+
+.sapMToken {
+    border: 1px solid #33bb5e;
+    color: #33bb5e
+}
+
+html.sap-desktop .sapMToken:hover {
+    background: #f4fff0 !important;
+    border: 1px solid #33bb5e;
+}
+
+.sapMTokenSelected,
+.sapMToken.sapMTokenReadOnly.sapMTokenSelected {
+    color: #ffffff;
+    background: #33bb5e;
+    border: 1px solid #33bb5e;
+}
+
+.sapMTokenIcon {
+    color: #33bb5e
+}
+
+.sapMTokenizer.sapMTokenizerReadonly .sapMTokenizerIndicator:hover {
+    color: #33bb5e
+}
+
+.sapMTreeItemBaseExpander {
+    color: #33bb5e;
+}
+
+.sapMUC .sapMUCDragDropOverlay.sapMUCDropIndicator:after {
+    background-color: rgba(8, 84, 160, 0.05);
+    border: 0.125rem solid #33bb5e
+}
+
+.sapMUC .sapMUCDragDropOverlay.sapMUCDropIndicator .sapMUCDragDropIndicator .sapMText {
+    color: #33bb5e
+}
+
+.sapMUC .sapMUCDragDropOverlay.sapMUCDropIndicator .sapMUCDragDropIndicator .sapUiIcon {
+    color: #33bb5e
+}
+
+.sapMUCItemIcon {
+    color: #33bb5e
+}
+
+.sapMUCItemPlaceholder {
+    color: #33bb5e
+}
+
+.sapMBtnDisabled.sapMUCDeleteBtn>.sapMBtnInner>.sapMBtnIcon {
+    color: #33bb5e
+}
+
+@media (min-width:30rem) {
+    .sapMUCEditBtn:hover>.sapMBtnHoverable,
+    .sapMUCDeleteBtn:hover>.sapMBtnHoverable {
+        background-color: #f4fff0 !important;
+        border-color: #33bb5e
+    }
+}
+
+@media (min-width:30rem) {
+    :not(.sapMBtnDisabled).sapMUCEditBtn>.sapMBtnActive,
+    :not(.sapMBtnDisabled).sapMUCEditBtn:hover>.sapMBtnActive,
+    :not(.sapMBtnDisabled).sapMUCDeleteBtn>.sapMBtnActive,
+    :not(.sapMBtnDisabled).sapMUCDeleteBtn:hover>.sapMBtnActive {
+        background-color: #33bb5e;
+        border-color: #33bb5e
+    }
+}
+
+.sapMWizardProgressNavStep:hover .sapMWizardProgressNavAnchorCircle {
+    background: #33bb5e
+}
+
+.sapMWizardProgressNavStep[data-sap-ui-wpn-step-current="true"] .sapMWizardProgressNavAnchor::after {
+    background: #33bb5e;
+    height: 0.25rem
+}
+
+.sapMWizardProgressNavStep[data-sap-ui-wpn-step-current="true"] .sapMWizardProgressNavAnchorCircle {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapUiLocalBusyIndicatorAnimation>div::before {
+    background: #33bb5e;
+    animation-duration: 0ms
+}
+
+.sapUiLocalBusyIndicatorAnimation>div::after {
+    box-shadow: inset 0 0 0 0 #33bb5e
+}
+
+.sapMBtnGhost {
+    color: #33bb5e;
+    border: 0.0625rem solid #33bb5e;
+    background: transparent
+}
+
+.sapMBtnGhost.sapMBtnHoverable.sapMBtnActive {
+    color: #ffffff;
+    border-color: #33bb5e;
+    background: #33bb5e
+}
+
+.sapMBtn:hover>.sapMBtnGhost.sapMBtnHoverable:not(.sapMBtnActive) {
+    background: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapUiSizeCompact .sapMBar-CTX .sapMBtnInner.sapMBtnGhost:not(.sapMBtnDisabled) {
+    background: transparent;
+    border: 0.0625rem solid #33bb5e
+}
+
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnGhost.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) {
+    background: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMIBar-CTX .sapMBtn:not(.sapMBtnDisabled):hover>.sapMBtnInner:not(.sapMToggleBtnPressed):not(.sapMBtnEmphasized):not(.sapMBtnAccept):not(.sapMBtnReject):not(.sapMBtnActive):not(.sapMBtnGhost),
+.sapMTB-Transparent-CTX .sapMBtn:not(.sapMBtnDisabled):hover>.sapMBtnInner:not(.sapMToggleBtnPressed):not(.sapMBtnEmphasized):not(.sapMBtnAccept):not(.sapMBtnReject):not(.sapMBtnActive):not(.sapMBtnGhost) {
+    border-color: #33bb5e
+}
+
+.sapMTB-Transparent-CTX .sapMBtn:not(.sapMBtnDisabled)>.sapMBtnDefault.sapMBtnActive {
+    background-color: #33bb5e
+}
+
+:not(.sapMBtnDisabled)>span.sapMBtnInner.sapMBtnIconFirst.sapMBtnTransparent.sapMBtnActive,
+:not(.sapMBtnDisabled)>span.sapMBtnInner.sapMBtnIconLast.sapMBtnTransparent.sapMBtnActive {
+    background-color: #33bb5e;
+    border-color: #33bb5e
+}
+
+.sapMCrsl .sapMCrslHud a:hover,
+.sapMCrsl .sapMCrslHud a:focus {
+    box-shadow: 0 0 0 0.0625rem rgba(0, 0, 0, 0.15), 0 0.125rem 0.5rem 0 rgba(0, 0, 0, 0.3);
+    border: 1px solid #33bb5e;
+    background: #f0f6ff
+}
+
+.sapMCrsl .sapMCrslHud a:active {
+    box-shadow: 0 0 0 0.0625rem rgba(0, 0, 0, 0.15), 0 0.125rem 0.5rem 0 rgba(0, 0, 0, 0.3);
+    background-color: #33bb5e
+}
+
+.sapMCbBg.sapMCbMarkChecked:before {
+    color: #33bb5e
+}
+
+.sapMLIBActive .sapMCbBg {
+    background-color: #33bb5e
+}
+
+.sapMCbHoverable:hover {
+    border-color: #33bb5e;
+    background: #ffffff
+}
+
+.sapMGTLineMode .sapMGTActionsContainer .sapMGTRemoveButton {
+    background-color: #ffffff;
+    color: #33bb5e
+}
+
+.sapMGTLineMode .sapMGTActionsContainer .sapMGTRemoveButton:before {
+    color: #33bb5e
+}
+
+.sapMGTLineMode .sapMGTHdrTxt {
+    color: #33bb5e;
+}
+
+.sapMITBTextOnly .sapMITBFilterDefault.sapMITBSelected>.sapMITBText {
+    color: #33bb5e
+}
+
+.sapMITBFilterIcon {
+    border: 1px solid #33bb5e
+}
+
+.sapMITBFilterDefault {
+    color: #33bb5e
+}
+
+.sapMITBSelected>.sapMITBContentArrow::after {
+    background: #33bb5e
+}
+
+.sapMITBSelected .sapMITBFilterDefault {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMRangeSlider.sapMSlider .sapMSliderInner>.sapMSliderHandle:hover {
+    background-color: rgba(235, 245, 254, 0.25);
+    border-color: #33bb5e
+}
+
+.sapMFocus>.sapMSFF>.sapMSFB {
+    color: #33bb5e
+}
+
+.sapMSFF>.sapMSFB:not(.sapMSFBF):active,
+.sapMSFF>.sapMSFB.sapMSFBA {
+    background-color: #33bb5e;
+}
+
+.sapMSegB .sapMSegBBtn .sapMSegBBtnInner {
+    color: #33bb5e;
+    border-top: 1px solid #33bb5e;
+    border-left: 1px solid #33bb5e;
+    border-bottom: 1px solid #33bb5e;
+}
+
+.sapMSegBBtn.sapMSegBBtnFocusable:active:hover .sapMSegBBtnInner {
+    background: #33bb5e;
+    color: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMSegBBtn.sapMSegBBtnSel .sapMSegBBtnInner {
+    background: #33bb5e;
+    color: #ffffff;
+    border-color: #33bb5e
+}
+
+.sapMSegBBtnFocusable.sapMBtnActive .sapMSegBBtnInner {
+    background: #33bb5e;
+}
+
+.sapMSegBBtn.sapMSegBBtnFocusable.sapMSegBBtnSel .sapMSegBBtnInner {
+    border-right: 1px solid #33bb5e
+}
+
+.sapMSegBBtn .sapUiIcon {
+    color: #33bb5e;
+}
+
+.sapMSegBBtn.sapMSegBtnLastVisibleButton .sapMSegBBtnInner {
+    border-right: 1px solid #33bb5e;
+}
+
+.sapMSltPressed.sapMSltIconOnly:not(.sapMSltDisabled) {
+    background: #33bb5e;
+    border: 0.0625rem solid #33bb5e
+}
+
+.sapMSltHoverable:not(.sapMSltState):not(.sapMSltIconOnly):hover {
+    border-color: #33bb5e;
+    background: #ffffff
+}
+
+.sapMSltIconOnly.sapMSltPressed.sapMSltHoverable:not(.sapMSltState):hover {
+    background: #33bb5e;
+    border-color: #33bb5e
+}
+
+.sapMSliderProgress {
+    background: #33bb5e;
+}
+
+.sapMSliderInner .sapMSliderHandle:hover {
+    background-color: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMSliderPressed:not(.sapMSliderInnerDisabled)>.sapMSliderHandle,
+.sapMSlider .sapMSliderInner>.sapMSliderHandle.sapMSliderHandlePressed {
+    background-color: #33bb5e;
+    border: 0.125rem solid #33bb5e
+}
+
+.sapMSB .sapMSBArrow:not(.sapMBtnDisabled) .sapMBtnActive.sapMBtnTransparent:not(.sapMToggleBtnPressed),
+.sapContrast.sapMIBar-CTX .sapMSB .sapMSBArrow:not(.sapMBtnDisabled) .sapMBtnActive.sapMBtnTransparent:not(.sapMToggleBtnPressed),
+.sapContrast .sapMIBar-CTX .sapMSB .sapMSBArrow:not(.sapMBtnDisabled) .sapMBtnActive.sapMBtnTransparent:not(.sapMToggleBtnPressed) {
+    border-left-color: #33bb5e
+}
+
+.sapMStdTileIconDiv {
+    color: #33bb5e
+}
+
+.sapMSwt.sapMSwtOn:not(.sapMSwtAcceptReject) {
+    background: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMSwt.sapMSwtOn:not(.sapMSwtAcceptReject) .sapMSwtHandle {
+    box-sizing: border-box;
+    background: #33bb5e;
+    border-color: #33bb5e
+}
+
+.sapMSwt.sapMSwtOff:not(.sapMSwtAcceptReject).sapMSwtHoverable:not(.sapMSwtAcceptReject):hover {
+    border-color: #33bb5e
+}
+
+.sapMSwt.sapMSwtOff:not(.sapMSwtAcceptReject).sapMSwtHoverable:not(.sapMSwtAcceptReject):hover .sapMSwtHandle {
+    background: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMTabStrip .sapMTSTabsContainer .sapMTSTabs .sapMTabStripItem.sapMTabStripItemSelected {
+    color: #33bb5e;
+}
+
+.sapMTabStrip .sapMTSTabsContainer .sapMTSTabs .sapMTabStripItem.sapMTabStripItemSelected {
+    border-top: solid 0.125rem #33bb5e;
+}
+
+.sapMTimePickerContainer .sapMTPColumn .sapMTimePickerSlider .sapMTimePickerItem {
+    background: #33bb5e;
+}
+
+.sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTimePickerItem:active {
+    background: #33bb5e;
+}
+
+.sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTPPickerSelectionFrame {
+    border: 0.125rem solid #33bb5e;
+}
+
+.sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTPPickerSelectionFrame:active+ul>li.sapMTimePickerItem.sapMTimePickerItemSelected {
+    background: #33bb5e;
+}
+
+.sap-phone .sapMTimePickerContainer .sapMTPColumn.sapMTPSliderExpanded .sapMTimePickerSlider .sapMTPPickerSelectionFrame {
+    outline: 0.125rem solid #33bb5e;
+}
+
+.sapMTokenSelected,
+.sapMToken.sapMTokenReadOnly.sapMTokenSelected {
+    background: #33bb5e;
+    border: 0.0625rem solid #33bb5e;
+}
+
+.sapMTokenIcon {
+    color: #33bb5e;
+}
+
+.sapMTokenizer.sapMTokenizerDisabled .sapMToken.sapMTokenSelected .sapMTokenIcon {
+    color: #33bb5e;
+}
+
+.sapMWizardProgressNavStep:hover .sapMWizardProgressNavAnchorCircle {
+    color: #33bb5e
+}
+
+.sapMWizardProgressNavStep[data-sap-ui-wpn-step-current="true"]:hover .sapMWizardProgressNavAnchorCircle {
+    background-color: #33bb5e;
+    color: #ffffff
+}
+
+.sapMWizardProgressNavStep[data-sap-ui-wpn-step-current="true"] .sapMWizardProgressNavAnchorCircle::after {
+    height: 0.188rem;
+    background: #33bb5e;
+}
+
+.sapMWizardProgressNavStep[data-sap-ui-wpn-step-current="true"] .sapMWizardProgressNavAnchorCircle {
+    background: #33bb5e;
+    color: #ffffff
+}
+
+.sapMWizardProgressNavAnchorCircle {
+    background: #ffffff;
+    border-color: #33bb5e;
+    color: #33bb5e
+}
+
+.sapMWizardProgressNavStep::after {
+    border-bottom-color: #33bb5e
+}
+
+.sapMWizardProgressNavStep[data-sap-ui-wpn-step-open-prev="true"][data-sap-ui-wpn-step-open="false"][data-sap-ui-wpn-step-current="true"] .sapMWizardProgressNavAnchorCircle {
+    background: #33bb5e;
+    border-color: #33bb5e
+}
+
+.sapMBtn:hover .sapMBtnHoverable.sapMToggleBtnPressed,
+.sapMBtn .sapMBtnHoverable.sapMToggleBtnPressed:hover,
+.sapMTB-Transparent-CTX .sapMBtnHoverable.sapMToggleBtnPressed:hover {
+    background-image: none;
+    background-color: #33bb5e
+}
+
+.sapMBtn:hover>.sapMBtnHoverable.sapMToggleBtnPressed:not(.sapMBtnActive),
+.sapMBtn .sapMBtnHoverable.sapMToggleBtnPressed:hover {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    color: #ffffff;
+    text-shadow: none
+}
+
+html.sap-desktop .sapMToken.sapMTokenSelected:hover {
+    background: #33bb5e;
+    border: 1px solid #33bb5e;
+    border-radius: 0.125rem
+}
+
+.sapMSegBBtn.sapMSegBBtnSel:hover .sapMSegBBtnInner {
+    border-color: #33bb5e
+}
+
+html.sap-desktop .sapMSegBBtn.sapMSegBBtnFocusable.sapMSegBBtnSel:hover .sapMSegBBtnInner,
+html.sap-desktop .sapMSegBBtnFocusable.sapMBtnActive:hover .sapMSegBBtnInner {
+    background: #33bb5e
+}
+
+.sapMSegBBtn.sapMSegBBtnFocusable.sapMSegBBtnSel .sapMSegBBtnInner:hover {
+    border-right: 1px solid #33bb5e
+}
+
+.sapMSwt.sapMSwtOn:not(.sapMSwtAcceptReject).sapMSwtHoverable:not(.sapMSwtAcceptReject):hover {
+    background: #f4fff0 !important;
+    border-color: #33bb5e
+}
+
+.sapMSwt.sapMSwtOn:not(.sapMSwtAcceptReject).sapMSwtHoverable:not(.sapMSwtAcceptReject):hover .sapMSwtHandle {
+    background: #33bb5e;
+    border-color: #33bb5e
+}
+
+html.sap-desktop .sapMToken.sapMTokenSelected:hover {
+    background: #33bb5e;
+    border: 0.0625rem solid #33bb5e;
+    border-radius: 0.25rem
+}
+
+html.sap-desktop .sapMSegBBtn.sapMSegBBtnFocusable.sapMSegBBtnSel:hover .sapMSegBBtnInner,
+html.sap-desktop .sapMSegBBtnFocusable.sapMBtnActive:hover .sapMSegBBtnInner {
+    background: #33bb5e
+}
+
+.sapMSegBBtn.sapMSegBBtnFocusable.sapMSegBBtnSel .sapMSegBBtnInner {
+    border-right: 1px solid #33bb5e
+}
+
+.sapMSwtHoverable.sapMSwtOn:not(.sapMSwtAcceptReject):hover {
+    background: #33bb5e;
+    border-color: #33bb5e
+}
+
+.padding0: {
+    padding: 0;
+}
+
+.padding30: {
+    padding-left: 30px;
+    background: red;
+    color: red;
+}
+
+.sapMBtnIcon {
+    color: #33bb5e;
+}
+
+.sapMBtn:hover:not(.sapMBtnDisabled)>.sapMBtnHoverable.sapMBtnTransparent:not(.sapMBtnActive):not(.sapMToggleBtnPressed)>.sapMBtnIcon,
+*.sapMBtn:hover:not(.sapMBtnDisabled)>span.sapMBtnInner.sapMBtnTransparent:not(.sapMBtnActive):not(.sapMToggleBtnPressed)>.sapMBtnIcon,
+:not(.sapMBtnDisabled):not(.sapMSBActive)>span.sapMBtnInner.sapMBtnTransparent:not(.sapMBtnActive):not(.sapMToggleBtnPressed):hover>.sapMBtnIcon {
+    color: #33bb5e;
+}
+
+.sapFDynamicPageToggleHeaderIndicator:after,
+.sapFDynamicPageHeaderPinButton:after {
+    background-image: linear-gradient(to right, #33bb5e, rgba(80, 177, 44, 0)) !important;
+    left: 100%;
+}
+
+.sapMInputBaseContentWrapper:not(.sapMInputBaseReadonlyWrapper):not(.sapMInputBaseContentWrapperState):not(.sapMInputBaseDisabledWrapper):hover {
+    border-color: #33bb5e;
+}
+
+.sapFDynamicPageToggleHeaderIndicator:before,
+.sapFDynamicPageHeaderPinButton:before {
+    background-image: linear-gradient(to left, #33bb5e, rgba(80, 177, 44, 0)) !important;
+    right: 100%;
+}
+
+.sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi,
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi {
+    color: #33bb5e !important;
+}
+
+.sapMBtn>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi,
+.sapMIBar-CTX .sapMBtn>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi {
+    color: #ffffff !important;
+}
+
+.sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed),
+.sapMIBar-CTX .sapMBtn:hover>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) {
+    background-color: #f0fff2 !important;
+    border-color: #33bb5e !important;
+    color: #33bb5e;
+}
+
+:not(.sapMBtnDisabled) .sapMBtnBack>.sapMBtnIcon,
+:not(.sapMBtnDisabled) .sapMBtnTransparent>.sapMBtnIcon,
+:not(.sapMBtnDisabled) .sapMBtnGhost>.sapMBtnIcon {
+    color: #33bb5e;
+}
+
+.sapUiCompVarMngmt .sapUICompVarMngmtClickable {
+    color: #33bb5e;
+}
+
+.sapMSFB {
+    color: #33bb5e;
+}
+
+.sapUiSizeCompact .sapUxAPAnchorBar .sapUxAPAnchorBarButton.sapUxAPAnchorBarButtonSelected .sapMBtnDefault .sapMBtnContent,
+.sapUxAPAnchorBar .sapUxAPAnchorBarButton.sapUxAPAnchorBarButtonSelected .sapMBtnDefault .sapMBtnContent {
+    color: #33bb5e;
+}
+
+.sapUiSizeCompact .sapUxAPAnchorBar .sapUxAPAnchorBarButton.sapUxAPAnchorBarButtonSelected .sapMBtnDefault .sapMBtnContent::after,
+.sapUxAPAnchorBar .sapUxAPAnchorBarButton.sapUxAPAnchorBarButtonSelected .sapMBtnDefault .sapMBtnContent::after {
+    background-color: #33bb5e;
+}
+
+.sapUiSizeCompact .sapUxAPObjectPageSectionTitle,
+.sapUxAPObjectPageSectionTitle {
+    border-bottom: .0625rem solid #33bb5e;
+}
+
+sapMLIB.sapMLIBSelected {
+    background: #e5f0fa;
+}
+
+.sapMLIB.sapMLIBSelected {
+    background: #f4fff0 !important;
+}
+
+.sapMLIBHoverable.sapMLIBSelected:hover {
+    background: #f4fff0 !important;
+}
+
+.sapMTableTBody:not(.sapMListTblHasPopin)>.sapMLIBSelected:last-child,
+.sapMTableTBody.sapMListTblHasPopin>.sapMLIBSelected+.sapMListTblSubRow:last-child {
+    box-shadow: inset 0 -0.125rem #33bb5e;
+}
+
+.sap-desktop .sapMIBar-CTX .sapMBtn:not(.sapMBtnDisabled):hover>.sapMBtnInner:not(.sapMToggleBtnPressed):not(.sapMBtnEmphasized):not(.sapMBtnAccept):not(.sapMBtnAttention):not(.sapMBtnReject):not(.sapMBtnActive):not(.sapMBtnGhost):not(.sapMBtnCritical):not(.sapMBtnNegative):not(.sapMBtnNeutral):not(.sapMBtnSuccess),
+.sap-desktop .sapMTB-Transparent-CTX .sapMBtn:not(.sapMBtnDisabled):hover>.sapMBtnInner:not(.sapMToggleBtnPressed):not(.sapMBtnEmphasized):not(.sapMBtnAccept):not(.sapMBtnAttention):not(.sapMBtnReject):not(.sapMBtnActive):not(.sapMBtnGhost):not(.sapMBtnCritical):not(.sapMBtnNegative):not(.sapMBtnNeutral):not(.sapMBtnSuccess) {
+    border-color: #33bb5e;
+}
+
+.sapMTB-Transparent-CTX .sapMBtn:hover>.sapMBtnDefault.sapMBtnHoverable {
+    background: #f4fff0 !important;
+}
+
+html.sap-desktop .sapMBtn:focus>.sapMBtnActive.sapMFocusable {
+    outline-color: #33bb5e;
+}
+
+.sapUxAPAnchorBar .anchorBarArrow .sapMBtn:focus>.sapMFocusable,
+html.sap-desktop .sapUxAPAnchorBarButton.sapMBtn:focus>.sapMBtnActive.sapMFocusable {
+    outline-color: #33bb5e;
+}
+
+.sapMInputBaseIconContainer .sapMInputBaseIcon {
+    color: #33bb5e;
+}
+
+.sapMObjStatusSuccess .sapMObjStatusText,
+.sapMObjStatusSuccess .sapMObjStatusIcon {
+    color: #33bb5e !important;
+}
+
+
+/*!
+ * OpenUI5
+ * (c) Copyright 2009-2020 SAP SE or an SAP affiliate company.
+ * Licensed under the Apache License, Version 2.0 - see LICENSE.txt.
+ */
+
+.sapMBtn>.sapMBtnHoverable.sapMBtnEmphasized:not(.sapMBtnActive):not(.sapMToggleBtnPressed) {
+    background-color: #33bb5e;
+    border-color: #33bb5e;
+    color: #fff;
+}
+
+.sapUiTableGroupIcon::before,
+.sapUiTableTreeIcon::before {
+    font-family: "SAP-icons";
+    font-size: .75rem;
+    color: #33bb5e !important;
+}
+
+.sapMSFF,
+.sapMInputBase,
+.sapMSFI {
+    height: 35px;
+    line-height: 32px;
+}
+
+.sapMSFB {
+    height: 30px;
+    line-height: 30px;
+}
+
+.sapMSFB:hover {
+    background-color: #f4fff0 !important;
+}
+
+.sapMInputBaseIconContainer .sapMInputBaseIcon:hover {
+    background: #f4fff0 !important;
+}
+
+.sapMSelectListItemBaseSelected.sapMSelectListItemBaseHoverable:hover {
+    background-color: #f4fff0 !important;
+}
+
+.sapMSltHoverable:not(.sapMSltPressed):hover>.sapMSltArrow {
+    background: #f4fff0 !important;
+}
+
+.sapMSelectListItemBaseSelected {
+    background: #f4fff0 !important;
+    border-bottom: .0625rem solid #33bb5e;
+}
+
+
+/*.sapFDynamicPage-Std-Tablet .sapFDynamicPageTitle {
+    padding:0 2rem !important;
+}*/
+
+.sapFDynamicPage-Std-Tablet .sapFDynamicPageHeaderWithContent {
+    padding: 0 2rem 1rem 2rem !important;
+}
+
+.sapFDynamicPageHeader.sapFDynamicPageHeaderWithContent {
+    padding: 0 3rem 2rem 3rem !important;
+    margin-bottom: 1rem;
+}
+
+
+/*.sapFDynamicPageTitle{
+	padding: 0 3rem !important;
+}*/
+
+.sapFDynamicPageTitleMain>.sapFDynamicPageTitleMainInner .sapFDynamicPageTitleMainHeading .sapFDynamicPageTitleMainHeadingInner {
+    margin-top: 0 !important;
+}
+
+
+/*.sapUiSizeCozy .sapUiCompVarMngmt .sapMTitle.sapUICompVarMngmtTitle{
+	padding-top: 0.5rem;
+}*/
+
+.sapUiCompFilterBar .sapUiAFLayoutItem,
+.sapUiCompFilterBar .sapUiAFLayoutEnd {
+    margin-top: 0;
+}
+
+.sapUxAPObjectPageContainer,
+.sapUxAPObjectPageContainer+div,
+.sapUxAPObjectPageHeaderDetailsHidden {
+    background-color: #fff;
+}
+
+.sapMRbSvg {
+    height: 1rem;
+    width: 1rem;
+    margin: 0.825rem;
+    overflow: visible;
+}
+
+.sapMListTblSelCol {
+    width: 1.5rem;
+}
+
+.sapMFooter-CTX .sapUiFup:hover .sapMBtnHoverable:not(.sapMBtnActive),
+.sapMTB-Transparent-CTX .sapUiFup:hover .sapMBtnInner.sapMBtnHoverable:not(.sapMToggleBtnPressed):not(.sapMBtnEmphasized):not(.sapMBtnAccept):not(.sapMBtnReject):not(.sapMBtnActive) {
+    background-color: #f0f6ff !important;
+}
+
+.sapUiFup:active .sapMBtnInner,
+.sapUiFup:active .sapMBtnTransparent.sapMBtnHoverable,
+.sapMTB-Transparent-CTX .sapUiFup:active .sapMBtnInner.sapMBtnTransparent.sapMBtnHoverable:not(.sapMToggleBtnPressed):not(.sapMBtnEmphasized):not(.sapMBtnAccept):not(.sapMBtnReject):not(.sapMBtnActive) {
+    background-image: none;
+    background-color: #33bb5e !important;
+    border-color: #33bb5e !important;
+    color: #fff !important;
+    text-shadow: none;
+}
+
+.sapMIBar.sapMTB .sapMBarChild .sapMBtn>.sapMBtnTransparent.sapMBtnHoverable:not(.sapMBtnActive):not(.sapMToggleBtnPressed) bdi {
+    color: #fff;
+}
+
+.sapContrast .colorwrite {
+    color: #fff !important;
+}

@@ -1,0 +1,70 @@
+{
+	"Projects":[
+		{
+				"ProjectName": "常州区域",
+				"Project": "A01",
+				"subs": [{
+					"ProjectName": "锡沪家艺中心",
+					"Project": "A0102"
+				},{
+					"ProjectName": "武进吾悦广场",
+					"Project": "A0103"
+				},{
+					"ProjectName": "常州吾悦广场",
+					"Project": "A0104"
+				},{
+					"ProjectName": "丹阳吾悦广场",
+					"Project": "A0105"
+				},{
+					"ProjectName": "金坛吾悦广场",
+					"Project": "A0106"
+				},{
+					"ProjectName": "泰兴吾悦广场",
+					"Project": "A0107"
+				},{
+					"ProjectName": "常州天宁吾悦广场",
+					"Project": "A0108"
+				},{
+					"ProjectName": "溧阳吾悦广场",
+					"Project": "A0109"
+				},{
+					"ProjectName": "兴化吾悦广场",
+					"Project": "A0110"
+				},{
+					"ProjectName": "扬中吾悦广场",
+					"Project": "A0111"
+				},{
+					"ProjectName": "无锡锡山吾悦广场（轻资产）",
+					"Project": "A01"
+				}]
+			},{
+				"ProjectName": "苏州区域",
+					"Project": "B01",
+				"subs": [{
+					"ProjectName": "如皋吾悦广场",
+					"Project": "B0101"
+				},{
+					"ProjectName": "昆山吾悦广场",
+					"Project": "B0102"
+				},{
+					"ProjectName": "启东吾悦广场",
+					"Project": "B0103"
+				},{
+					"ProjectName": "盐城吾悦广场",
+					"Project": "B0104"
+				},{
+					"ProjectName": "盐城射阳吾悦广场",
+					"Project": "B0105"
+				},{
+					"ProjectName": "苏州高铁吾悦广场",
+					"Project": "B0106"
+				},{
+					"ProjectName": "盐城大丰吾悦广场",
+					"Project": "B0107"
+				},{
+					"ProjectName": "盐城东台吾悦广场",
+					"Project": "B0108"
+				}]
+			}
+	]
+}

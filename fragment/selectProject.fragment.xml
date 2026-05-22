@@ -1,0 +1,41 @@
+<core:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:core="sap.ui.core">
+	<!--<SelectDialog
+		noDataText="No Products Found"
+		title="{i18n>selectModule}"
+		search=".onDialogSearch"
+		confirm=".onDialogClose"
+		cancel=".onDialogClose"
+		items="{
+			path: '/moduleList'
+		}">
+		<StandardListItem
+			title="{Name}"
+			type="Active" />
+	</SelectDialog>-->
+	<Dialog draggable="true" contentWidth="40%" contentHeight="50%" title="{i18n>selectModule}">
+		<subHeader>
+			<Toolbar>
+				<SearchField search=".onDialogSearch" width="100%" class="sapUiSmallMargin" />
+			</Toolbar>
+			
+		</subHeader>
+			<content>
+			<Tree
+				id="projectTree"
+			 	items="{path: '/moduleList'}"
+			 	mode="SingleSelectMaster"
+			 	selectionChange="selectProjectFromFragment"
+				includeItemInSelection="true">
+			    <StandardTreeItem
+				    title="{name}" />
+				   
+			</Tree>
+		</content>
+		<buttons>
+		<!--<Button text="确定" type="Emphasized" press="addLevel" />-->
+			<Button text="取消" press="closeSelectProjectFragment" />
+		</buttons>
+		</Dialog>
+</core:FragmentDefinition>

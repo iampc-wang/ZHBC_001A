@@ -1,0 +1,464 @@
+{
+	"MenuList":[{
+	"Zmenu": "10000",
+	"ZmenuName": "主数据管理",
+	"ZmenuP": "",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10001",
+	"ZmenuName": "资源结构",
+	"ZmenuP": "10000",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10002",
+	"ZmenuName": "人力",
+	"ZmenuP": "10000",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10003",
+	"ZmenuName": "财务",
+	"ZmenuP": "10000",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10004",
+	"ZmenuName": "物料",
+	"ZmenuP": "10000",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10005",
+	"ZmenuName": "客商",
+	"ZmenuP": "10000",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10006",
+	"ZmenuName": "通用",
+	"ZmenuP": "10000",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10007",
+	"ZmenuName": "合同管理",
+	"ZmenuP": "",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10008",
+	"ZmenuName": "合同模板",
+	"ZmenuP": "10007",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10009",
+	"ZmenuName": "合同拟制",
+	"ZmenuP": "10007",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10010",
+	"ZmenuName": "合同执行",
+	"ZmenuP": "10007",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10011",
+	"ZmenuName": "合同预警",
+	"ZmenuP": "10007",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10012",
+	"ZmenuName": "结束&分析",
+	"ZmenuP": "10007",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10013",
+	"ZmenuName": "基础物业管理",
+	"ZmenuP": "",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10014",
+	"ZmenuName": "基础数据",
+	"ZmenuP": "10013",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10015",
+	"ZmenuName": "计费",
+	"ZmenuP": "10013",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10016",
+	"ZmenuName": "收费",
+	"ZmenuP": "10013",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10017",
+	"ZmenuName": "查询",
+	"ZmenuP": "10013",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10018",
+	"ZmenuName": "多经业务管理",
+	"ZmenuP": "",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10019",
+	"ZmenuName": "新悦荟（广告位）",
+	"ZmenuP": "10018",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10020",
+	"ZmenuName": "橙享家（车位）",
+	"ZmenuP": "10018",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10021",
+	"ZmenuName": "租售",
+	"ZmenuP": "10018",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10022",
+	"ZmenuName": "新橙居（装修）",
+	"ZmenuP": "10018",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10023",
+	"ZmenuName": "新城社",
+	"ZmenuP": "10018",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10024",
+	"ZmenuName": "结算管理",
+	"ZmenuP": "",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10025",
+	"ZmenuName": "账单管理",
+	"ZmenuP": "10024",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10026",
+	"ZmenuName": "收款管理",
+	"ZmenuP": "10024",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10027",
+	"ZmenuName": "开票管理",
+	"ZmenuP": "10024",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10028",
+	"ZmenuName": "退款管理",
+	"ZmenuP": "10024",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10029",
+	"ZmenuName": "招采管理",
+	"ZmenuP": "",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10030",
+	"ZmenuName": "供应商管理",
+	"ZmenuP": "10029",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10031",
+	"ZmenuName": "招投标管理",
+	"ZmenuP": "10029",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10032",
+	"ZmenuName": "采购过程管理",
+	"ZmenuP": "10029",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10033",
+	"ZmenuName": "供应商协同平台",
+	"ZmenuP": "10029",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10034",
+	"ZmenuName": "自由商场",
+	"ZmenuP": "10029",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10035",
+	"ZmenuName": "预算管理",
+	"ZmenuP": "",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10036",
+	"ZmenuName": "基础管理",
+	"ZmenuP": "10035",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10037",
+	"ZmenuName": "预算编制",
+	"ZmenuP": "10035",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10038",
+	"ZmenuName": "预算执行",
+	"ZmenuP": "10035",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10039",
+	"ZmenuName": "报表分析",
+	"ZmenuP": "",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10040",
+	"ZmenuName": "经营分析",
+	"ZmenuP": "10039",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10041",
+	"ZmenuName": "招采分析",
+	"ZmenuP": "10039",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10042",
+	"ZmenuName": "预算分析",
+	"ZmenuP": "10039",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10043",
+	"ZmenuName": "财务核算",
+	"ZmenuP": "",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10044",
+	"ZmenuName": "基础设置",
+	"ZmenuP": "10043",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10045",
+	"ZmenuName": "总账",
+	"ZmenuP": "10043",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10046",
+	"ZmenuName": "应收",
+	"ZmenuP": "10043",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10047",
+	"ZmenuName": "应付",
+	"ZmenuP": "10043",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10048",
+	"ZmenuName": "内部往来",
+	"ZmenuP": "10043",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10049",
+	"ZmenuName": "月结平台",
+	"ZmenuP": "10043",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10050",
+	"ZmenuName": "会计引擎",
+	"ZmenuP": "10043",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10051",
+	"ZmenuName": "资金管理",
+	"ZmenuP": "",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10052",
+	"ZmenuName": "账户管理",
+	"ZmenuP": "10051",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10053",
+	"ZmenuName": "付款管理",
+	"ZmenuP": "10051",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10054",
+	"ZmenuName": "收款认领",
+	"ZmenuP": "10051",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10055",
+	"ZmenuName": "资金调拨",
+	"ZmenuP": "10051",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10056",
+	"ZmenuName": "资金日报",
+	"ZmenuP": "10051",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10057",
+	"ZmenuName": "银企直连",
+	"ZmenuP": "10051",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10058",
+	"ZmenuName": "电子回单",
+	"ZmenuP": "10051",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10059",
+	"ZmenuName": "税务管理",
+	"ZmenuP": "",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10060",
+	"ZmenuName": "基础配置",
+	"ZmenuP": "10059",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10061",
+	"ZmenuName": "法规案例",
+	"ZmenuP": "10059",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10062",
+	"ZmenuName": "纳税申报",
+	"ZmenuP": "10059",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10063",
+	"ZmenuName": "涉税事务管理",
+	"ZmenuP": "10059",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10064",
+	"ZmenuName": "报表和查询",
+	"ZmenuP": "10059",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10065",
+	"ZmenuName": "税收政策",
+	"ZmenuP": "10059",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10066",
+	"ZmenuName": "档案管理",
+	"ZmenuP": "10059",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10067",
+	"ZmenuName": "合并管理",
+	"ZmenuP": "",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10068",
+	"ZmenuName": "数据采集",
+	"ZmenuP": "10067",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10069",
+	"ZmenuName": "数据校验",
+	"ZmenuP": "10067",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10070",
+	"ZmenuName": "数据合并",
+	"ZmenuP": "10067",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10071",
+	"ZmenuName": "数据查询",
+	"ZmenuP": "10067",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10072",
+	"ZmenuName": "权限管理",
+	"ZmenuP": "10067",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10073",
+	"ZmenuName": "报表分析",
+	"ZmenuP": "",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10074",
+	"ZmenuName": "核算分析",
+	"ZmenuP": "10073",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10075",
+	"ZmenuName": "资金分析",
+	"ZmenuP": "10073",
+	"Zurl": "",
+	"Mentp": "4"
+}, {
+	"Zmenu": "10076",
+	"ZmenuName": "合并报表",
+	"ZmenuP": "10073",
+	"Zurl": "",
+	"Mentp": "4"
+}]}

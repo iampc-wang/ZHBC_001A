@@ -1,0 +1,34 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:l="sap.ui.layout" xmlns:f="sap.ui.layout.form" xmlns:core="sap.ui.core"
+	xmlns:uiTable="sap.ui.table">
+	<Dialog id="ProjDialog" draggable="true" contentWidth="30rem" contentHeight="10rem" title="{i18n>seleczz}">
+		<content>
+			<f:Form editable="true">
+				<f:layout>
+					<f:ResponsiveGridLayout labelSpanXL="3" labelSpanL="3" labelSpanM="3" labelSpanS="3" adjustLabelSpan="false" emptySpanXL="4" emptySpanL="4"
+						emptySpanM="4" emptySpanS="0" columnsXL="1" columnsL="1" columnsM="1" singleContainerFullSize="false"/>
+				</f:layout>
+				<f:formContainers>
+					<f:FormContainer>
+						<f:formElements>
+							<f:FormElement>
+								<f:label>
+									<Label required="true" text="项目"/>
+								</f:label>
+								<f:fields>
+									<ComboBox items="{ path: 'localModel>/Jdhc'}"
+										selectedKey="{path:'localModel>/Jdhc/Projid', type: 'sap.ui.model.type.String' , constraints : { minLength : 1 }}">
+										<core:Item key="{localModel>Projid}" text="{localModel>Projname}"/>
+									</ComboBox>
+								</f:fields>
+							</f:FormElement>
+						</f:formElements>
+					</f:FormContainer>
+				</f:formContainers>
+			</f:Form>
+		</content>
+		<buttons>
+			<Button text="确定" type="Emphasized" press="onConfirm"/>
+			<Button text="取消" press="onCancel"/>
+		</buttons>
+	</Dialog>
+</core:FragmentDefinition>

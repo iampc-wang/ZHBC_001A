@@ -1,0 +1,89 @@
+<mvc:View controllerName="ZHBC_001A.controller.View1" xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc" xmlns:tnt="sap.tnt" xmlns:core="sap.ui.core"
+	xmlns:navitem="ZHBC_001A.controls" xmlns:l="sap.ui.layout" height="100%">
+	<tnt:ToolPage id="toolPage">
+		<tnt:header>
+			<tnt:ToolHeader>
+				<HBox class="logo" alignContent="Center" justifyContent="Center">
+					<Image src="{img>/logo}" class="logoimg" width="100%"/>
+				</HBox>
+				<Button id="sideNavigationToggleButton" icon="sap-icon://menu2" type="Transparent" press=".onSideNavButtonPress">
+					<layoutData>
+						<OverflowToolbarLayoutData priority="NeverOverflow"/>
+					</layoutData>
+				</Button>
+				<tnt:ToolHeaderUtilitySeparator/>
+				<ToolbarSpacer>
+					<layoutData>
+						<OverflowToolbarLayoutData priority="NeverOverflow" minWidth="20px"/>
+					</layoutData>
+				</ToolbarSpacer>
+				<Button text="{i18n>commonProblem}" press="refresh" icon="sap-icon://question-mark" type="Transparent"></Button>
+				<Button text="{i18n>notification}" press="onNotification" icon="sap-icon://post" type="Transparent"></Button>
+				<Button text="{i18n>problemFeedback}" press="onProblemFeedBack" icon="sap-icon://headset" type="Transparent"></Button>
+				<Button text="{i18n>refresh}" press="refresh" icon="sap-icon://synchronize" type="Transparent"></Button>
+				<Button text="{i18n>cpsc}" icon="sap-icon://customfont/cpsc" visible="true" type="Transparent" press="onJump"/>
+				<Button text="{i18n>jdhc}" icon="sap-icon://customfont/cpsc" visible="true" type="Transparent" press="onJdhc"/>
+				<!--   visible="{= (${localModel>/BtnList}).indexOf('4G') !== -1}"/> -->
+				<Text class="colorwrite" text="{/Zauthposname}" tooltip="{/Zauthposname}"/>
+				<Button text="{/Accountname}" icon="sap-icon://customer" visible="true" type="Transparent" press=".handleUserNamePress"/>
+				<!--	<Button text="{i18n>exitSystem}" icon="sap-icon://log" press=".logout" type="Transparent"></Button>-->
+				<!--<Button visible="true" icon="sap-icon://share" type="Transparent" press=".handleUserNamePress">
+					<layoutData>
+						<OverflowToolbarLayoutData priority="NeverOverflow"/>
+					</layoutData>
+				</Button>-->
+			</tnt:ToolHeader>
+		</tnt:header>
+		<tnt:sideContent>
+			<tnt:SideNavigation id="MenuSideNavigation" class="bgblack" expanded="true" selectedKey="{/selectedKey}" itemSelect=".onItemSelect">
+				<!--<tnt:NavigationList items="{path: '/navigation'}">
+					<tnt:NavigationListItem text="{title}" icon="{icon}" enabled="{enabled}" expanded="{expanded}"
+						items="{path: 'subs' , templateShareable: false}" key="{key}">
+						<tnt:NavigationListItem text="tt" key="{key}">
+							<tnt:NavigationListItem text="tt" key="{key}">
+							
+							</tnt:NavigationListItem>
+						</tnt:NavigationListItem>
+					</tnt:NavigationListItem>
+				</tnt:NavigationList>-->
+				<!--<tnt:fixedItem visible="false">
+					<tnt:NavigationList items="{path: '/fixedNavigation'}">
+						<tnt:NavigationListItem text="{title}" icon="{icon}"/>
+					</tnt:NavigationList>
+				</tnt:fixedItem>-->
+			</tnt:SideNavigation>
+		</tnt:sideContent>
+		<tnt:mainContents id="mainContents" height="100%">
+			<navitem:XNavigationBar id="navigationBar" items="{/NavTabList}">
+				<navitem:items>
+					<navitem:XNavigationItem delete="onRemove" press="onPressToken" text="{title}" selected="{selected}"/>
+				</navitem:items>
+			</navitem:XNavigationBar>
+			<!--<NavContainer id="pageContainer" initialPage="root10" height="100%">
+				<pages>
+					<ScrollContainer
+						id="root10"
+						horizontal="false"
+						vertical="true"
+						height="100%">
+						<core:HTML content="&lt;iframe height='{/mainHeight}' frameborder='0' width='100%' src='http://s4sg-apdev.seazen.com:8000/sap/bc/ui5_ui5/sap/zres_009/index.html?sap-client=100' /&gt;"></core:HTML>
+					</ScrollContainer>
+					<ScrollContainer
+						id="root10"
+						horizontal="false"
+						vertical="true"
+						height="100%">
+						<core:HTML content="&lt;iframe height='{/mainHeight}' frameborder='0' width='100%' src='http://s4sg-apdev.seazen.com:8000/sap/bc/ui5_ui5/sap/zres_009/index.html?sap-client=100' /&gt;"></core:HTML>
+					</ScrollContainer>
+					<ScrollContainer
+						id="root10"
+						horizontal="false"
+						vertical="true"
+						height="100%">
+						<core:HTML content="&lt;iframe height='{/mainHeight}' frameborder='0' width='100%' src='http://s4sg-apdev.seazen.com:8000/sap/bc/ui5_ui5/sap/zres_009/index.html?sap-client=100' /&gt;"></core:HTML>
+					</ScrollContainer>
+				</pages>
+			</NavContainer>-->
+		</tnt:mainContents>
+	</tnt:ToolPage>
+</mvc:View>
