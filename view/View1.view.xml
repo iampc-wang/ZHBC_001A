@@ -6,7 +6,8 @@
 				<HBox class="logo" alignContent="Center" justifyContent="Center">
 					<Image src="{img>/logo}" class="logoimg" width="100%"/>
 				</HBox>
-				<Button id="sideNavigationToggleButton" icon="sap-icon://menu2" type="Transparent" press=".onSideNavButtonPress">
+				<Button id="sideNavigationToggleButton" icon="sap-icon://menu2" type="Transparent" 
+				        press=".onSideNavButtonPress">
 					<layoutData>
 						<OverflowToolbarLayoutData priority="NeverOverflow"/>
 					</layoutData>
