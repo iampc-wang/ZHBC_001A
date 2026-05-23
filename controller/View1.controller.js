@@ -326,7 +326,7 @@ sap.ui.define([
 			var that = this;
 			this.getModel("COM_SRV").read("/ZWCBC_I_LOGININFO", {
 				success: function(oRes) {
-					var sWaterString = "新城悦服务";
+					var sWaterString = "鹏城悦服务";
 					if (oRes.results && oRes.results.length > 0) {
 						localStorage.setItem("LOGIN_INFO", JSON.stringify(oRes.results[0]));
 						this.Accountname = oRes.results[0].code;
