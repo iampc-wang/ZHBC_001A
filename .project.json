@@ -7,7 +7,7 @@
     "mockRequestsFilePath": ""
   },
   "deploy": {
-    "destination": "SWD_100",
+    "destination": "S4H_400",
     "name": "ZHBC_001A"
   },
   "projectType": [
@@ -15,8 +15,8 @@
     "com.watt.common.builder.sapui5clientbuild"
   ],
   "build": {
-    "buildRequired": true,
+    "buildRequired": false,
     "targetFolder": "dist",
-    "lastBuildDateTime": "Wed, 22 Apr 2026 02:47:26 GMT"
+    "lastBuildDateTime": "Sat, 23 May 2026 08:27:56 GMT"
   }
 }

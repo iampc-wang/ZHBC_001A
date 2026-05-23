@@ -1,376 +1,31 @@
 {
     "resources": [
         {
-            "name": "Component.js"
+            "name": "neo-app.json"
         },
         {
-            "name": "package-lock.json"
+            "name": "css/home.css"
         },
         {
-            "name": "package.json"
+            "name": "css/style.css"
         },
         {
-            "name": "fragment/selectProject.fragment.xml"
+            "name": "css/fonts/icomoon.eot"
         },
         {
-            "name": "fragment/busyDialog.fragment.xml"
+            "name": "css/fonts/icomoon.ttf"
         },
         {
-            "name": "fragment/comment.fragment.xml"
+            "name": "css/fonts/icomoon.woff"
         },
         {
-            "name": "fragment/InitPage.fragment.xml"
-        },
-        {
-            "name": "fragment/selectZz.fragment.xml"
-        },
-        {
-            "name": "fragment/CopyOfInitPage.fragment.xml"
-        },
-        {
-            "name": "Component-preload.js",
-            "merged": true
-        },
-        {
-            "name": "controls/WarningItem.js"
-        },
-        {
-            "name": "controls/TokenRenderer.js"
-        },
-        {
-            "name": "controls/CopyOfXNavigationBar.js"
-        },
-        {
-            "name": "controls/WarningBox.js"
-        },
-        {
-            "name": "controls/WorkOrderItem.js"
-        },
-        {
-            "name": "controls/CustomerCarousel.js"
-        },
-        {
-            "name": "controls/CustomerCarouselItem.js"
-        },
-        {
-            "name": "controls/XNavigationListItem.js"
-        },
-        {
-            "name": "controls/XNavigationBar.js"
-        },
-        {
-            "name": "controls/NavigationBarRenderer.js"
-        },
-        {
-            "name": "controls/XNavigationListItem1.js"
-        },
-        {
-            "name": "controls/XNavigationItem.js"
-        },
-        {
-            "name": "manifest.json"
-        },
-        {
-            "name": "util/Constants.js"
-        },
-        {
-            "name": "i18n/i18n_en.properties",
-            "raw": "i18n/i18n.properties"
-        },
-        {
-            "name": "i18n/i18n_zh.properties",
-            "raw": "i18n/i18n.properties"
-        },
-        {
-            "name": "i18n/i18n_zh_CN.properties",
-            "raw": "i18n/i18n.properties"
-        },
-        {
-            "name": "i18n/i18n.properties",
-            "raw": "i18n/i18n.properties"
+            "name": "css/fonts/icomoon.svg"
         },
         {
             "name": ".user.project.json"
         },
         {
-            "name": "index.html"
-        },
-        {
-            "name": "resources.json",
-            "merged": true
-        },
-        {
-            "name": "localService/metadata.xml"
-        },
-        {
-            "name": "localService/ZSRE_COM_SRV/metadata.xml"
-        },
-        {
-            "name": "localService/YMAIN_MENU_SRV/metadata.xml"
-        },
-        {
-            "name": "localService/ZWBC_001_SRV/metadata.xml"
-        },
-        {
-            "name": "node_modules/crypto-js/hmac-sha384.js"
-        },
-        {
-            "name": "node_modules/crypto-js/sha256.js"
-        },
-        {
-            "name": "node_modules/crypto-js/pbkdf2.js"
-        },
-        {
-            "name": "node_modules/crypto-js/enc-utf8.js"
-        },
-        {
-            "name": "node_modules/crypto-js/docs/QuickStartGuide.wiki"
-        },
-        {
-            "name": "node_modules/crypto-js/pad-iso97971.js"
-        },
-        {
-            "name": "node_modules/crypto-js/aes.js"
-        },
-        {
-            "name": "node_modules/crypto-js/hmac-sha3.js"
-        },
-        {
-            "name": "node_modules/crypto-js/enc-base64url.js"
-        },
-        {
-            "name": "node_modules/crypto-js/hmac.js"
-        },
-        {
-            "name": "node_modules/crypto-js/pad-zeropadding.js"
-        },
-        {
-            "name": "node_modules/crypto-js/tripledes.js"
-        },
-        {
-            "name": "node_modules/crypto-js/rc4.js"
-        },
-        {
-            "name": "node_modules/crypto-js/enc-latin1.js"
-        },
-        {
-            "name": "node_modules/crypto-js/sha3.js"
-        },
-        {
-            "name": "node_modules/crypto-js/crypto-js.js"
-        },
-        {
-            "name": "node_modules/crypto-js/enc-utf16.js"
-        },
-        {
-            "name": "node_modules/crypto-js/pad-pkcs7.js"
-        },
-        {
-            "name": "node_modules/crypto-js/lib-typedarrays.js"
-        },
-        {
-            "name": "node_modules/crypto-js/sha224.js"
-        },
-        {
-            "name": "node_modules/crypto-js/blowfish.js"
-        },
-        {
-            "name": "node_modules/crypto-js/core.js"
-        },
-        {
-            "name": "node_modules/crypto-js/hmac-sha512.js"
-        },
-        {
-            "name": "node_modules/crypto-js/evpkdf.js"
-        },
-        {
-            "name": "node_modules/crypto-js/pad-ansix923.js"
-        },
-        {
-            "name": "node_modules/crypto-js/cipher-core.js"
-        },
-        {
-            "name": "node_modules/crypto-js/format-openssl.js"
-        },
-        {
-            "name": "node_modules/crypto-js/sha384.js"
-        },
-        {
-            "name": "node_modules/crypto-js/ripemd160.js"
-        },
-        {
-            "name": "node_modules/crypto-js/hmac-sha256.js"
-        },
-        {
-            "name": "node_modules/crypto-js/sha512.js"
-        },
-        {
-            "name": "node_modules/crypto-js/x64-core.js"
-        },
-        {
-            "name": "node_modules/crypto-js/mode-ctr-gladman.js"
-        },
-        {
-            "name": "node_modules/crypto-js/hmac-md5.js"
-        },
-        {
-            "name": "node_modules/crypto-js/mode-ctr.js"
-        },
-        {
-            "name": "node_modules/crypto-js/md5.js"
-        },
-        {
-            "name": "node_modules/crypto-js/LICENSE"
-        },
-        {
-            "name": "node_modules/crypto-js/sha1.js"
-        },
-        {
-            "name": "node_modules/crypto-js/hmac-sha224.js"
-        },
-        {
-            "name": "node_modules/crypto-js/README.md"
-        },
-        {
-            "name": "node_modules/crypto-js/enc-hex.js"
-        },
-        {
-            "name": "node_modules/crypto-js/rabbit.js"
-        },
-        {
-            "name": "node_modules/crypto-js/format-hex.js"
-        },
-        {
-            "name": "node_modules/crypto-js/hmac-ripemd160.js"
-        },
-        {
-            "name": "node_modules/crypto-js/mode-ecb.js"
-        },
-        {
-            "name": "node_modules/crypto-js/mode-cfb.js"
-        },
-        {
-            "name": "node_modules/crypto-js/hmac-sha1.js"
-        },
-        {
-            "name": "node_modules/crypto-js/rabbit-legacy.js"
-        },
-        {
-            "name": "node_modules/crypto-js/enc-base64.js"
-        },
-        {
-            "name": "node_modules/crypto-js/bower.json"
-        },
-        {
-            "name": "node_modules/crypto-js/pad-iso10126.js"
-        },
-        {
-            "name": "node_modules/crypto-js/pad-nopadding.js"
-        },
-        {
-            "name": "node_modules/crypto-js/mode-ofb.js"
-        },
-        {
-            "name": "node_modules/crypto-js/CONTRIBUTING.md"
-        },
-        {
-            "name": "node_modules/crypto-js/index.js"
-        },
-        {
-            "name": "node_modules/crypto-js/package.json"
-        },
-        {
-            "name": "node_modules/.package-lock.json"
-        },
-        {
-            "name": "photo/wel02.png"
-        },
-        {
-            "name": "photo/headlogo.png"
-        },
-        {
-            "name": "photo/wether.png"
-        },
-        {
-            "name": "photo/forbidden.jpg"
-        },
-        {
-            "name": "photo/banner@2x.png"
-        },
-        {
-            "name": "photo/btnbg.png"
-        },
-        {
-            "name": "photo/bg-info@2x.png"
-        },
-        {
-            "name": "photo/bg-train.png"
-        },
-        {
-            "name": "photo/wel01.jpg"
-        },
-        {
-            "name": "photo/bg-train@3x.png"
-        },
-        {
-            "name": "photo/favicon.ico"
-        },
-        {
-            "name": "photo/bg-role@3x.png"
-        },
-        {
-            "name": "photo/play.png"
-        },
-        {
-            "name": "photo/yellow_warning_light.png"
-        },
-        {
-            "name": "photo/red_warning_light.png"
-        },
-        {
-            "name": "photo/time.svg"
-        },
-        {
-            "name": "photo/person.png"
-        },
-        {
-            "name": "photo/logo.png"
-        },
-        {
-            "name": "photo/logo@2x.png"
-        },
-        {
-            "name": "photo/logo@3x.png"
-        },
-        {
-            "name": "photo/content.png"
-        },
-        {
-            "name": "photo/mryy.png"
-        },
-        {
-            "name": "photo/bg-role.png"
-        },
-        {
-            "name": "photo/green-warning-light.png"
-        },
-        {
-            "name": "photo/bg-role@2x.png"
-        },
-        {
-            "name": "photo/banner.png"
-        },
-        {
-            "name": "photo/indexpanel.png"
-        },
-        {
-            "name": "photo/bg-train@2x.png"
-        },
-        {
-            "name": "photo/bg-info.png"
-        },
-        {
-            "name": "photo/banner1.png"
+            "name": "model/CopyOfmenu.json"
         },
         {
             "name": "model/data.json"
@@ -379,52 +34,137 @@
             "name": "model/WYMenu.json"
         },
         {
+            "name": "model/CopyOfmenu3.json"
+        },
+        {
+            "name": "model/menu.json"
+        },
+        {
+            "name": "model/models.js"
+        },
+        {
             "name": "model/CopyOfmenu2.json"
         },
         {
             "name": "model/project.json"
         },
         {
-            "name": "model/CopyOfmenu.json"
+            "name": "photo/bg-role@2x.png"
         },
         {
-            "name": "model/menu.json"
+            "name": "photo/indexpanel.png"
         },
         {
-            "name": "model/CopyOfmenu3.json"
+            "name": "photo/wel02.png"
         },
         {
-            "name": "model/models.js"
+            "name": "photo/btnbg.png"
         },
         {
-            "name": "css/style.css"
+            "name": "photo/green-warning-light.png"
         },
         {
-            "name": "css/home.css"
+            "name": "photo/banner1.png"
         },
         {
-            "name": "css/fonts/icomoon.svg"
+            "name": "photo/bg-role@3x.png"
         },
         {
-            "name": "css/fonts/icomoon.woff"
+            "name": "photo/bg-train@2x.png"
         },
         {
-            "name": "css/fonts/icomoon.ttf"
+            "name": "photo/forbidden.jpg"
         },
         {
-            "name": "css/fonts/icomoon.eot"
+            "name": "photo/yellow_warning_light.png"
         },
         {
-            "name": "view/View1.view.xml"
+            "name": "photo/favicon.ico"
         },
         {
-            "name": "view/App.view.xml"
+            "name": "photo/wel01.jpg"
+        },
+        {
+            "name": "photo/person.png"
+        },
+        {
+            "name": "photo/bg-role.png"
+        },
+        {
+            "name": "photo/play.png"
+        },
+        {
+            "name": "photo/headlogo.png"
+        },
+        {
+            "name": "photo/bg-info@2x.png"
+        },
+        {
+            "name": "photo/logo.png"
+        },
+        {
+            "name": "photo/mryy.png"
+        },
+        {
+            "name": "photo/logo@2x.png"
+        },
+        {
+            "name": "photo/content.png"
+        },
+        {
+            "name": "photo/logo@3x.png"
+        },
+        {
+            "name": "photo/time.svg"
+        },
+        {
+            "name": "photo/banner.png"
+        },
+        {
+            "name": "photo/bg-info.png"
+        },
+        {
+            "name": "photo/banner@2x.png"
+        },
+        {
+            "name": "photo/red_warning_light.png"
+        },
+        {
+            "name": "photo/bg-train.png"
+        },
+        {
+            "name": "photo/bg-train@3x.png"
+        },
+        {
+            "name": "photo/wether.png"
+        },
+        {
+            "name": "Component.js"
+        },
+        {
+            "name": "package.json"
+        },
+        {
+            "name": "i18n/i18n_zh_CN.properties",
+            "raw": "i18n/i18n.properties"
+        },
+        {
+            "name": "i18n/i18n_zh.properties",
+            "raw": "i18n/i18n.properties"
+        },
+        {
+            "name": "i18n/i18n_en.properties",
+            "raw": "i18n/i18n.properties"
+        },
+        {
+            "name": "i18n/i18n.properties",
+            "raw": "i18n/i18n.properties"
+        },
+        {
+            "name": "package-lock.json"
         },
         {
             "name": "controller/App.controller.js"
-        },
-        {
-            "name": "controller/messages.js"
         },
         {
             "name": "controller/BaseController.js"
@@ -433,13 +173,270 @@
             "name": "controller/designMode.js"
         },
         {
+            "name": "controller/messages.js"
+        },
+        {
             "name": "controller/View1.controller.js"
+        },
+        {
+            "name": "util/Constants.js"
+        },
+        {
+            "name": "controls/CopyOfXNavigationBar.js"
+        },
+        {
+            "name": "controls/NavigationBarRenderer.js"
+        },
+        {
+            "name": "controls/XNavigationListItem1.js"
+        },
+        {
+            "name": "controls/XNavigationBar.js"
+        },
+        {
+            "name": "controls/CustomerCarousel.js"
+        },
+        {
+            "name": "controls/WarningItem.js"
+        },
+        {
+            "name": "controls/WarningBox.js"
+        },
+        {
+            "name": "controls/XNavigationItem.js"
+        },
+        {
+            "name": "controls/CustomerCarouselItem.js"
+        },
+        {
+            "name": "controls/XNavigationListItem.js"
+        },
+        {
+            "name": "controls/TokenRenderer.js"
+        },
+        {
+            "name": "controls/WorkOrderItem.js"
+        },
+        {
+            "name": "resources.json",
+            "merged": true
         },
         {
             "name": ".project.json"
         },
         {
-            "name": "neo-app.json"
+            "name": "localService/ZHBC_001_SRV/metadata.xml"
+        },
+        {
+            "name": "localService/ZSRE_COM_SRV/metadata.xml"
+        },
+        {
+            "name": "localService/metadata.xml"
+        },
+        {
+            "name": "localService/YMAIN_MENU_SRV/metadata.xml"
+        },
+        {
+            "name": "manifest.json"
+        },
+        {
+            "name": "node_modules/.package-lock.json"
+        },
+        {
+            "name": "node_modules/crypto-js/rabbit-legacy.js"
+        },
+        {
+            "name": "node_modules/crypto-js/hmac-sha384.js"
+        },
+        {
+            "name": "node_modules/crypto-js/pad-pkcs7.js"
+        },
+        {
+            "name": "node_modules/crypto-js/pbkdf2.js"
+        },
+        {
+            "name": "node_modules/crypto-js/enc-utf8.js"
+        },
+        {
+            "name": "node_modules/crypto-js/hmac-sha1.js"
+        },
+        {
+            "name": "node_modules/crypto-js/mode-ofb.js"
+        },
+        {
+            "name": "node_modules/crypto-js/tripledes.js"
+        },
+        {
+            "name": "node_modules/crypto-js/mode-cfb.js"
+        },
+        {
+            "name": "node_modules/crypto-js/hmac-sha512.js"
+        },
+        {
+            "name": "node_modules/crypto-js/aes.js"
+        },
+        {
+            "name": "node_modules/crypto-js/core.js"
+        },
+        {
+            "name": "node_modules/crypto-js/crypto-js.js"
+        },
+        {
+            "name": "node_modules/crypto-js/enc-utf16.js"
+        },
+        {
+            "name": "node_modules/crypto-js/hmac-sha3.js"
+        },
+        {
+            "name": "node_modules/crypto-js/hmac.js"
+        },
+        {
+            "name": "node_modules/crypto-js/pad-nopadding.js"
+        },
+        {
+            "name": "node_modules/crypto-js/format-openssl.js"
+        },
+        {
+            "name": "node_modules/crypto-js/CONTRIBUTING.md"
+        },
+        {
+            "name": "node_modules/crypto-js/pad-iso10126.js"
+        },
+        {
+            "name": "node_modules/crypto-js/sha256.js"
+        },
+        {
+            "name": "node_modules/crypto-js/docs/QuickStartGuide.wiki"
+        },
+        {
+            "name": "node_modules/crypto-js/sha3.js"
+        },
+        {
+            "name": "node_modules/crypto-js/hmac-sha256.js"
+        },
+        {
+            "name": "node_modules/crypto-js/enc-hex.js"
+        },
+        {
+            "name": "node_modules/crypto-js/cipher-core.js"
+        },
+        {
+            "name": "node_modules/crypto-js/pad-ansix923.js"
+        },
+        {
+            "name": "node_modules/crypto-js/blowfish.js"
+        },
+        {
+            "name": "node_modules/crypto-js/bower.json"
+        },
+        {
+            "name": "node_modules/crypto-js/sha384.js"
+        },
+        {
+            "name": "node_modules/crypto-js/pad-iso97971.js"
+        },
+        {
+            "name": "node_modules/crypto-js/ripemd160.js"
+        },
+        {
+            "name": "node_modules/crypto-js/rc4.js"
+        },
+        {
+            "name": "node_modules/crypto-js/hmac-md5.js"
+        },
+        {
+            "name": "node_modules/crypto-js/enc-latin1.js"
+        },
+        {
+            "name": "node_modules/crypto-js/mode-ctr-gladman.js"
+        },
+        {
+            "name": "node_modules/crypto-js/enc-base64.js"
+        },
+        {
+            "name": "node_modules/crypto-js/sha512.js"
+        },
+        {
+            "name": "node_modules/crypto-js/pad-zeropadding.js"
+        },
+        {
+            "name": "node_modules/crypto-js/rabbit.js"
+        },
+        {
+            "name": "node_modules/crypto-js/README.md"
+        },
+        {
+            "name": "node_modules/crypto-js/sha1.js"
+        },
+        {
+            "name": "node_modules/crypto-js/mode-ecb.js"
+        },
+        {
+            "name": "node_modules/crypto-js/format-hex.js"
+        },
+        {
+            "name": "node_modules/crypto-js/package.json"
+        },
+        {
+            "name": "node_modules/crypto-js/mode-ctr.js"
+        },
+        {
+            "name": "node_modules/crypto-js/md5.js"
+        },
+        {
+            "name": "node_modules/crypto-js/sha224.js"
+        },
+        {
+            "name": "node_modules/crypto-js/hmac-ripemd160.js"
+        },
+        {
+            "name": "node_modules/crypto-js/x64-core.js"
+        },
+        {
+            "name": "node_modules/crypto-js/evpkdf.js"
+        },
+        {
+            "name": "node_modules/crypto-js/hmac-sha224.js"
+        },
+        {
+            "name": "node_modules/crypto-js/index.js"
+        },
+        {
+            "name": "node_modules/crypto-js/lib-typedarrays.js"
+        },
+        {
+            "name": "node_modules/crypto-js/enc-base64url.js"
+        },
+        {
+            "name": "fragment/selectProject.fragment.xml"
+        },
+        {
+            "name": "fragment/InitPage.fragment.xml"
+        },
+        {
+            "name": "fragment/selectZz.fragment.xml"
+        },
+        {
+            "name": "fragment/comment.fragment.xml"
+        },
+        {
+            "name": "fragment/CopyOfInitPage.fragment.xml"
+        },
+        {
+            "name": "fragment/busyDialog.fragment.xml"
+        },
+        {
+            "name": "index.html"
+        },
+        {
+            "name": "view/View1.view.xml"
+        },
+        {
+            "name": "view/App.view.xml"
+        },
+        {
+            "name": "Component-preload.js",
+            "merged": true
         }
     ]
 }

@@ -14,12 +14,12 @@
             "version": "0.0.0"
         },
         "dataSources": {
-            "ZWBC_001_SRV": {
-                "uri": "/sap/opu/odata/sap/ZWBC_001_SRV/",
+            "ZHBC_001_SRV": {
+                "uri": "/sap/opu/odata/sap/ZHBC_001_SRV/",
                 "type": "OData",
                 "settings": {
                     "odataVersion": "2.0",
-                    "localUri": "localService/ZWBC_001_SRV/metadata.xml"
+                    "localUri": "localService/ZHBC_001_SRV/metadata.xml"
                 }
             }
         }
@@ -81,7 +81,7 @@
                     "defaultBindingMode": "TwoWay",
                     "defaultCountMode": "Request"
                 },
-                "dataSource": "ZWBC_001_SRV",
+                "dataSource": "ZHBC_001_SRV",
                 "preload": true
             }
         },
@@ -94,7 +94,7 @@
         }
     },
     "sap.platform.abap": {
-        "uri": "/sap/bc/ui5_ui5/sap/ZHBC_001A",
+        "uri": "/sap/bc/ui5_ui5/sap/zhbc_001a",
         "_version": "1.1.0"
     }
 }
